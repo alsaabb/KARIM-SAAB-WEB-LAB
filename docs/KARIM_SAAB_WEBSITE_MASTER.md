@@ -118,6 +118,7 @@ are generated automatically in the inventory report rather than hand-maintained.
 - أصل PNG باقٍ في Google Drive دون تغيير أو تعديل صلاحيات.
 - نسخة الويب المحسنة `dist/assets/stories/wild-boar-greece/poster.webp` بدقة `941×1672` وبحجم `251012` بايت، وهي المرجع نفسه لواجهة الفيديو وبطاقة القائمة ومعاينات المشاركة العربية والإنجليزية.
 - `poster_asset: assets/stories/wild-boar-greece/poster.webp`؛ تُفعل واجهة الموقع `poster_status: approved_and_published` بعد دمج ونشر الإصدار. قبل الدمج، تبقى هذه البيانات في فرع مراجعة فقط.
+- نسخة إنجليزية من البوستر نفسه (الصورة والتصميم نفسهما بنصوص إنجليزية) `dist/assets/stories/wild-boar-greece/poster-en.webp` بدقة `941×1672` وبحجم `244124` بايت؛ يعتمدها `poster_asset_en` في الصفحة الإنجليزية وصورة المشاركة الإنجليزية، وتبقى النسخة العربية `poster.webp` للصفحة العربية. معتمدة من المالك بعد معاينتها (2026-11-30).
 - صورة YouTube الافتراضية تبقى احتياطية عند تعذر تحميل الصورة المعتمدة. لا يُمس أي نص أو فيديو أو صور Drive أصلية.
 
 ### آلية الماستر المتجدد باستمرار
