@@ -714,7 +714,9 @@
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
       "type": "image",
-      "used_by_routes_from_share_or_library": []
+      "used_by_routes_from_share_or_library": [
+        "story/wild-boar-greece"
+      ]
     },
     {
       "media_id": "local:assets/stories/wild-boar-greece/poster.webp",
