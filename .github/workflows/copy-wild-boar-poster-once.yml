@@ -1,0 +1,34 @@
+name: One-time copy of wild boar poster (review branch only)
+
+on:
+  push:
+    branches:
+      - poster/wild-boar-rebased-20261129
+    paths:
+      - .github/workflows/copy-wild-boar-poster-once.yml
+
+permissions:
+  contents: write
+
+jobs:
+  copy-poster:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: poster/wild-boar-rebased-20261129
+          fetch-depth: 0
+      - name: Copy the existing poster from the old PR #37 branch
+        run: |
+          set -euo pipefail
+          P=dist/assets/stories/wild-boar-greece/poster.webp
+          if [ -f "$P" ]; then echo "Poster already present; nothing to do."; exit 0; fi
+          git fetch origin poster/wild-boar-owner-image-20261113
+          git checkout origin/poster/wild-boar-owner-image-20261113 -- "$P"
+          test "$(stat -c %s "$P")" = "402000"
+          file "$P" | grep -qi webp
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$P"
+          git commit -m "assets(stories): copy owner wild boar poster WebP from PR #37 branch (one-time)"
+          git push origin HEAD:poster/wild-boar-rebased-20261129
