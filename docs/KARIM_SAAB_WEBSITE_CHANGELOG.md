@@ -1,5 +1,11 @@
 # KARIM SAAB — WEBSITE MASTER CHANGELOG / سجل الماستر
 
+## 2026-11-30 — Wild boar English poster
+
+- Added `dist/assets/stories/wild-boar-greece/poster-en.webp` (941x1672, 244,124 bytes, under the 250 KiB gate): same photo and layout as the approved Arabic poster with English on-image text, approved by the owner after preview.
+- English story page, English cards and the English share page `og:image`/`twitter:image` use it (`poster_asset_en`); the Arabic page keeps `poster.webp`.
+- Data fetch cache key bumped. Unit test now checks both posters and both share pages.
+
 ## 2026-11-18 — Shin-Osaka bilingual documentary V01 (OWNER-APPROVED, REVIEW ONLY)
 
 - **Video:** `gNyXpyaZMs4` — https://www.youtube.com/watch?v=gNyXpyaZMs4. YouTube upload is not part of this release.

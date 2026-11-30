@@ -61,7 +61,7 @@ const OUT='visual-review/wild-boar';
           hasDuplicatePlayIcon:!!button.querySelector('.ks-wb-gold-play'),
           portrait:button.classList.contains('ks-wb-owner-portrait')};
       });
-      if(real.src!=='assets/stories/wild-boar-greece/poster.webp'||real.w!==941||real.h!==1672||
+      if(real.src!==(lang==='en'?'assets/stories/wild-boar-greece/poster-en.webp':'assets/stories/wild-boar-greece/poster.webp')||real.w!==941||real.h!==1672||
          real.fit!=='cover'||Math.abs(real.ratio-9/16)>.04||!real.portrait||
          !real.hasCaption||real.hasDuplicatePlayIcon)
         throw Error('Real owner poster regression '+lang+' '+JSON.stringify(real));

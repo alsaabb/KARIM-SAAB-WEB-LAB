@@ -33,13 +33,20 @@ class WildBoarStoryTest(unittest.TestCase):
             self.assertEqual(public.read_bytes()[8:12],b"WEBP")
             self.assertEqual(d["poster_web_dimensions"],{"width":941,"height":1672})
             self.assertEqual(d["poster_web_file_bytes"],public.stat().st_size)
+            en=(ROOT/"dist"/d["poster_asset_en"]).resolve()
+            self.assertRegex(d["poster_asset_en"],r"^assets/stories/wild-boar-greece/[A-Za-z0-9._-]+\.webp$")
+            self.assertTrue(en.is_file())
+            self.assertLess(en.stat().st_size,250*1024,"English poster must pass the 250 KiB QA gate")
+            self.assertEqual(en.read_bytes()[:4],b"RIFF")
+            self.assertEqual(en.read_bytes()[8:12],b"WEBP")
+            self.assertEqual(d["poster_web_file_bytes_en"],en.stat().st_size)
             self.assertEqual(d["poster_kind"],"owner_designated_composite_editorial_poster_not_a_documentary_photo")
         self.assertIn("stories-road/card",d["poster_shared_for"])
         self.assertIn("bilingual-share-og-image",d["poster_shared_for"])
         # A future approved poster must also be the social preview for BOTH languages.
         if d["poster_status"]=="approved_and_published":
-            public=BASE+"/"+d["poster_asset"]
             for lang in ("ar","en"):
+                public=BASE+"/"+(d["poster_asset_en"] if lang=="en" else d["poster_asset"])
                 share=(ROOT/"dist/share"/lang/"story-wild-boar-greece.html").read_text(encoding="utf-8")
                 self.assertIn('property="og:image" content="'+public+'"',share)
                 self.assertIn('name="twitter:image" content="'+public+'"',share)
