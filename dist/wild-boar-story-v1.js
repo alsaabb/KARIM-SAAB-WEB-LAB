@@ -14,7 +14,7 @@
   // A private Google Drive preview link is NEVER used as an image src.
   function ownerPoster(){
     if(!data||data.poster_status!=='approved_and_published')return null;
-    var src=data.poster_asset;
+    var src=(!ar()&&data.poster_asset_en)?data.poster_asset_en:data.poster_asset;
     return typeof src==='string'&&/^assets\/stories\/wild-boar-greece\/[a-zA-Z0-9._-]+\.(?:png|jpe?g|webp|avif)$/i.test(src)?src:null;
   }
   function posterSrc(kind){
@@ -144,7 +144,7 @@
   }
   function load(){
     if(promise)return promise;
-    promise=fetch('data/stories-road-v1.json?v=20261113-wb-poster-v2').then(function(r){if(!r.ok)throw Error('Story data not available');return r.json()})
+    promise=fetch('data/stories-road-v1.json?v=20261130-wb-poster-en').then(function(r){if(!r.ok)throw Error('Story data not available');return r.json()})
     .then(function(x){
       if(x.slug!=='wild-boar-greece'||x.youtube_id!==VIDEO||!x.langs||!x.langs.ar||!x.langs.en)throw Error('Invalid approved story');
       ['ar','en'].forEach(function(lang){if(!x.langs[lang].sections||x.langs[lang].sections.length<15)throw Error('Incomplete article')});
