@@ -1,6 +1,6 @@
 {
   "basis": "repository media presence and structured JSON URLs only",
-  "local_asset_count": 56,
+  "local_asset_count": 57,
   "media": [
     {
       "media_id": "local:assets/about-approved.webp",
@@ -708,6 +708,18 @@
       ]
     },
     {
+      "media_id": "local:assets/stories/wild-boar-greece/poster.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/wild-boar-greece/poster.webp",
+      "repository_path": "dist/assets/stories/wild-boar-greece/poster.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "stories-road",
+        "story/wild-boar-greece"
+      ]
+    },
+    {
       "media_id": "local:assets/vendor/leaflet/images/layers-2x.png",
       "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/vendor/leaflet/images/layers-2x.png",
       "repository_path": "dist/assets/vendor/leaflet/images/layers-2x.png",
@@ -849,9 +861,7 @@
       "youtube_id": "kERPnPj3XAA"
     }
   ],
-  "missing_referenced_public_assets": [
-    "assets/stories/wild-boar-greece/poster.webp"
-  ],
+  "missing_referenced_public_assets": [],
   "schema_version": "1.0",
   "youtube_video_count": 6
 }
