@@ -1,13 +1,13 @@
 # SEO-GSC-001: verified-source publishing audit
 
-Generated from approved repository manifests on 2026-11-17.
+Generated from approved repository manifests on 2026-11-30.
 This output is a draft; no Google indexing is guaranteed.
 
 - Share pages inspected: 436
 - Static share HTML pages covered by generator: 436
 - Pages with expanded approved article text: 18
 - Intentionally noindex pages: 6
-- Still short indexable pages requiring approved editorial text: 409
+- Still short indexable pages requiring approved editorial text: 363
 - Sitemap URLs after filtering: 431
 
 ## Editorial source gaps — do not invent prose
@@ -18,11 +18,6 @@ This output is a draft; no Google indexing is guaranteed.
 - dist/share/ar/about-quran-circles.html
 - dist/share/ar/about-volunteering.html
 - dist/share/ar/about-why-adventures.html
-- dist/share/ar/about.html
-- dist/share/ar/after-sixty-sixty-is-not-a-waiting-room-video.html
-- dist/share/ar/after-sixty-sixty-is-not-a-waiting-room.html
-- dist/share/ar/archive.html
-- dist/share/ar/books.html
 - dist/share/ar/contact.html
 - dist/share/ar/content-adventure-skydive.html
 - dist/share/ar/content-archive-10.html
@@ -61,15 +56,12 @@ This output is a draft; no Google indexing is guaranteed.
 - dist/share/ar/content-archive-7.html
 - dist/share/ar/content-archive-8.html
 - dist/share/ar/content-archive-9.html
-- dist/share/ar/content-bio.html
 - dist/share/ar/content-book-after-sixty.html
 - dist/share/ar/content-book-australia-1999.html
 - dist/share/ar/content-book-birth.html
 - dist/share/ar/content-book-childhood-najd.html
-- dist/share/ar/content-book-english-origins.html
 - dist/share/ar/content-book-how.html
 - dist/share/ar/content-book-japan-north-south.html
-- dist/share/ar/content-book-japan.html
 - dist/share/ar/content-book-pole.html
 - dist/share/ar/content-book-rulers.html
 - dist/share/ar/content-book-shiel.html
@@ -78,16 +70,11 @@ This output is a draft; no Google indexing is guaranteed.
 - dist/share/ar/content-community-iftar-srilanka.html
 - dist/share/ar/content-community-orphans.html
 - dist/share/ar/content-community-wells.html
-- dist/share/ar/content-cycling.html
 - dist/share/ar/content-diving.html
 - dist/share/ar/content-egypt-estates.html
-- dist/share/ar/content-entities.html
-- dist/share/ar/content-founder.html
 - dist/share/ar/content-hiking.html
 - dist/share/ar/content-hospitality.html
 - dist/share/ar/content-ksa-estates.html
-- dist/share/ar/content-media-center.html
-- dist/share/ar/content-method.html
 - dist/share/ar/content-mount-munnar.html
 - dist/share/ar/content-paris-storyboard.html
 - dist/share/ar/content-perfume-japan.html
@@ -175,7 +162,6 @@ This output is a draft; no Google indexing is guaranteed.
 - dist/share/ar/happiness-happiness-not-for-sale-video.html
 - dist/share/ar/happiness-world-is-not-paradise-video.html
 - dist/share/ar/journey-legacy-10.html
-- dist/share/ar/journey-legacy-11.html
 - dist/share/ar/journey-legacy-12.html
 - dist/share/ar/journey-legacy-13.html
 - dist/share/ar/journey-legacy-14.html
@@ -188,17 +174,11 @@ This output is a draft; no Google indexing is guaranteed.
 - dist/share/ar/journey-legacy-21.html
 - dist/share/ar/journey-legacy-22.html
 - dist/share/ar/journey-legacy-23.html
-- dist/share/ar/journey-legacy-5.html
 - dist/share/ar/journey-legacy-6.html
 - dist/share/ar/journey-legacy-7.html
 - dist/share/ar/journey-legacy-8.html
 - dist/share/ar/journey-legacy-9.html
-- dist/share/ar/journeys.html
-- dist/share/ar/links.html
-- dist/share/ar/more.html
 - dist/share/ar/privacy.html
-- dist/share/ar/products.html
-- dist/share/ar/projects.html
 - dist/share/ar/shop-gifts.html
 - dist/share/ar/shop-item-product-artworks.html
 - dist/share/ar/shop-item-product-bags.html
@@ -211,22 +191,13 @@ This output is a draft; no Google indexing is guaranteed.
 - dist/share/ar/shop-item-product-tshirts.html
 - dist/share/ar/shop-item-product-vests.html
 - dist/share/ar/shop-kids.html
-- dist/share/ar/shop-men.html
-- dist/share/ar/shop-women.html
-- dist/share/ar/stories-road.html
 - dist/share/ar/stories.html
-- dist/share/ar/travel-guides.html
 - dist/share/en/about-after-sixty.html
 - dist/share/en/about-business.html
 - dist/share/en/about-mosques.html
 - dist/share/en/about-quran-circles.html
 - dist/share/en/about-volunteering.html
 - dist/share/en/about-why-adventures.html
-- dist/share/en/about.html
-- dist/share/en/after-sixty-sixty-is-not-a-waiting-room-video.html
-- dist/share/en/after-sixty-sixty-is-not-a-waiting-room.html
-- dist/share/en/archive.html
-- dist/share/en/books.html
 - dist/share/en/contact.html
 - dist/share/en/content-adventure-skydive.html
 - dist/share/en/content-archive-10.html
@@ -266,14 +237,7 @@ This output is a draft; no Google indexing is guaranteed.
 - dist/share/en/content-archive-8.html
 - dist/share/en/content-archive-9.html
 - dist/share/en/content-bio.html
-- dist/share/en/content-book-after-sixty.html
 - dist/share/en/content-book-australia-1999.html
-- dist/share/en/content-book-birth.html
-- dist/share/en/content-book-childhood-najd.html
-- dist/share/en/content-book-english-origins.html
-- dist/share/en/content-book-how.html
-- dist/share/en/content-book-japan-north-south.html
-- dist/share/en/content-book-japan.html
 - dist/share/en/content-book-pole.html
 - dist/share/en/content-book-rulers.html
 - dist/share/en/content-book-shiel.html
@@ -285,12 +249,10 @@ This output is a draft; no Google indexing is guaranteed.
 - dist/share/en/content-cycling.html
 - dist/share/en/content-diving.html
 - dist/share/en/content-egypt-estates.html
-- dist/share/en/content-entities.html
 - dist/share/en/content-founder.html
 - dist/share/en/content-hiking.html
 - dist/share/en/content-hospitality.html
 - dist/share/en/content-ksa-estates.html
-- dist/share/en/content-media-center.html
 - dist/share/en/content-method.html
 - dist/share/en/content-mount-munnar.html
 - dist/share/en/content-paris-storyboard.html
@@ -380,7 +342,6 @@ This output is a draft; no Google indexing is guaranteed.
 - dist/share/en/happiness-world-is-not-paradise-video.html
 - dist/share/en/home.html
 - dist/share/en/journey-legacy-10.html
-- dist/share/en/journey-legacy-11.html
 - dist/share/en/journey-legacy-12.html
 - dist/share/en/journey-legacy-13.html
 - dist/share/en/journey-legacy-14.html
@@ -393,16 +354,11 @@ This output is a draft; no Google indexing is guaranteed.
 - dist/share/en/journey-legacy-21.html
 - dist/share/en/journey-legacy-22.html
 - dist/share/en/journey-legacy-23.html
-- dist/share/en/journey-legacy-5.html
 - dist/share/en/journey-legacy-6.html
 - dist/share/en/journey-legacy-7.html
 - dist/share/en/journey-legacy-8.html
 - dist/share/en/journey-legacy-9.html
-- dist/share/en/journeys.html
-- dist/share/en/links.html
-- dist/share/en/more.html
 - dist/share/en/privacy.html
-- dist/share/en/products.html
 - dist/share/en/projects.html
 - dist/share/en/shop-gifts.html
 - dist/share/en/shop-item-product-artworks.html
@@ -418,6 +374,4 @@ This output is a draft; no Google indexing is guaranteed.
 - dist/share/en/shop-kids.html
 - dist/share/en/shop-men.html
 - dist/share/en/shop-women.html
-- dist/share/en/stories-road.html
 - dist/share/en/stories.html
-- dist/share/en/travel-guides.html
