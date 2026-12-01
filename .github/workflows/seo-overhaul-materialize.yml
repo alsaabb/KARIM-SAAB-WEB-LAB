@@ -22,6 +22,20 @@ jobs:
         with:
           ref: seo/overhaul-20261130
           persist-credentials: true
+          fetch-depth: 0
+      - name: Create backup tag on main c98c294 (idempotent, approved by owner)
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch origin main
+          test "$(git rev-parse c98c294)" = "$(git rev-parse c98c294821f6c693604a4d28002502cadfb6759c)"
+          if git ls-remote --exit-code --tags origin refs/tags/backup/pre-seo-20261130 >/dev/null 2>&1; then
+            echo "tag exists"
+          else
+            git tag backup/pre-seo-20261130 c98c294821f6c693604a4d28002502cadfb6759c
+            git push origin refs/tags/backup/pre-seo-20261130
+          fi
       - name: Compile scripts
         run: python3 -m py_compile scripts/build_seo_share.py scripts/prerender_clean.py scripts/verify_seo_gsc_001.py
       - name: Generate share pages (two passes to reach a fixed point) and registry
