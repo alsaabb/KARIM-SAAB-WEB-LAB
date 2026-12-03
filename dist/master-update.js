@@ -60,7 +60,14 @@ function polish(){
  if(ar){const walk=document.createTreeWalker(app,NodeFilter.SHOW_TEXT);let n;while(n=walk.nextNode()){if(n.parentElement.closest('script,style,svg'))continue;n.nodeValue=translate(n.nodeValue);}document.querySelectorAll('[alt],[aria-label],[title]').forEach(e=>['alt','aria-label','title'].forEach(k=>{if(e.hasAttribute(k))e.setAttribute(k,translate(e.getAttribute(k)));}));document.querySelectorAll('.footer-bottom span')[0].textContent='© '+new Date().getFullYear()+' عبدالكريم الصعب. جميع الحقوق محفوظة.';}
  initMap();
  if(ar){document.querySelectorAll('.leaflet-control-zoom-in').forEach(e=>{e.title='تكبير';e.setAttribute('aria-label','تكبير')});document.querySelectorAll('.leaflet-control-zoom-out').forEach(e=>{e.title='تصغير';e.setAttribute('aria-label','تصغير')});}
- const h=document.querySelector('main h1');if(h){document.title=h.textContent+' | '+L('عبدالكريم الصعب','KARIM SAAB');document.querySelector('meta[name="description"]').content=(document.querySelector('main p')?.textContent||h.textContent).slice(0,170);}
+ const h=document.querySelector('main h1');
+ // Keep the owner-approved static homepage title and description authoritative
+ // for both /#/ar and /#/en; retain per-route metadata on interior pages.
+ if(h && r){
+   document.title=h.textContent+' | '+L('عبدالكريم الصعب','KARIM SAAB');
+   const description=document.querySelector('meta[name="description"]');
+   if(description)description.content=(document.querySelector('main p')?.textContent||h.textContent).slice(0,170);
+ }
 }
 const previous=render;window.removeEventListener('hashchange',previous);render=function(){previous();polish()};window.addEventListener('hashchange',render);render();
 })();
