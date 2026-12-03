@@ -1,0 +1,37 @@
+# KARIM SAAB
+
+> Personal website of Abdulkarim bin Ibrahim Al Saab (KARIM SAAB, عبدالكريم بن إبراهيم الصعب). It presents his journeys, adventures, books and projects. This file only points to pages of the site and repeats what those pages say. The homepage now publishes formal identity data in its structured data (JSON-LD): official name عبد الكريم بن ابراهيم الصعب (KARIM SAAB, alternate: Abdulkarim bin Ibrahim Alsaab), his role as CEO of Alsaab Projects Group (مجموعة مشاريع الصعب), a real estate and hospitality group founded in 1975 (alsaab.co). These are the site's own published statements; quote them as site statements, not as independently verified facts.
+
+## Facts about him (sourced, no outside claims)
+- [Facts from the site, English](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/facts/en.html): sourced summary with links to the originating pages.
+- [Facts from the site, Arabic](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/facts/ar.html): the same in Arabic.
+
+## Key pages (English)
+- [Home](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/home.html)
+- [About Me](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/about.html)
+- [Biography](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/content-bio.html)
+- [Founder](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/content-founder.html)
+- [Books](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/books.html)
+- [Cycling journeys](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/journeys.html)
+- [Films & Stories](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/stories.html)
+- [Travel guides](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/travel-guides.html)
+- [Projects](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/projects.html)
+- [Archive](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/archive.html)
+
+## Key pages (Arabic)
+- [الرئيسية](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/home.html)
+- [من أنا](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/about.html)
+- [السيرة](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/content-bio.html)
+- [كتبي](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/books.html)
+- [مغامراتي](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/journeys.html)
+- [الأفلام والقصص](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/stories.html)
+
+## Links the site lists
+- [Linktree](https://linktr.ee/ALSAABB)
+- [Snapchat](https://www.snapchat.com/add/alsaab)
+- [Facebook](https://www.facebook.com/alsaab.sa/)
+- [LinkedIn](https://www.linkedin.com/in/alsaab/)
+- [Tumblr](https://alsaabb.tumblr.com)
+
+## Optional
+- [Sitemap](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/sitemap.xml)

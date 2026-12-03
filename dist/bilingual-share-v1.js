@@ -165,7 +165,7 @@
     var box=document.createElement('section');
     box.className='ks-share-v1';box.dataset.route=r.route;box.dataset.lang=r.lang;box.dataset.kind=kind;
     box.setAttribute('aria-label',h);
-    box.innerHTML='<div class="ks-share-v1-head"><div><span class="ks-share-v1-eyebrow">KARIM SAAB · '+(kind==='video'?'VIDEO':isBook?'BOOK':'ARTICLE')+'</span><h3>'+h+'</h3></div><p>'+
+    box.innerHTML='<div class="ks-share-v1-head"><div><span class="ks-share-v1-eyebrow">KARIM SAAB · '+(kind==='video'?'VIDEO':isBook?'BOOK':'ARTICLE')+'</span><h3>'+h+'</h3></div><p data-nosnippet>'+
       (lang?(kind==='video'?'شارك رابط الفيديو نفسه.':isBook?'شارك رابط الكتاب نفسه.':'شارك رابط المقال نفسه.'):(kind==='video'?'Share the video link.':isBook?'Share the book link.':'Share the article link.'))+
       ' '+(lang?'لإنستقرام وسناب وتيك توك: اضغط الأيقونة لنسخ الرابط، ثم الصقه داخل التطبيق.':'For Instagram, Snapchat and TikTok: tap an icon to copy the link, then paste it in the app.')+'</p></div>'+
       '<div class="ks-share-v1-buttons" role="group" aria-label="'+h+'">'+
