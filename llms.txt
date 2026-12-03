@@ -1,0 +1,27 @@
+# عبد الكريم بن ابراهيم الصعب | KARIM SAAB
+
+> Official website of Abdulkarim bin Ibrahim Alsaab (KARIM SAAB, عبد الكريم بن ابراهيم الصعب): CEO of Alsaab Projects Group (real estate development and hospitality, founded 1975, https://alsaab.co), and documentarian of around-the-world bicycle adventures and the North Pole.
+> الموقع الرسمي لـ عبد الكريم بن ابراهيم الصعب (KARIM SAAB): الرئيس التنفيذي لمجموعة مشاريع الصعب العقارية والفندقية (تأسست 1975م)، وموثق رحلات المغامرات حول العالم بالدراجة والقطب الشمالي.
+
+## Identity
+- Official Arabic name: عبد الكريم بن ابراهيم الصعب
+- Official English name: KARIM SAAB (alternate: Abdulkarim bin Ibrahim Alsaab)
+- Taglines: مغامرات حول العالم بالدراجة | Around the World by Bicycle | اترك أثرًا قبل أن تغادر | Leave a Good Impact Before You Depart
+- Business entity: مجموعة مشاريع الصعب | Alsaab Projects Group (founded 1975, https://alsaab.co)
+- Nationality: Saudi
+
+## Official accounts (sameAs)
+- [YouTube](https://www.youtube.com/@ALSAABB)
+- [Linktree](https://linktr.ee/ALSAABB)
+- [Manhom profile](https://manhom.com/شخصيات/عبدالكريم-بن-ابراهيم-الصعب/)
+
+## Site
+- [Home (published site)](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/)
+- [llms.txt of the published site](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/llms.txt): page index and sourced facts
+- [Sitemap](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/sitemap.xml)
+
+## Notable documented adventures
+- Japan by bicycle: 1,000 km in twenty days, Tokyo to Hiroshima
+- North Pole expedition
+- Arctic survival in Norway
+- Cycling journeys in several countries, mountaineering, diving and skydiving
