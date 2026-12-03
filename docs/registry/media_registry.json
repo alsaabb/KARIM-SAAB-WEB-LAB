@@ -1,6 +1,6 @@
 {
   "basis": "repository media presence and structured JSON URLs only",
-  "local_asset_count": 58,
+  "local_asset_count": 107,
   "media": [
     {
       "media_id": "local:assets/about-approved.webp",
@@ -399,6 +399,447 @@
       "media_id": "local:assets/hospitality.jpg",
       "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/hospitality.jpg",
       "repository_path": "dist/assets/hospitality.jpg",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/122-day-03.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/122-day-03.webp",
+      "repository_path": "dist/assets/japan2020/122-day-03.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/129-day-06.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/129-day-06.webp",
+      "repository_path": "dist/assets/japan2020/129-day-06.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/131-day-08.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/131-day-08.webp",
+      "repository_path": "dist/assets/japan2020/131-day-08.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/132-day-09.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/132-day-09.webp",
+      "repository_path": "dist/assets/japan2020/132-day-09.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/134-day-07.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/134-day-07.webp",
+      "repository_path": "dist/assets/japan2020/134-day-07.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/135-day-10.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/135-day-10.webp",
+      "repository_path": "dist/assets/japan2020/135-day-10.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/137-day-05.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/137-day-05.webp",
+      "repository_path": "dist/assets/japan2020/137-day-05.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/138-day-11.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/138-day-11.webp",
+      "repository_path": "dist/assets/japan2020/138-day-11.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/142-day-13.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/142-day-13.webp",
+      "repository_path": "dist/assets/japan2020/142-day-13.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/143-day-14.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/143-day-14.webp",
+      "repository_path": "dist/assets/japan2020/143-day-14.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/145-day-17.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/145-day-17.webp",
+      "repository_path": "dist/assets/japan2020/145-day-17.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/146-day-12.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/146-day-12.webp",
+      "repository_path": "dist/assets/japan2020/146-day-12.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/2-day-15.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/2-day-15.webp",
+      "repository_path": "dist/assets/japan2020/2-day-15.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/38-day-01.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/38-day-01.webp",
+      "repository_path": "dist/assets/japan2020/38-day-01.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/59-day-02.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/59-day-02.webp",
+      "repository_path": "dist/assets/japan2020/59-day-02.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/67-day-04.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/67-day-04.webp",
+      "repository_path": "dist/assets/japan2020/67-day-04.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/79-day-16.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/79-day-16.webp",
+      "repository_path": "dist/assets/japan2020/79-day-16.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/1-day-11-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/1-day-11-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/1-day-11-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/11-day-04-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/11-day-04-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/11-day-04-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/11-day-14-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/11-day-14-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/11-day-14-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/12-day-04-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/12-day-04-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/12-day-04-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/14-day-05-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/14-day-05-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/14-day-05-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/16-day-05-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/16-day-05-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/16-day-05-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/16-day-15-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/16-day-15-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/16-day-15-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/17-day-06-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/17-day-06-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/17-day-06-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/18-day-15-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/18-day-15-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/18-day-15-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/19-day-06-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/19-day-06-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/19-day-06-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/19-day-16-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/19-day-16-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/19-day-16-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/21-day-07-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/21-day-07-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/21-day-07-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/22-day-07-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/22-day-07-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/22-day-07-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/22-day-16-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/22-day-16-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/22-day-16-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/23-day-17-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/23-day-17-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/23-day-17-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/25-day-08-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/25-day-08-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/25-day-08-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/25-day-17-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/25-day-17-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/25-day-17-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/26-day-08-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/26-day-08-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/26-day-08-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/28-day-09-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/28-day-09-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/28-day-09-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/29-day-09-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/29-day-09-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/29-day-09-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/3-day-12-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/3-day-12-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/3-day-12-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/31-day-10-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/31-day-10-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/31-day-10-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/32-day-10-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/32-day-10-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/32-day-10-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/33-day-11-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/33-day-11-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/33-day-11-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/4-day-02-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/4-day-02-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/4-day-02-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/4-day-12-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/4-day-12-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/4-day-12-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/6-day-02-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/6-day-02-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/6-day-02-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/6-day-13-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/6-day-13-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/6-day-13-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/7-day-03-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/7-day-03-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/7-day-03-ar.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/8-day-13-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/8-day-13-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/8-day-13-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/9-day-03-en.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/9-day-03-en.webp",
+      "repository_path": "dist/assets/japan2020/covers/9-day-03-en.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/japan2020/covers/9-day-14-ar.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/9-day-14-ar.webp",
+      "repository_path": "dist/assets/japan2020/covers/9-day-14-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
       "type": "image",

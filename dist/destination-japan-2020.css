@@ -1,0 +1,57 @@
+/* KARIM SAAB - Japan journey page. Review only. */
+.ks-jp{font-family:inherit;color:#183049;background:#f8f4ee;line-height:1.9}
+.ks-jp *{box-sizing:border-box}
+.ks-jp-wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.ks-jp-crumb{padding:18px 0 6px;font-size:14px;color:#958065}.ks-jp-crumb a{color:#9b723e;text-decoration:none}
+.ks-jp-hero{display:grid;grid-template-columns:1.1fr .9fr;gap:36px;align-items:center;padding:28px 0 44px}
+.ks-jp-kicker{display:inline-block;letter-spacing:.14em;font-size:12px;color:#9b723e;font-weight:700}
+.ks-jp h1{font-size:clamp(32px,6vw,56px);line-height:1.2;margin:8px 0 14px;color:#142d42}
+.ks-jp h2{font-size:clamp(24px,4vw,34px);margin:0 0 8px;color:#142d42}
+.ks-jp-lead{font-size:18px;margin:0 0 20px}
+.ks-jp-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 22px}
+.ks-jp-facts div{background:#fff;border:1px solid #e6dccb;border-radius:12px;padding:10px 14px}
+.ks-jp-facts b{display:block;font-size:12px;color:#958065;font-weight:600}
+.ks-jp-facts span{font-size:17px;font-weight:700;color:#142d42}
+.ks-jp-cta{display:flex;flex-wrap:wrap;gap:10px}
+.ks-jp-btn{display:inline-block;background:#142d42;color:#fff!important;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:700}
+.ks-jp-btn.alt{background:transparent;color:#142d42!important;border:2px solid #142d42}
+.ks-jp-hero figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 18px 40px rgba(20,45,66,.22);max-height:620px}
+.ks-jp-hero img{display:block;width:100%;height:100%;object-fit:cover;max-height:620px}
+.ks-jp-sec{padding:38px 0;border-top:1px solid #e6dccb}
+.ks-jp-sub{margin:0 0 22px;color:#5b6b7a}
+.ks-jp-route{display:flex;align-items:center;justify-content:space-between;gap:0;margin:26px 0 6px;padding:0;list-style:none;position:relative}
+.ks-jp-route:before{content:"";position:absolute;inset-inline:6%;top:15px;height:3px;background:linear-gradient(90deg,#9b723e,#142d42)}
+.ks-jp-route li{position:relative;text-align:center;flex:1;font-weight:700;color:#142d42;font-size:15px}
+.ks-jp-route li:before{content:"";display:block;width:18px;height:18px;border-radius:50%;background:#9b723e;border:4px solid #f8f4ee;box-shadow:0 0 0 2px #9b723e;margin:6px auto 10px;position:relative}
+.ks-jp-note{font-size:13px;color:#958065;margin-top:8px}
+.ks-jp-days{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.ks-jp-day{background:#fff;border:1px solid #e6dccb;border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.ks-jp-day img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 25%;display:block;background:#142d42}
+.ks-jp-day div{padding:12px 14px;display:flex;flex-direction:column;gap:6px}
+.ks-jp-day strong{font-size:18px;color:#142d42}
+.ks-jp-day a{color:#9b723e;font-size:14px;text-decoration:none;font-weight:600}
+.ks-jp-day a:hover{text-decoration:underline}
+.ks-jp-films{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px;margin-top:20px}
+.ks-jp-film{background:#fff;border:1px solid #e6dccb;border-radius:14px;overflow:hidden;text-decoration:none;color:#183049;display:block}
+.ks-jp-film img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#142d42}
+.ks-jp-film span{display:block;padding:10px 12px;font-size:14px;line-height:1.6}
+.ks-jp-film small{display:block;color:#958065;padding:0 12px 10px}
+.ks-jp-player{position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;background:#000;max-width:860px}
+.ks-jp-player button{all:unset;cursor:pointer;display:block;width:100%;height:100%;position:relative}
+.ks-jp-player img,.ks-jp-player iframe{width:100%;height:100%;border:0;object-fit:cover;display:block}
+.ks-jp-player .pl{position:absolute;inset-inline:0;bottom:0;padding:14px 18px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font-weight:700}
+.ks-jp-book{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:center;background:#142d42;color:#fff;border-radius:20px;padding:26px}
+.ks-jp-book img{width:100%;border-radius:12px;display:block}
+.ks-jp-book h2{color:#fff}.ks-jp-book p{color:#e8eef4}
+.ks-jp-quote{border-inline-start:4px solid #9b723e;padding:4px 16px;margin:14px 0;font-size:17px;color:#fff}
+.ks-jp-book .ks-jp-btn{background:#9b723e}
+.ks-jp-more a{color:#9b723e;font-weight:700}
+@media(max-width:760px){
+ .ks-jp-facts{grid-template-columns:1fr 1fr}.ks-jp-facts div:last-child{grid-column:1/-1}
+ .ks-jp-hero{grid-template-columns:1fr;gap:20px}
+ .ks-jp-hero figure{order:-1;max-height:420px}
+ .ks-jp-book{grid-template-columns:1fr}.ks-jp-book img{max-width:220px;margin:0 auto}
+ .ks-jp-days{grid-template-columns:repeat(2,1fr);gap:12px}
+ .ks-jp-films{grid-template-columns:1fr 1fr;gap:12px}
+ .ks-jp-route{font-size:13px}.ks-jp-route li{font-size:13px}
+}
