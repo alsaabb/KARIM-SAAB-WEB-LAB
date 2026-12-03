@@ -64,6 +64,15 @@ class HomepageMetadataTest(unittest.TestCase):
         share = (DIST / "bilingual-share-v1.js").read_text(encoding="utf-8")
         self.assertIn('<p data-nosnippet>', share)
 
+    def test_late_render_wrapper_does_not_override_homepage_metadata(self):
+        # The last loaded wrapper used to replace the homepage title/description
+        # after enhancements.js restored the approved static title.
+        js = (DIST / "master-update.js").read_text(encoding="utf-8")
+        self.assertIn("if(h && r){", js)
+        self.assertIn('const ar=state.lang===\'ar\',r=state.route.split(\'?\')[0]', js)
+        self.assertIn('document.title=h.textContent', js)
+        self.assertIn('if(description)description.content=', js)
+
     def test_root_remains_unindexed_redirect(self):
         root = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('<meta name="robots" content="noindex,follow">', root)
