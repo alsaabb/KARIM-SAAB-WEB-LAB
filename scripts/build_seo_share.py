@@ -23,7 +23,7 @@ SHARE = DIST / "share"
 BASE = "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/"
 SCHEMA = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", SCHEMA)
-TODAY = "2026-11-17"
+TODAY = "2026-11-30"
 OWNER = {"ar": "عبدالكريم بن إبراهيم الصعب", "en": "KARIM SAAB"}
 PLACEHOLDERS = ("المحتوى قيد المراجعة", "Content under review")
 REDIRECT_SCRIPT = re.compile(
@@ -182,6 +182,92 @@ def enrich_home(path: Path, lang: str, source: str) -> str:
     return append_inside_page(source, fragment)
 
 
+H1_RE = re.compile(r"<h1[^>]*>(.*?)</h1>", re.I | re.S)
+GROUPS = {}
+PRERENDER = {}
+
+
+def load_prerender():
+    """Fragments captured from the live SPA render (same content visitors see). See scripts/prerender_capture.cjs."""
+    PRERENDER.clear()
+    for part in sorted((ROOT / "data" / "prerender").glob("prerender-*.json")):
+        PRERENDER.update(json.loads(part.read_text(encoding="utf-8")))
+
+
+def _plain(fragment: str) -> str:
+    return unescape(re.sub(r"<[^>]+>", "", fragment)).strip()
+
+
+def build_groups():
+    """Group indexable share pages by stem prefix for ring-style related links."""
+    GROUPS.clear()
+    titles = {}
+    for lang in ("ar", "en"):
+        for f in sorted((SHARE / lang).glob("*.html")):
+            text = f.read_text(encoding="utf-8")
+            if "noindex" in get_meta(text, ROBOTS).lower() or any(x in text for x in PLACEHOLDERS) and "ks-seo-source-content" not in text:
+                continue
+            h1 = H1_RE.search(text)
+            titles[(lang, f.stem)] = _plain(h1.group(1)) if h1 else f.stem
+            GROUPS.setdefault((lang, f.stem.split("-")[0]), []).append(f.stem)
+    return titles
+
+
+def seo_extras(out: str, lang: str, stem: str, url: str, title: str, description: str, titles: dict):
+    """Idempotent, content-preserving enhancements: main landmark, breadcrumbs, related links, image sizes."""
+    home_href = BASE + "share/" + lang + "/home.html"
+    home_name = "الرئيسية" if lang == "ar" else "Home"
+    head, tail = out.split("</head>", 1)
+    if "<main" not in tail:
+        tail = tail.replace("<body>", "<body><main>", 1).replace("</body>", "</main></body>", 1)
+    if 'id="ks-breadcrumb"' not in tail and stem != "home":
+        crumb = ('<nav id="ks-breadcrumb" aria-label="' + ("مسار التنقل" if lang == "ar" else "Breadcrumb") + '">'
+                 '<a href="' + home_href + '">' + home_name + '</a> / <span aria-current="page">' +
+                 escape(_plain(H1_RE.search(tail).group(1)) if H1_RE.search(tail) else title) + '</span></nav>')
+        tail = tail.replace("<main>", "<main>" + crumb, 1)
+    ring = GROUPS.get((lang, stem.split("-")[0]), [])
+    if 'id="ks-related"' not in tail and stem in ring and len(ring) > 1:
+        i = ring.index(stem)
+        picks = []
+        for step in (1, 2, 3, -1, -2, -3):
+            q = ring[(i + step) % len(ring)]
+            if q != stem and q not in picks:
+                picks.append(q)
+        lis = "".join('<li><a href="' + BASE + "share/" + lang + "/" + q + '.html">' +
+                      escape(titles.get((lang, q), q)) + "</a></li>" for q in picks)
+        sec = ('<nav id="ks-related" aria-label="' + ("صفحات ذات صلة" if lang == "ar" else "Related pages") + '"><h2>' +
+               ("صفحات ذات صلة" if lang == "ar" else "Related pages") + "</h2><ul>" + lis +
+               '</ul><p><a href="' + home_href + '">' + home_name + "</a></p></nav>")
+        tail = tail.replace("</main>", sec + "</main>", 1)
+    # YouTube thumbnails: known intrinsic size, above-the-fold, so eager + sized (prevents CLS).
+    def fix_img(m):
+        tag = m.group(0)
+        if "i.ytimg.com" in tag and "width=" not in tag:
+            tag = tag.replace("<img ", '<img width="480" height="360" ', 1)
+        if "i.ytimg.com" in tag and 'loading="lazy"' in tag:
+            tag = tag.replace('loading="lazy"', 'loading="eager" fetchpriority="high"')
+        return tag
+    tail = re.sub(r"<img\b[^>]*>", fix_img, tail)
+    if ".video{" in head and "height:auto" not in head:
+        head = head.replace(".video{", ".video{height:auto;aspect-ratio:4/3;", 1)
+    if 'rel="icon"' not in head:
+        head += '\n<link rel="icon" href="' + BASE + 'assets/mark.svg" type="image/svg+xml">'
+    return head + "</head>" + tail
+
+
+def tune_text(title: str, description: str, eyebrow: str):
+    if len(title) > 65 and title.endswith(" | KARIM SAAB"):
+        title = title[:-len(" | KARIM SAAB")]
+    if len(description) > 170:
+        cut = description[:160].rsplit(" ", 1)[0].rstrip(" ,;:-—")
+        description = cut + "…"
+    elif len(description) < 50 and eyebrow and eyebrow not in description:
+        cand = description.rstrip() + (" " if description.endswith((".", "!", "?", "؟")) else ". ") + eyebrow
+        if len(cand) >= 50:
+            description = cand
+    return title, description
+
+
 def make_share(path: Path, raw: str, data: dict, title_counts: Counter,
                description_counts: Counter):
     lang = path.parent.name
@@ -237,6 +323,14 @@ def make_share(path: Path, raw: str, data: dict, title_counts: Counter,
                     out = append_inside_page(out, '<section id="ks-seo-source-content"><h2>' +
                         ("موضوعات مرتبطة" if lang == "ar" else "Related topics") +
                         '</h2><ul>' + ''.join(refs) + '</ul></section>')
+    frag = PRERENDER.get(lang + "/" + path.stem)
+    if frag and 'id="ks-prerender"' not in out and 'id="ks-seo-source-content"' not in out:
+        out = append_inside_page(out, '<section id="ks-prerender">' + frag + '</section>')
+    pi = out.find('<section id="ks-prerender">')
+    if pi >= 0:
+        pe = out.find("</main>", pi)
+        pe = len(out) if pe < 0 else pe
+        out = out[:pi] + out[pi:pe].replace("<h1", "<h2").replace("</h1>", "</h2>") + out[pe:]
     if video_id and (path.stem.endswith("-video") or path.stem in ("story-wild-boar-greece", "story-arctic-survival-norway", "story-reindeer-close-call-norway")):
         if not re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id):
             raise ValueError("Invalid video ID: " + video_id)
@@ -256,6 +350,8 @@ def make_share(path: Path, raw: str, data: dict, title_counts: Counter,
     # Explicit review placeholders are not useful indexable documents.
     placeholder = any(p in description for p in PLACEHOLDERS) and not long_content
     deliberate_noindex = "noindex" in original_robots.lower() or placeholder
+    eb = re.search(r"<body>\s*(?:<main>)?\s*(?:<nav id=\"ks-breadcrumb\".*?</nav>)?\s*<p>(.*?)</p>", out, re.S)
+    title, description = tune_text(title, description, _plain(eb.group(1)) if eb else "")
     head, tail = out.split("</head>", 1)
     head = CANONICAL_ALTERNATES.sub("", head)
     head = ROBOTS.sub("", head)
@@ -285,7 +381,10 @@ def make_share(path: Path, raw: str, data: dict, title_counts: Counter,
     else:
         graph.append({"@type": "WebPage", "name": title,
                       "description": description, "inLanguage": lang, "url": url})
-    if has_long_article or video_id:
+    if path.stem == "about":
+        graph.append({"@type": "ProfilePage", "name": title, "url": url, "inLanguage": lang,
+                      "mainEntity": {"@type": "Person", "name": OWNER[lang]}})
+    if path.stem != "home":
         graph.append({"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1,
              "name": "الرئيسية" if lang == "ar" else "Home",
@@ -306,6 +405,9 @@ def make_share(path: Path, raw: str, data: dict, title_counts: Counter,
                                ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c") +
                     "</script>")
     out = head + "\n" + "\n".join(metadata) + "\n</head>" + tail
+    if "twitter:card" not in out:
+        out = out.replace("<title>", '<meta name="twitter:card" content="summary_large_image">\n<title>', 1)
+    out = seo_extras(out, lang, path.stem, url, title, description, TITLES)
     return out, deliberate_noindex, has_long_article
 
 
@@ -341,6 +443,9 @@ def make_sitemap(original: str, excluded: set[str], changed: set[str]) -> str:
 
 
 def generate(write: bool):
+    global TITLES
+    TITLES = build_groups()
+    load_prerender()
     data = {
         "story": load_json("data/stories-road-v1.json"),
         "athos": load_json("data/destination-mount-athos-greece.json"),
@@ -359,7 +464,7 @@ def generate(write: bool):
     expected_pairs = {p.name for p in files if p.parent.name == "ar"}
     assert expected_pairs == {p.name for p in files if p.parent.name == "en"}, "Unpaired language paths"
     titles, descriptions = Counter(), Counter()
-    changes, excluded = {}, set()
+    changes, excluded, content_changed = {}, set(), set()
     enriched = 0
     thin = []
     for page in files:
@@ -374,9 +479,11 @@ def generate(write: bool):
             thin.append(page.relative_to(ROOT).as_posix())
         if built != raw:
             changes[page] = built
+            if 'id="ks-prerender"' in built and 'id="ks-prerender"' not in raw:
+                content_changed.add(BASE + page.relative_to(DIST).as_posix())
     sitemap_path = DIST / "sitemap.xml"
     old_map = sitemap_path.read_text(encoding="utf-8")
-    new_map = make_sitemap(old_map, excluded, {BASE + p.relative_to(DIST).as_posix() for p in changes})
+    new_map = make_sitemap(old_map, excluded, content_changed)
     report = [
         "# SEO-GSC-001: verified-source publishing audit",
         "",
