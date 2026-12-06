@@ -51,7 +51,10 @@ def render() -> str:
         if not path.is_file():
             raise FileNotFoundError(f"Missing CSS source: {path}")
         parts.append(f"\n/* {path.name} */\n" + path.read_text(encoding="utf-8"))
-    return compress_css("\n".join(parts))
+    bundled = compress_css("\n".join(parts))
+    # End with exactly one newline so web editors, which normalize file
+    # endings, do not make the checked-in bundle look stale.
+    return bundled.rstrip("\n") + "\n"
 
 
 def main() -> int:
