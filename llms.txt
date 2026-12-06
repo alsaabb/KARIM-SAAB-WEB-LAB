@@ -30,3 +30,8 @@
 - [Home (published site)](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/)
 - [llms.txt of the published site](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/llms.txt): page index and sourced facts
 - [Sitemap](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/sitemap.xml)
+
+## Official identity (English)
+- **Name:** KARIM SAAB (Abdulkarim bin Ibrahim Alsaab)
+- **Profile:** Saudi Real Estate Developer, CEO of Alsaab Projects Group (Est. 1975), Author, and Around the World by Bicycle & Polar Expedition Documentarian.
+- **Official taglines:** Around the World by Bicycle | Leave a Good Impact Before You Depart
