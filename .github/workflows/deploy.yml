@@ -29,6 +29,7 @@ jobs:
           mkdir -p _site
           cp index.html _site/index.html
           cp llms.txt _site/llms.txt
+          cp robots.txt _site/robots.txt
           cp -a dist _site/dist
           touch _site/.nojekyll
       - name: Configure Pages
