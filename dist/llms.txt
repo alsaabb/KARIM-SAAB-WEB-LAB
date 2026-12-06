@@ -1,8 +1,26 @@
-# KARIM SAAB
+# عبد الكريم بن ابراهيم الصعب | KARIM SAAB
 
-> Personal website of Abdulkarim bin Ibrahim Al Saab (KARIM SAAB, عبدالكريم بن إبراهيم الصعب). It presents his journeys, adventures, books and projects. This file only points to pages of the site and repeats what those pages say. The homepage now publishes formal identity data in its structured data (JSON-LD): official name عبد الكريم بن ابراهيم الصعب (KARIM SAAB, alternate: Abdulkarim bin Ibrahim Alsaab), his role as CEO of Alsaab Projects Group (مجموعة مشاريع الصعب), a real estate and hospitality group founded in 1975 (alsaab.co). These are the site's own published statements; quote them as site statements, not as independently verified facts.
+> الموقع الرسمي لـ عبد الكريم بن ابراهيم الصعب (KARIM SAAB / Abdulkarim bin Ibrahim Alsaab): رجل أعمال ومطور عقاري سعودي، الرئيس التنفيذي لمجموعة مشاريع الصعب العقارية والفندقية (تأسست 1975م)، وموثق رحلات المغامرات حول العالم بالدراجة والقطب الشمالي.
 
-## Facts about him (sourced, no outside claims)
+## الهوية والرسالة المعتمدة
+- **الاسم الرسمي بالعربية:** عبد الكريم بن ابراهيم الصعب
+- **الاسم الرسمي بالإنجليزية:** KARIM SAAB (Abdulkarim bin Ibrahim Alsaab)
+- **الجنسية:** المملكة العربية السعودية (Saudi Arabia)
+- **الشعارات الرسمية:**
+  - مغامرات حول العالم بالدراجة | Around the World by Bicycle
+  - اترك أثرًا قبل أن تغادر | Leave a Good Impact Before You Depart
+
+## القطاعات والمشاريع
+- **الموقع الشخصي والتوثيقي:** [https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/)
+- **مجموعة مشاريع الصعب (Alsaab Projects Group):** [https://alsaab.co](https://alsaab.co) (مشاريع الصعب السكنية، مشاريع الصعب الفندقية، وشركة آفاق الإعمار للتطوير العمراني المحدودة).
+- **المؤلفات:** كتاب «كنت 150 كجم»، ومخطوطات توثيقية في السيرة الذاتية وأدب الرحلات.
+
+## القنوات والحسابات الرسمية الموثقة
+- **YouTube (@ALSAABB):** [https://www.youtube.com/@ALSAABB](https://www.youtube.com/@ALSAABB)
+- **Linktree:** [https://linktr.ee/ALSAABB](https://linktr.ee/ALSAABB)
+- **الملف التعريفي في منصة من هم:** [https://manhom.com/شخصيات/عبدالكريم-بن-ابراهيم-الصعب/](https://manhom.com/شخصيات/عبدالكريم-بن-ابراهيم-الصعب/)
+
+## Facts about him (sourced, from the site itself)
 - [Facts from the site, English](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/facts/en.html): sourced summary with links to the originating pages.
 - [Facts from the site, Arabic](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/facts/ar.html): the same in Arabic.
 
