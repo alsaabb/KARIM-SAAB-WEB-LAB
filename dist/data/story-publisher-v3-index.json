@@ -2,6 +2,20 @@
   "schema_version": "3.0",
   "entries": [
     {
+      "route": "story/got-hash-wrong-guy",
+      "youtube_id": "V3Sh8ifCDXA",
+      "title_ar": "قال لي: معك حشيش؟! وجوابي أفحمه | عبد الكريم الصعب",
+      "title_en": "\"Got hash?!\" - my answer shut him up | KARIM SAAB",
+      "description_ar": "رجل ظنّني تاجر حشيش لأني مبهذل بالسفر.. فسمع جواب ما نساه. قصة واقعية فيها موعظة وضحك | عبد الكريم الصعب",
+      "description_en": "A stranger thought I sold hash because I looked scruffy. My answer, a lesson in judging by looks, told with humor | KARIM SAAB",
+      "poster_asset_ar": "assets/stories/got-hash-wrong-guy/ar-cover-v01.webp",
+      "poster_asset_en": "assets/stories/got-hash-wrong-guy/en-cover-v01.webp",
+      "poster_width": 1672,
+      "poster_height": 941,
+      "source": "data/story-v3-got-hash-wrong-guy-v01.json",
+      "source_fingerprint": "66654badd53ac059fc54ba007fac8654195f06b126bd9d76c83e52978a0ff111"
+    },
+    {
       "route": "story/shin-osaka-greased-hands-victory",
       "youtube_id": "gNyXpyaZMs4",
       "title_ar": "شحم الدراجة وطعم الانتصار في محطة أوساكا! | رحلة اليابان",
