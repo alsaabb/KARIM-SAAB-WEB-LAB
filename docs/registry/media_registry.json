@@ -1,6 +1,6 @@
 {
   "basis": "repository media presence and structured JSON URLs only",
-  "local_asset_count": 144,
+  "local_asset_count": 152,
   "media": [
     {
       "media_id": "local:assets/about-approved.webp",
@@ -189,6 +189,78 @@
         "journey/legacy-9",
         "shop/item/product-tshirts"
       ]
+    },
+    {
+      "media_id": "local:assets/france2018/day-01.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/day-01.webp",
+      "repository_path": "dist/assets/france2018/day-01.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/france2018/day-02.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/day-02.webp",
+      "repository_path": "dist/assets/france2018/day-02.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/france2018/day-03.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/day-03.webp",
+      "repository_path": "dist/assets/france2018/day-03.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/france2018/day-04.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/day-04.webp",
+      "repository_path": "dist/assets/france2018/day-04.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/france2018/day-05.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/day-05.webp",
+      "repository_path": "dist/assets/france2018/day-05.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/france2018/day-06.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/day-06.webp",
+      "repository_path": "dist/assets/france2018/day-06.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/france2018/day-07.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/day-07.webp",
+      "repository_path": "dist/assets/france2018/day-07.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/france2018/hero.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/hero.webp",
+      "repository_path": "dist/assets/france2018/hero.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
     },
     {
       "media_id": "local:assets/happiness/happiness-not-for-sale-youtube-poster.jpg",
