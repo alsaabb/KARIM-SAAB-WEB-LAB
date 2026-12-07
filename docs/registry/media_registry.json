@@ -1,6 +1,6 @@
 {
   "basis": "repository media presence and structured JSON URLs only",
-  "local_asset_count": 107,
+  "local_asset_count": 109,
   "media": [
     {
       "media_id": "local:assets/about-approved.webp",
@@ -1100,6 +1100,28 @@
       "used_by_routes_from_share_or_library": [
         "stories-road",
         "story/arctic-survival-norway"
+      ]
+    },
+    {
+      "media_id": "local:assets/stories/got-hash-wrong-guy/ar-cover-v01.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/got-hash-wrong-guy/ar-cover-v01.webp",
+      "repository_path": "dist/assets/stories/got-hash-wrong-guy/ar-cover-v01.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "story/got-hash-wrong-guy"
+      ]
+    },
+    {
+      "media_id": "local:assets/stories/got-hash-wrong-guy/en-cover-v01.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/got-hash-wrong-guy/en-cover-v01.webp",
+      "repository_path": "dist/assets/stories/got-hash-wrong-guy/en-cover-v01.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "story/got-hash-wrong-guy"
       ]
     },
     {
