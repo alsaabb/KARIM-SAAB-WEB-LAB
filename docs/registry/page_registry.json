@@ -1587,7 +1587,7 @@
       }
     },
     {
-      "editorial_status": "index",
+      "editorial_status": "source",
       "hash_urls": {
         "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/ar/content/archive-40",
         "en": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/en/content/archive-40"
@@ -1616,7 +1616,7 @@
       }
     },
     {
-      "editorial_status": "index",
+      "editorial_status": "source",
       "hash_urls": {
         "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/ar/content/archive-41",
         "en": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/en/content/archive-41"
@@ -1645,7 +1645,7 @@
       }
     },
     {
-      "editorial_status": "index",
+      "editorial_status": "source",
       "hash_urls": {
         "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/ar/content/archive-42",
         "en": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/en/content/archive-42"
@@ -1674,7 +1674,7 @@
       }
     },
     {
-      "editorial_status": "index",
+      "editorial_status": "source",
       "hash_urls": {
         "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/ar/content/archive-43",
         "en": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/en/content/archive-43"
@@ -1703,7 +1703,7 @@
       }
     },
     {
-      "editorial_status": "index",
+      "editorial_status": "source",
       "hash_urls": {
         "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/ar/content/archive-44",
         "en": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/en/content/archive-44"
@@ -2637,6 +2637,78 @@
       }
     },
     {
+      "additional_share_pages": [
+        {
+          "file": "dist/share/ar/media-cars.html",
+          "language": "ar",
+          "noindex": false,
+          "sitemap": true,
+          "url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/media-cars.html"
+        },
+        {
+          "file": "dist/share/ar/media-expos.html",
+          "language": "ar",
+          "noindex": false,
+          "sitemap": true,
+          "url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/media-expos.html"
+        },
+        {
+          "file": "dist/share/ar/media-press.html",
+          "language": "ar",
+          "noindex": false,
+          "sitemap": true,
+          "url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/media-press.html"
+        },
+        {
+          "file": "dist/share/ar/media-seminars.html",
+          "language": "ar",
+          "noindex": false,
+          "sitemap": true,
+          "url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/media-seminars.html"
+        },
+        {
+          "file": "dist/share/ar/media-visits.html",
+          "language": "ar",
+          "noindex": false,
+          "sitemap": true,
+          "url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/media-visits.html"
+        },
+        {
+          "file": "dist/share/en/media-cars.html",
+          "language": "en",
+          "noindex": false,
+          "sitemap": true,
+          "url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/media-cars.html"
+        },
+        {
+          "file": "dist/share/en/media-expos.html",
+          "language": "en",
+          "noindex": false,
+          "sitemap": true,
+          "url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/media-expos.html"
+        },
+        {
+          "file": "dist/share/en/media-press.html",
+          "language": "en",
+          "noindex": false,
+          "sitemap": true,
+          "url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/media-press.html"
+        },
+        {
+          "file": "dist/share/en/media-seminars.html",
+          "language": "en",
+          "noindex": false,
+          "sitemap": true,
+          "url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/media-seminars.html"
+        },
+        {
+          "file": "dist/share/en/media-visits.html",
+          "language": "en",
+          "noindex": false,
+          "sitemap": true,
+          "url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/media-visits.html"
+        }
+      ],
       "editorial_status": "index",
       "hash_urls": {
         "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/ar/content/media-center",
@@ -2658,7 +2730,17 @@
       "source_files": [
         "dist/content.js",
         "dist/share/ar/content-media-center.html",
-        "dist/share/en/content-media-center.html"
+        "dist/share/ar/media-cars.html",
+        "dist/share/ar/media-expos.html",
+        "dist/share/ar/media-press.html",
+        "dist/share/ar/media-seminars.html",
+        "dist/share/ar/media-visits.html",
+        "dist/share/en/content-media-center.html",
+        "dist/share/en/media-cars.html",
+        "dist/share/en/media-expos.html",
+        "dist/share/en/media-press.html",
+        "dist/share/en/media-seminars.html",
+        "dist/share/en/media-visits.html"
       ],
       "title": {
         "ar": "المركز الإعلامي | عبدالكريم الصعب",
@@ -6447,8 +6529,8 @@
     }
   ],
   "schema_version": "1.0",
-  "share_html_count": 438,
-  "sitemap_url_count": 433,
+  "share_html_count": 448,
+  "sitemap_url_count": 443,
   "sources": [
     "dist/share/ar/*.html",
     "dist/share/en/*.html",
