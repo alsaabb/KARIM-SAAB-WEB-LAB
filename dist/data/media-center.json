@@ -1,0 +1,439 @@
+{
+ "pages": [
+  {
+   "slug": "seminars",
+   "content_id": "archive-40",
+   "title_ar": "ندوات عقارية",
+   "title_en": "Real Estate Seminars",
+   "intro_ar": "صور من «منتدى تطوير الأحياء السكنية: الواقع والمأمول»، الذي نظمته اللجنة العقارية بالغرفة التجارية الصناعية بالرياض يوم السبت 11 ربيع الآخر 1423هـ الموافق 22 يونيو 2002م في مركز الأمير سلمان الاجتماعي بالرياض. غطّت المنتدى صحف ومجلات، وتجد تغطياتها في صفحة المقابلات الصحفية.",
+   "intro_en": "Photos from the forum “Developing Residential Neighbourhoods: Reality and Aspirations”, organised by the Real Estate Committee of the Riyadh Chamber of Commerce and Industry on Saturday 22 June 2002 (11 Rabi' al-Thani 1423 AH) at the Prince Salman Social Center in Riyadh. Newspapers and magazines covered it; see the Press Interviews page.",
+   "items": [
+    {
+     "image": "assets/media-center/seminar-poster.webp",
+     "width": 1404,
+     "height": 1044,
+     "title_ar": "ملصق المنتدى",
+     "title_en": "Forum poster",
+     "meta_ar": "السبت 11 ربيع الآخر 1423هـ، الموافق 22 يونيو 2002م، مركز الأمير سلمان الاجتماعي بالرياض",
+     "meta_en": "Saturday 22 June 2002 (11 Rabi' al-Thani 1423 AH), Prince Salman Social Center, Riyadh",
+     "alt_ar": "ملصق منتدى تطوير الأحياء السكنية: الواقع والمأمول",
+     "alt_en": "Poster of the forum Developing Residential Neighbourhoods: Reality and Aspirations"
+    },
+    {
+     "image": "assets/media-center/seminar-02.webp",
+     "width": 1600,
+     "height": 1067,
+     "title_ar": "منصة المنتدى",
+     "title_en": "The forum stage",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "منصة المنتدى وخلفها لوحة المنتدى",
+     "alt_en": "The forum stage with the event backdrop"
+    },
+    {
+     "image": "assets/media-center/seminar-03.webp",
+     "width": 1600,
+     "height": 1067,
+     "title_ar": "طاولة المتحدثين",
+     "title_en": "The speakers' table",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "طاولة المتحدثين في منتدى تطوير الأحياء السكنية",
+     "alt_en": "Speakers seated at the forum table"
+    },
+    {
+     "image": "assets/media-center/seminar-04.webp",
+     "width": 1600,
+     "height": 1067,
+     "title_ar": "قاعة المنتدى",
+     "title_en": "The forum hall",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "الحضور في قاعة المنتدى",
+     "alt_en": "Attendees in the forum hall"
+    },
+    {
+     "image": "assets/media-center/seminar-05.webp",
+     "width": 1600,
+     "height": 1067,
+     "title_ar": "وصول الضيوف",
+     "title_en": "Arrival of guests",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "وصول الضيوف إلى مركز الأمير سلمان الاجتماعي",
+     "alt_en": "Guests arriving at the Prince Salman Social Center"
+    },
+    {
+     "image": "assets/media-center/seminar-06.webp",
+     "width": 1600,
+     "height": 1067,
+     "title_ar": "كلمة في المنتدى",
+     "title_en": "A speech at the forum",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "متحدث خلف المنبر في المنتدى",
+     "alt_en": "A speaker at the podium during the forum"
+    },
+    {
+     "image": "assets/media-center/seminar-07.webp",
+     "width": 1600,
+     "height": 1067,
+     "title_ar": "تكريم",
+     "title_en": "A presentation of an award",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "تقديم درع تكريم في المنتدى",
+     "alt_en": "A commemorative shield presented at the forum"
+    },
+    {
+     "image": "assets/media-center/seminar-08.webp",
+     "width": 1600,
+     "height": 1067,
+     "title_ar": "جلسة المنتدى",
+     "title_en": "A forum session",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "جلسة من جلسات المنتدى",
+     "alt_en": "A session of the forum"
+    },
+    {
+     "image": "assets/media-center/seminar-09.webp",
+     "width": 1472,
+     "height": 982,
+     "title_ar": "مداخلة من الحضور",
+     "title_en": "A comment from the audience",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "مداخلة من أحد الحضور",
+     "alt_en": "An attendee speaking during the discussion"
+    },
+    {
+     "image": "assets/media-center/seminar-10.webp",
+     "width": 1152,
+     "height": 864,
+     "title_ar": "قاعة المنتدى والمنبر",
+     "title_en": "The hall and podium",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "متحدث على المنبر في قاعة مركز الأمير سلمان",
+     "alt_en": "A speaker at the podium in the Prince Salman Center hall"
+    }
+   ]
+  },
+  {
+   "slug": "press",
+   "content_id": "archive-42",
+   "title_ar": "مقابلات صحفية",
+   "title_en": "Press Interviews",
+   "intro_ar": "تغطيات صحفية من الصحف والمجلات بين عامي 2002 و2009، منقولة من صور الأوراق الأصلية. العناوين والبيانات المكتوبة تحت كل صورة مأخوذة كما تظهر في الصفحة، وما لم يظهر في الصورة لم نذكره.",
+   "intro_en": "Newspaper and magazine coverage from 2002 to 2009, taken from scans of the original pages. The headlines and details under each image are as they appear on the page; anything not visible in the image is not stated.",
+   "items": [
+    {
+     "image": "assets/media-center/press-alriyadh-2002-06-24.webp",
+     "width": 767,
+     "height": 1213,
+     "title_ar": "منتدى تطوير الأحياء السكنية يطالب بضرورة النظر في ارتفاع أسعار الأراضي",
+     "title_en": "Residential neighbourhoods forum calls for attention to rising land prices",
+     "meta_ar": "جريدة الرياض، الاثنين 24 يونيو 2002، العدد 12418، ص4. تغطية: عبدالعزيز الربيعي",
+     "meta_en": "Al-Riyadh newspaper, Monday 24 June 2002, issue 12418, p. 4. Coverage by Abdulaziz Al-Rubai",
+     "alt_ar": "صفحة من جريدة الرياض عن منتدى تطوير الأحياء السكنية",
+     "alt_en": "Page of Al-Riyadh newspaper about the residential neighbourhoods forum"
+    },
+    {
+     "image": "assets/media-center/press-magazine-2002-forum-report.webp",
+     "width": 1202,
+     "height": 2000,
+     "title_ar": "مدننا الجميلة.. كيف تستعيد خصوبتها الاجتماعية؟! (وقائع منتدى تطوير الأحياء السكنية بالرياض)",
+     "title_en": "Our beautiful cities: how can they regain their social fertility? (Proceedings of the Riyadh residential neighbourhoods forum)",
+     "meta_ar": "مجلة (اسمها غير ظاهر في الصورة)، العدد 478، يوليو 2002م، ربيع الآخر 1423هـ",
+     "meta_en": "Magazine (name not visible in the scan), issue 478, July 2002 (Rabi' al-Thani 1423 AH)",
+     "alt_ar": "صفحة من مجلة عن وقائع منتدى تطوير الأحياء السكنية",
+     "alt_en": "Magazine page on the proceedings of the residential neighbourhoods forum"
+    },
+    {
+     "image": "assets/media-center/press-taghtiya-2002-forum-p14.webp",
+     "width": 1500,
+     "height": 1978,
+     "title_ar": "منتدى تطوير الأحياء السكنية.. (بقية العنوان مقصوصة في الصورة)",
+     "title_en": "Residential neighbourhoods forum (the rest of the headline is cropped in the scan)",
+     "meta_ar": "باب «تغطية»، العدد العشرون، السنة الثانية، يوليو 2002م، جمادى الأولى 1423هـ، ص14. نظمته اللجنة العقارية في غرفة الرياض",
+     "meta_en": "“Coverage” section, issue 20, year 2, July 2002 (Jumada al-Ula 1423 AH), p. 14. Organised by the Real Estate Committee of the Riyadh Chamber",
+     "alt_ar": "صفحة 14 من مجلة تغطية عن المنتدى",
+     "alt_en": "Page 14 of a magazine on the forum"
+    },
+    {
+     "image": "assets/media-center/press-taghtiya-2002-saab-p18.webp",
+     "width": 1415,
+     "height": 1840,
+     "title_ar": "الصعب: عوائق رسمية أمام المطورين.. وهذه هي الحلول",
+     "title_en": "Al Saab: official obstacles facing developers, and these are the solutions",
+     "meta_ar": "باب «تغطية»، العدد العشرون، السنة الثانية، يوليو 2002م، جمادى الأولى 1423هـ، ص18",
+     "meta_en": "“Coverage” section, issue 20, year 2, July 2002 (Jumada al-Ula 1423 AH), p. 18",
+     "alt_ar": "صفحة 18 من مجلة تغطية، عوائق رسمية أمام المطورين والحلول",
+     "alt_en": "Page 18 of a magazine: official obstacles facing developers and solutions"
+    },
+    {
+     "image": "assets/media-center/press-alammar-saab-interview.webp",
+     "width": 1007,
+     "height": 1116,
+     "title_ar": "الصعب في حوار مع (العمار): الأمير سلمان حريص لأن تكون مدينة الرياض كوكبة المدائن",
+     "title_en": "Al Saab in an interview with Al-Ammar: Prince Salman is keen for Riyadh to be the constellation of cities",
+     "meta_ar": "جريدة العمار، كتب: سعيد النائر. الحوار مع الأستاذ عبدالكريم إبراهيم الصعب، ويكمل في ص8. التاريخ غير ظاهر",
+     "meta_en": "Al-Ammar newspaper, by Saeed Al-Nayer. Interview with Abdulkarim Ibrahim Al Saab, continued on p. 8. Date not visible",
+     "alt_ar": "الصفحة الأولى من جريدة العمار وفيها حوار مع عبدالكريم الصعب",
+     "alt_en": "Front page of Al-Ammar newspaper with an interview with Abdulkarim Al Saab"
+    },
+    {
+     "image": "assets/media-center/press-aqar-wa-bina-interview.webp",
+     "width": 885,
+     "height": 1213,
+     "title_ar": "الصعب: لم ينصفنا إلا أمير مدينة الرياض وأمينها.. وفي كتابة العدل لم نجد التعاون إلا من الرئيس!",
+     "title_en": "Al Saab: only the Governor of Riyadh and its Mayor treated us fairly, and at the notary office we found cooperation only from the head",
+     "meta_ar": "«عقار وبناء»، ص6. حاوره: محمد العبيد، تصوير: محمد عوض. التاريخ غير ظاهر",
+     "meta_en": "“Aqar wa Bina” (Real Estate and Construction), p. 6. Interview by Mohammed Al-Obaid, photos by Mohammed Awad. Date not visible",
+     "alt_ar": "صفحة 6 من عقار وبناء، حوار مع الصعب",
+     "alt_en": "Page 6 of Aqar wa Bina: interview with Al Saab"
+    },
+    {
+     "image": "assets/media-center/press-interview-page-sudan.webp",
+     "width": 1318,
+     "height": 792,
+     "title_ar": "مقابلة صحفية (صفحة داخلية)",
+     "title_en": "Press interview (inner page)",
+     "meta_ar": "اسم الصحيفة والتاريخ وعنوان المقابلة غير ظاهرة في الصورة. يظهر في نصها ذكر الاستثمار والسودان ومشاريع سكنية",
+     "meta_en": "Newspaper name, date and headline are not visible in the scan. Its text mentions investment, Sudan and residential projects",
+     "alt_ar": "صفحة داخلية من مقابلة صحفية مع صورتي مشروعين سكنيين",
+     "alt_en": "Inner page of a press interview with two photos of residential projects"
+    },
+    {
+     "image": "assets/media-center/press-aljazirah-spring-flowers.webp",
+     "width": 1558,
+     "height": 946,
+     "title_ar": "مشاريع عبدالكريم الصعب السكنية تطرح مشروع (فلل زهور الربيع)",
+     "title_en": "Abdulkarim Al Saab Residential Projects launches the Spring Flowers Villas project",
+     "meta_ar": "الرياض، الجزيرة. التاريخ غير ظاهر. الخبر عن مشروع فلل زهور الربيع في حي الربيع شمال الرياض",
+     "meta_en": "Riyadh, Al-Jazirah. Date not visible. The news item is about the Spring Flowers villas project in Al-Rabie district, north Riyadh",
+     "alt_ar": "خبر في جريدة الجزيرة عن مشروع فلل زهور الربيع",
+     "alt_en": "Al-Jazirah news item about the Spring Flowers villas project"
+    },
+    {
+     "image": "assets/media-center/press-aljazirah-2004-03-25.webp",
+     "width": 2000,
+     "height": 1764,
+     "title_ar": "بنجاح كبير مشاريع الصعب السكنية تنهي تسويق مشروع فلل حي الملك فيصل",
+     "title_en": "With great success, Al Saab Residential Projects completes marketing of the King Faisal District villas",
+     "meta_ar": "الجزيرة، الخميس 25 مارس 2004 (4 صفر 1425هـ)، العدد 11501، نسخة الإنترنت",
+     "meta_en": "Al-Jazirah, Thursday 25 March 2004 (4 Safar 1425 AH), issue 11501, web edition",
+     "alt_ar": "خبر الجزيرة الإلكتروني عن إنهاء تسويق فلل حي الملك فيصل",
+     "alt_en": "Al-Jazirah web news on completing the marketing of the King Faisal District villas"
+    },
+    {
+     "image": "assets/media-center/press-aljazirah-2004-10-02.webp",
+     "width": 2000,
+     "height": 1223,
+     "title_ar": "مشاريع الصعب السكنية تطرح المرحلة الأولى لتسويق فلل زهور الربيع",
+     "title_en": "Al Saab Residential Projects launches the first phase of marketing the Spring Flowers villas",
+     "meta_ar": "الجزيرة، السبت 2 أكتوبر 2004 (18 شعبان 1425هـ)، العدد 11692، «نوافذ تسويقية»",
+     "meta_en": "Al-Jazirah, Saturday 2 October 2004 (18 Sha'ban 1425 AH), issue 11692, “Marketing Windows”",
+     "alt_ar": "خبر الجزيرة عن المرحلة الأولى لتسويق فلل زهور الربيع",
+     "alt_en": "Al-Jazirah news on the first phase of the Spring Flowers villas"
+    },
+    {
+     "image": "assets/media-center/press-aljazirah-2004-10-03.webp",
+     "width": 2000,
+     "height": 1356,
+     "title_ar": "مشاريع الصعب السكنية تطرح المرحلة الثانية من فلل زهور الربيع",
+     "title_en": "Al Saab Residential Projects launches the second phase of the Spring Flowers villas",
+     "meta_ar": "الجزيرة، الأحد 3 أكتوبر 2004 (19 شعبان 1425هـ)، العدد 11693، «نوافذ تسويقية»",
+     "meta_en": "Al-Jazirah, Sunday 3 October 2004 (19 Sha'ban 1425 AH), issue 11693, “Marketing Windows”",
+     "alt_ar": "خبر الجزيرة عن المرحلة الثانية لفلل زهور الربيع",
+     "alt_en": "Al-Jazirah news on the second phase of the Spring Flowers villas"
+    },
+    {
+     "image": "assets/media-center/press-alyamamah-ibrahim-alsaab.webp",
+     "width": 900,
+     "height": 1177,
+     "title_ar": "الإقبال على وحدات «زهرة قرطبة» فاق كل توقعاتنا",
+     "title_en": "Demand for the “Zahrat Qurtuba” units exceeded all our expectations",
+     "meta_ar": "مجلة اليمامة، ص48. حوار مع إبراهيم بن عبدالكريم الصعب، رئيس مجلس إدارة مشاريع إبراهيم الصعب وشركاه. التاريخ غير ظاهر",
+     "meta_en": "Al-Yamamah magazine, p. 48. Interview with Ibrahim bin Abdulkarim Al Saab, chairman of Ibrahim Al Saab Projects and Partners. Date not visible",
+     "alt_ar": "صفحة من مجلة اليمامة، حوار مع رئيس مجلس إدارة مشاريع إبراهيم الصعب",
+     "alt_en": "Al-Yamamah magazine page: interview with the chairman of Ibrahim Al Saab Projects"
+    },
+    {
+     "image": "assets/media-center/press-alqabas-2009-10-19.webp",
+     "width": 1190,
+     "height": 1693,
+     "title_ar": "الصعب: قانون الرهن العقاري في المملكة سيكون له ضحايا في بداية تطبيقه",
+     "title_en": "Al Saab: the mortgage law in the Kingdom will have victims at the start of its application",
+     "meta_ar": "القبس الكويتية، ملحق «عقارات»، الاثنين 19 أكتوبر 2009، العدد 13072، ص36. الرياض: عبدالحي يوسف",
+     "meta_en": "Al-Qabas (Kuwait), “Real Estate” supplement, Monday 19 October 2009, issue 13072, p. 36. Riyadh: Abdulhai Yousef",
+     "alt_ar": "جزء من صفحة القبس الكويتية: حوار مع عبدالكريم الصعب عن قانون الرهن العقاري",
+     "alt_en": "Part of an Al-Qabas page: interview with Abdulkarim Al Saab on the mortgage law"
+    }
+   ]
+  },
+  {
+   "slug": "expos",
+   "content_id": "archive-43",
+   "title_ar": "معارض عقارية",
+   "title_en": "Real Estate Exhibitions",
+   "intro_ar": "صور من معارض عقارية في الرياض، منها معرض «بيتي» للعقارات في فندق الإنتركونتيننتال، ومعرض الرياض السادس للعقارات في أرض المعارض. لا تحمل الصور تواريخ أو أسماء، فلم نكتب تواريخ.",
+   "intro_en": "Photos from real estate exhibitions in Riyadh, including the “Bayti” real estate exhibition at the InterContinental Hotel and the 6th Riyadh Real Estate Exhibition at the exhibition grounds. The photos carry no dates or names, so no dates are given.",
+   "items": [
+    {
+     "image": "assets/media-center/expo-press-aleqtisadiah-bayti.webp",
+     "width": 688,
+     "height": 1146,
+     "title_ar": "العياف: لا نية للتوسع في ناطحات السحاب",
+     "title_en": "Al-Ayyaf: no intention to expand into skyscrapers",
+     "meta_ar": "«الاقتصادية»: افتتاح معرض «بيتي» العقاري في فندق الإنتركونتيننتال بالرياض، وفيها «الهذلول: الامتداد العمراني أرهق الخدمات». التاريخ غير ظاهر",
+     "meta_en": "Al-Eqtisadiah: opening of the “Bayti” real estate exhibition at the InterContinental Hotel, Riyadh, with “Al-Hathloul: urban sprawl has strained services”. Date not visible",
+     "alt_ar": "صفحة من الاقتصادية عن افتتاح معرض بيتي العقاري",
+     "alt_en": "Al-Eqtisadiah page on the opening of the Bayti real estate exhibition"
+    },
+    {
+     "image": "assets/media-center/expo-riyadh-6-01.webp",
+     "width": 1600,
+     "height": 960,
+     "title_ar": "معرض الرياض السادس للعقارات",
+     "title_en": "6th Riyadh Real Estate Exhibition",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "صور من المعرض",
+     "alt_en": "Photos from the exhibition"
+    },
+    {
+     "image": "assets/media-center/expo-riyadh-6-02.webp",
+     "width": 1600,
+     "height": 960,
+     "title_ar": "معرض الرياض السادس للعقارات",
+     "title_en": "6th Riyadh Real Estate Exhibition",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "صور من المعرض",
+     "alt_en": "Photos from the exhibition"
+    },
+    {
+     "image": "assets/media-center/expo-riyadh-6-03.webp",
+     "width": 1600,
+     "height": 960,
+     "title_ar": "معرض الرياض السادس للعقارات",
+     "title_en": "6th Riyadh Real Estate Exhibition",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "صور من المعرض",
+     "alt_en": "Photos from the exhibition"
+    },
+    {
+     "image": "assets/media-center/expo-bayti-15.webp",
+     "width": 1148,
+     "height": 864,
+     "title_ar": "جولة في معرض عقاري",
+     "title_en": "A tour of a property exhibition",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "زائرون وعارضون في جناح المعرض",
+     "alt_en": "Visitors and exhibitors at an exhibition stand"
+    },
+    {
+     "image": "assets/media-center/expo-bayti-17.webp",
+     "width": 1600,
+     "height": 1203,
+     "title_ar": "حديث مع أحد الزوار",
+     "title_en": "Talking with a visitor",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "حديث بين زائر وأحد العارضين في المعرض",
+     "alt_en": "A visitor speaking with an exhibitor"
+    }
+   ]
+  },
+  {
+   "slug": "visits",
+   "content_id": "archive-41",
+   "title_ar": "زيارات رسمية",
+   "title_en": "Official Visits",
+   "intro_ar": "زيارة سفير دولة إثيوبيا لمجمع الربيع، أحد مشاريع الصعب السكنية. هذا ما ورد في الموقع القديم.",
+   "intro_en": "The visit of the Ambassador of the State of Ethiopia to the Spring Complex, one of the Al Saab residential projects, as recorded on the old website.",
+   "items": [
+    {
+     "image": "assets/media-center/visit-01.webp",
+     "width": 1600,
+     "height": 1203,
+     "title_ar": "زيارة سفير دولة إثيوبيا لمجمع الربيع",
+     "title_en": "The Ambassador of Ethiopia visits the Spring Complex",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "جلسة خلال زيارة السفير لمجمع الربيع",
+     "alt_en": "A meeting during the ambassador's visit to the Spring Complex"
+    },
+    {
+     "image": "assets/media-center/visit-02.webp",
+     "width": 1600,
+     "height": 1203,
+     "title_ar": "زيارة سفير دولة إثيوبيا لمجمع الربيع",
+     "title_en": "The Ambassador of Ethiopia visits the Spring Complex",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "ثلاثة جالسون في مجلس خلال الزيارة",
+     "alt_en": "Three men seated during the visit"
+    },
+    {
+     "image": "assets/media-center/visit-03.webp",
+     "width": 1600,
+     "height": 1203,
+     "title_ar": "زيارة سفير دولة إثيوبيا لمجمع الربيع",
+     "title_en": "The Ambassador of Ethiopia visits the Spring Complex",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "لقطة من الزيارة",
+     "alt_en": "A moment from the visit"
+    }
+   ]
+  },
+  {
+   "slug": "cars",
+   "content_id": "archive-44",
+   "title_ar": "توزيع سيارات للعملاء",
+   "title_en": "Car Giveaway for Customers",
+   "intro_ar": "صور من فعالية توزيع سيارات للعملاء. لم يرد في الموقع القديم نص يشرحها، فلم نضف وصفًا غير موجود.",
+   "intro_en": "Photos from an event distributing cars to customers. The old website gave no text for it, so no description is added.",
+   "items": [
+    {
+     "image": "assets/media-center/cars-01.webp",
+     "width": 1600,
+     "height": 1203,
+     "title_ar": "من فعالية توزيع السيارات",
+     "title_en": "From the car distribution event",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "مصافحة خلال الفعالية",
+     "alt_en": "A handshake during the event"
+    },
+    {
+     "image": "assets/media-center/cars-02.webp",
+     "width": 1417,
+     "height": 1066,
+     "title_ar": "من فعالية توزيع السيارات",
+     "title_en": "From the car distribution event",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "مشهد مسائي من الفعالية",
+     "alt_en": "An evening scene from the event"
+    },
+    {
+     "image": "assets/media-center/cars-03.webp",
+     "width": 1600,
+     "height": 1203,
+     "title_ar": "من فعالية توزيع السيارات",
+     "title_en": "From the car distribution event",
+     "meta_ar": "",
+     "meta_en": "",
+     "alt_ar": "لقطة من الفعالية",
+     "alt_en": "A moment from the event"
+    }
+   ]
+  }
+ ]
+}

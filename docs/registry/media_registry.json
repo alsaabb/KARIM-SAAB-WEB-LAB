@@ -1,6 +1,6 @@
 {
   "basis": "repository media presence and structured JSON URLs only",
-  "local_asset_count": 109,
+  "local_asset_count": 144,
   "media": [
     {
       "media_id": "local:assets/about-approved.webp",
@@ -966,6 +966,331 @@
       "media_id": "local:assets/mark.svg",
       "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/mark.svg",
       "repository_path": "dist/assets/mark.svg",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/cars-01.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/cars-01.webp",
+      "repository_path": "dist/assets/media-center/cars-01.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "content/media-center"
+      ]
+    },
+    {
+      "media_id": "local:assets/media-center/cars-02.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/cars-02.webp",
+      "repository_path": "dist/assets/media-center/cars-02.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/cars-03.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/cars-03.webp",
+      "repository_path": "dist/assets/media-center/cars-03.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/expo-bayti-15.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/expo-bayti-15.webp",
+      "repository_path": "dist/assets/media-center/expo-bayti-15.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/expo-bayti-17.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/expo-bayti-17.webp",
+      "repository_path": "dist/assets/media-center/expo-bayti-17.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/expo-press-aleqtisadiah-bayti.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/expo-press-aleqtisadiah-bayti.webp",
+      "repository_path": "dist/assets/media-center/expo-press-aleqtisadiah-bayti.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "content/media-center"
+      ]
+    },
+    {
+      "media_id": "local:assets/media-center/expo-riyadh-6-01.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/expo-riyadh-6-01.webp",
+      "repository_path": "dist/assets/media-center/expo-riyadh-6-01.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/expo-riyadh-6-02.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/expo-riyadh-6-02.webp",
+      "repository_path": "dist/assets/media-center/expo-riyadh-6-02.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/expo-riyadh-6-03.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/expo-riyadh-6-03.webp",
+      "repository_path": "dist/assets/media-center/expo-riyadh-6-03.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/press-alammar-saab-interview.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-alammar-saab-interview.webp",
+      "repository_path": "dist/assets/media-center/press-alammar-saab-interview.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/press-aljazirah-2004-03-25.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-aljazirah-2004-03-25.webp",
+      "repository_path": "dist/assets/media-center/press-aljazirah-2004-03-25.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/press-aljazirah-2004-10-02.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-aljazirah-2004-10-02.webp",
+      "repository_path": "dist/assets/media-center/press-aljazirah-2004-10-02.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/press-aljazirah-2004-10-03.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-aljazirah-2004-10-03.webp",
+      "repository_path": "dist/assets/media-center/press-aljazirah-2004-10-03.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/press-aljazirah-spring-flowers.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-aljazirah-spring-flowers.webp",
+      "repository_path": "dist/assets/media-center/press-aljazirah-spring-flowers.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/press-alqabas-2009-10-19.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-alqabas-2009-10-19.webp",
+      "repository_path": "dist/assets/media-center/press-alqabas-2009-10-19.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/press-alriyadh-2002-06-24.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-alriyadh-2002-06-24.webp",
+      "repository_path": "dist/assets/media-center/press-alriyadh-2002-06-24.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "content/media-center"
+      ]
+    },
+    {
+      "media_id": "local:assets/media-center/press-alyamamah-ibrahim-alsaab.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-alyamamah-ibrahim-alsaab.webp",
+      "repository_path": "dist/assets/media-center/press-alyamamah-ibrahim-alsaab.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/press-aqar-wa-bina-interview.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-aqar-wa-bina-interview.webp",
+      "repository_path": "dist/assets/media-center/press-aqar-wa-bina-interview.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/press-interview-page-sudan.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-interview-page-sudan.webp",
+      "repository_path": "dist/assets/media-center/press-interview-page-sudan.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/press-magazine-2002-forum-report.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-magazine-2002-forum-report.webp",
+      "repository_path": "dist/assets/media-center/press-magazine-2002-forum-report.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/press-taghtiya-2002-forum-p14.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-taghtiya-2002-forum-p14.webp",
+      "repository_path": "dist/assets/media-center/press-taghtiya-2002-forum-p14.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/press-taghtiya-2002-saab-p18.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-taghtiya-2002-saab-p18.webp",
+      "repository_path": "dist/assets/media-center/press-taghtiya-2002-saab-p18.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/seminar-02.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-02.webp",
+      "repository_path": "dist/assets/media-center/seminar-02.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/seminar-03.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-03.webp",
+      "repository_path": "dist/assets/media-center/seminar-03.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/seminar-04.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-04.webp",
+      "repository_path": "dist/assets/media-center/seminar-04.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/seminar-05.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-05.webp",
+      "repository_path": "dist/assets/media-center/seminar-05.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/seminar-06.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-06.webp",
+      "repository_path": "dist/assets/media-center/seminar-06.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/seminar-07.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-07.webp",
+      "repository_path": "dist/assets/media-center/seminar-07.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/seminar-08.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-08.webp",
+      "repository_path": "dist/assets/media-center/seminar-08.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/seminar-09.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-09.webp",
+      "repository_path": "dist/assets/media-center/seminar-09.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/seminar-10.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-10.webp",
+      "repository_path": "dist/assets/media-center/seminar-10.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/seminar-poster.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-poster.webp",
+      "repository_path": "dist/assets/media-center/seminar-poster.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "content/media-center"
+      ]
+    },
+    {
+      "media_id": "local:assets/media-center/visit-01.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/visit-01.webp",
+      "repository_path": "dist/assets/media-center/visit-01.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "content/media-center"
+      ]
+    },
+    {
+      "media_id": "local:assets/media-center/visit-02.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/visit-02.webp",
+      "repository_path": "dist/assets/media-center/visit-02.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/media-center/visit-03.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/visit-03.webp",
+      "repository_path": "dist/assets/media-center/visit-03.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
       "type": "image",
