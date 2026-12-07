@@ -8,7 +8,7 @@ YouTube ID as proof of playback, public Drive permissions, or media rights.
 - Sitemap URLs: 443
 - Existing content-library entries: 80
 - About-master entries: 23
-- Local public media files: 144
+- Local public media files: 152
 - YouTube IDs from structured episode data: 6
 - Missing referenced local public images: 0
 
