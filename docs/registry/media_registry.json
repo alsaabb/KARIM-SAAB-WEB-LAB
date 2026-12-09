@@ -1,6 +1,6 @@
 {
   "basis": "repository media presence and structured JSON URLs only",
-  "local_asset_count": 144,
+  "local_asset_count": 146,
   "media": [
     {
       "media_id": "local:assets/about-approved.webp",
@@ -1425,6 +1425,28 @@
       "used_by_routes_from_share_or_library": [
         "stories-road",
         "story/arctic-survival-norway"
+      ]
+    },
+    {
+      "media_id": "local:assets/stories/from-150-to-79-same-mountain/ar-cover-v01.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/from-150-to-79-same-mountain/ar-cover-v01.webp",
+      "repository_path": "dist/assets/stories/from-150-to-79-same-mountain/ar-cover-v01.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "story/from-150-to-79-same-mountain"
+      ]
+    },
+    {
+      "media_id": "local:assets/stories/from-150-to-79-same-mountain/en-cover-v01.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/from-150-to-79-same-mountain/en-cover-v01.webp",
+      "repository_path": "dist/assets/stories/from-150-to-79-same-mountain/en-cover-v01.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "story/from-150-to-79-same-mountain"
       ]
     },
     {
