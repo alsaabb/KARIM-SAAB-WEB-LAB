@@ -1660,7 +1660,10 @@
       "youtube_id": "kERPnPj3XAA"
     }
   ],
-  "missing_referenced_public_assets": [],
+  "missing_referenced_public_assets": [
+    "assets/stories/from-150-to-79-same-mountain/ar-cover-v01.webp",
+    "assets/stories/from-150-to-79-same-mountain/en-cover-v01.webp"
+  ],
   "schema_version": "1.0",
   "youtube_video_count": 6
 }
