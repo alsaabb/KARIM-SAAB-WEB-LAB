@@ -2,6 +2,20 @@
   "schema_version": "3.0",
   "entries": [
     {
+      "route": "story/from-150-to-79-same-mountain",
+      "youtube_id": "3rN9Y6kK5Ug",
+      "title_ar": "من 150 كجم إلى 79.. عدتُ لنفس الجبل رجلاً آخر | عبد الكريم الصعب",
+      "title_en": "From 150 kg to 79: I Returned to the Same Mountain a New Man | KARIM SAAB",
+      "description_ar": "قصة تحول عبد الكريم الصعب من 150 كجم إلى 79 كجم بين 2015 و2026 في جبل ثهلان بالدوادمي. خطوة صغيرة كل يوم تصنع الفرق.",
+      "description_en": "Karim Saab's transformation from 150 kg to 79 kg between 2015 and 2026 at Jabal Thahlan. Small daily steps made the difference.",
+      "poster_asset_ar": "assets/stories/from-150-to-79-same-mountain/ar-cover-v01.webp",
+      "poster_asset_en": "assets/stories/from-150-to-79-same-mountain/en-cover-v01.webp",
+      "poster_width": 941,
+      "poster_height": 1672,
+      "source": "data/story-v3-from-150-to-79-same-mountain-v01.json",
+      "source_fingerprint": "2a28804a6560549337a4e4da91a8231e1ed46212e1dc0c08a23540638c271bd4"
+    },
+    {
       "route": "story/got-hash-wrong-guy",
       "youtube_id": "V3Sh8ifCDXA",
       "title_ar": "قال لي: معك حشيش؟! وجوابي أفحمه | عبد الكريم الصعب",
