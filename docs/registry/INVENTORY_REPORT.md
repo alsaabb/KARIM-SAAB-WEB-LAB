@@ -8,14 +8,12 @@ YouTube ID as proof of playback, public Drive permissions, or media rights.
 - Sitemap URLs: 447
 - Existing content-library entries: 80
 - About-master entries: 23
-- Local public media files: 190
+- Local public media files: 192
 - YouTube IDs from structured episode data: 6
-- Missing referenced local public images: 2
+- Missing referenced local public images: 0
 
 ## Missing referenced public images (no automatic replacement)
 
-- assets/stories/he-asked-me-for-hashish/ar-cover-v01.webp
-- assets/stories/he-asked-me-for-hashish/en-cover-v01.webp
 
 ## Limitations
 
