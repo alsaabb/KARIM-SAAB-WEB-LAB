@@ -2078,7 +2078,10 @@
       "youtube_id": "kERPnPj3XAA"
     }
   ],
-  "missing_referenced_public_assets": [],
+  "missing_referenced_public_assets": [
+    "assets/stories/he-asked-me-for-hashish/ar-cover-v01.webp",
+    "assets/stories/he-asked-me-for-hashish/en-cover-v01.webp"
+  ],
   "schema_version": "1.0",
   "youtube_video_count": 6
 }
