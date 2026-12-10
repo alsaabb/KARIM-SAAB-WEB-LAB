@@ -3,12 +3,12 @@
 Generated from approved repository manifests on 2026-11-30.
 This output is a draft; no Google indexing is guaranteed.
 
-- Share pages inspected: 452
-- Static share HTML pages covered by generator: 452
-- Pages with expanded approved article text: 24
+- Share pages inspected: 454
+- Static share HTML pages covered by generator: 454
+- Pages with expanded approved article text: 26
 - Intentionally noindex pages: 6
 - Still short indexable pages requiring approved editorial text: 363
-- Sitemap URLs after filtering: 447
+- Sitemap URLs after filtering: 449
 
 ## Editorial source gaps — do not invent prose
 
