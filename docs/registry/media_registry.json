@@ -2100,7 +2100,10 @@
       "youtube_id": "kERPnPj3XAA"
     }
   ],
-  "missing_referenced_public_assets": [],
+  "missing_referenced_public_assets": [
+    "assets/stories/zabnah-1261/ar-cover-v01.webp",
+    "assets/stories/zabnah-1261/en-cover-v01.webp"
+  ],
   "schema_version": "1.0",
   "youtube_video_count": 6
 }
