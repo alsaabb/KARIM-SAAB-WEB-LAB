@@ -1,3 +1,4 @@
+from html import unescape
 import json
 import re
 import unittest
@@ -13,6 +14,7 @@ class OfficialNameSharePages(unittest.TestCase):
         self.assertIn('<meta property="og:site_name" content="عبد الكريم بن ابراهيم الصعب">', s)
         self.assertIn('<meta property="og:title" content="عبد الكريم بن ابراهيم الصعب">', s)
         self.assertIn('<meta name="twitter:title" content="عبد الكريم بن ابراهيم الصعب">', s)
+        self.assertIn("<title>عبد الكريم بن ابراهيم الصعب | KARIM SAAB</title>", s)
         self.assertIn("<h1>عبد الكريم بن ابراهيم الصعب</h1>", s)
 
     def test_english_official_name(self):
@@ -23,29 +25,19 @@ class OfficialNameSharePages(unittest.TestCase):
 
     def test_faq_visible_matches_json_ld(self):
         s = (ROOT / "dist/index.html").read_text(encoding="utf-8")
-        questions = []
-        for m in re.finditer(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
-            try:
-                data = json.loads(m.group(1))
-            except json.JSONDecodeError:
-                continue
-
-            def walk(o):
-                if isinstance(o, dict):
-                    if o.get("@type") == "Question":
-                        questions.append(o["name"])
-                    for v in o.values():
-                        walk(v)
-                elif isinstance(o, list):
-                    for v in o:
-                        walk(v)
-
-            walk(data)
-        self.assertEqual(len(questions), 4)
-        body = re.sub(r"<script.*?</script>", "", s, flags=re.S)
-        self.assertIn('id="ks-faq"', body)
-        for q in questions:
-            self.assertIn(q, body)
+        schema = next(
+            obj for content in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S)
+            if (obj := json.loads(content)).get("@type") == "FAQPage"
+        )
+        faq = re.search(r'<section id="ks-faq"[^>]*>(.*?)</section>', s, re.S).group(1)
+        entries = re.findall(r"<details[^>]*>(.*?)</details>", faq, re.S)
+        self.assertEqual(len(entries), 4)
+        self.assertEqual(len(schema["mainEntity"]), 4)
+        for entry, entity in zip(entries, schema["mainEntity"]):
+            questions = re.findall(r'<span lang="(?:ar" dir="rtl|en" dir="ltr)"[^>]*>(.*?)</span>', entry)
+            answers = re.findall(r'<p lang="(?:ar" dir="rtl|en" dir="ltr)">(.*?)</p>', entry)
+            self.assertEqual(" | ".join(map(unescape, questions)), entity["name"])
+            self.assertEqual(" ".join(map(unescape, answers)), entity["acceptedAnswer"]["text"])
 
 
 if __name__ == "__main__":

@@ -285,7 +285,7 @@ def make_share(path: Path, raw: str, data: dict, title_counts: Counter,
     original_title = unescape(re.sub(r"</?title>", "", old_title_match.group(), flags=re.I)).strip() if old_title_match else path.stem
     title = original_title
     if path.stem == "home":
-        title = ("الرحلات والمغامرات والكتب | KARIM SAAB" if lang == "ar"
+        title = ("عبد الكريم بن ابراهيم الصعب | KARIM SAAB" if lang == "ar"
                  else "Journeys, Adventures and Books | KARIM SAAB")
     if title_counts[(lang, title)]:
         title = title + " — " + path.stem.replace("-", " ")
