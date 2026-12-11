@@ -55,13 +55,17 @@ const journeys = [
   {
     "slug": "legacy-5",
     "type": "cycling",
-    "img": "cycling.webp",
+    "img": "country-cards/france.webp",
+    "imgAlt": [
+      "لقطة من أرشيف رحلة فرنسا: كريم على طريق ريفي بجوار دراجته، معدّلة بالذكاء الاصطناعي",
+      "Karim on a country road with his bicycle, AI-edited from his France trip archive"
+    ],
     "region": [
       "فرنسا",
       "France"
     ],
     "title": [
-      "فرنسا France",
+      "فرنسا",
       "France"
     ],
     "desc": [
@@ -79,13 +83,17 @@ const journeys = [
   {
     "slug": "legacy-6",
     "type": "cycling",
-    "img": "cycling.webp",
+    "img": "country-cards/belgium.webp",
+    "imgAlt": [
+      "كريم بجوار دراجته ولافتة بلجيكا، من أرشيف رحلته ومعالجة بالذكاء الاصطناعي",
+      "Karim with his bicycle at the Belgium sign, AI-edited from his trip archive"
+    ],
     "region": [
       "بلجيكا",
       "Belgium"
     ],
     "title": [
-      "بلجيكا Belgium",
+      "بلجيكا",
       "Belgium"
     ],
     "desc": [
@@ -103,13 +111,17 @@ const journeys = [
   {
     "slug": "legacy-7",
     "type": "cycling",
-    "img": "cycling.webp",
+    "img": "country-cards/netherlands.webp",
+    "imgAlt": [
+      "كريم بجوار قناة في أمستردام، من أرشيف الرحلة ومعالجة بالذكاء الاصطناعي",
+      "Karim beside an Amsterdam canal, AI-edited from his Netherlands trip archive"
+    ],
     "region": [
       "هولندا",
       "Netherlands"
     ],
     "title": [
-      "هولندا Netherlands",
+      "هولندا",
       "Netherlands"
     ],
     "desc": [
@@ -127,13 +139,17 @@ const journeys = [
   {
     "slug": "legacy-8",
     "type": "cycling",
-    "img": "cycling.webp",
+    "img": "country-cards/greece.webp",
+    "imgAlt": [
+      "كريم بجوار شلال، من أرشيف رحلة اليونان ومعالجة بالذكاء الاصطناعي",
+      "Karim beside a waterfall, AI-edited from his Greece trip archive"
+    ],
     "region": [
       "اليونان",
       "Greece"
     ],
     "title": [
-      "اليونان Greece",
+      "اليونان",
       "Greece"
     ],
     "desc": [
@@ -151,13 +167,17 @@ const journeys = [
   {
     "slug": "legacy-9",
     "type": "cycling",
-    "img": "cycling.webp",
+    "img": "country-cards/finland.webp",
+    "imgAlt": [
+      "كريم مع دراجته في مصعد، من أرشيف رحلة فنلندا ومعالجة بالذكاء الاصطناعي",
+      "Karim and his bicycle in an elevator, AI-edited from his Finland trip archive"
+    ],
     "region": [
       "فنلندا",
       "Finland"
     ],
     "title": [
-      "فنلندا Finland",
+      "فنلندا",
       "Finland"
     ],
     "desc": [
@@ -175,13 +195,17 @@ const journeys = [
   {
     "slug": "legacy-10",
     "type": "cycling",
-    "img": "cycling.webp",
+    "img": "country-cards/sweden.webp",
+    "imgAlt": [
+      "كريم أمام مبنى ريفي أحمر، من أرشيف رحلة السويد ومعالجة بالذكاء الاصطناعي",
+      "Karim in front of a red farm building, AI-edited from his Sweden trip archive"
+    ],
     "region": [
       "السويد",
       "Sweden"
     ],
     "title": [
-      "السويد Sweden",
+      "السويد",
       "Sweden"
     ],
     "desc": [
@@ -199,13 +223,17 @@ const journeys = [
   {
     "slug": "legacy-11",
     "type": "cycling",
-    "img": "cycling.webp",
+    "img": "country-cards/norway.webp",
+    "imgAlt": [
+      "كريم مع دراجته، من أرشيف رحلة النرويج ومعالجة بالذكاء الاصطناعي",
+      "Karim with his bicycle, AI-edited from his Norway trip archive"
+    ],
     "region": [
       "النرويج",
       "Norway"
     ],
     "title": [
-      "النرويج Norway",
+      "النرويج",
       "Norway"
     ],
     "desc": [
@@ -223,13 +251,17 @@ const journeys = [
   {
     "slug": "legacy-12",
     "type": "cycling",
-    "img": "cycling.webp",
+    "img": "country-cards/denmark.webp",
+    "imgAlt": [
+      "كريم على سطح عبّارة، من أرشيف رحلة الدنمارك ومعالجة بالذكاء الاصطناعي",
+      "Karim on a ferry deck, AI-edited from his Denmark trip archive"
+    ],
     "region": [
       "الدنمارك",
       "Denmark"
     ],
     "title": [
-      "الدنمارك Denmark",
+      "الدنمارك",
       "Denmark"
     ],
     "desc": [
@@ -247,13 +279,17 @@ const journeys = [
   {
     "slug": "legacy-13",
     "type": "cycling",
-    "img": "cycling.webp",
+    "img": "country-cards/japan.webp",
+    "imgAlt": [
+      "كريم عند تقاطع في اليابان، من أرشيف رحلته ومعالجة بالذكاء الاصطناعي",
+      "Karim at a street crossing in Japan, AI-edited from his trip archive"
+    ],
     "region": [
       "اليابان",
       "Japan"
     ],
     "title": [
-      "اليابان Japan",
+      "اليابان",
       "Japan"
     ],
     "desc": [
@@ -295,13 +331,17 @@ const journeys = [
   {
     "slug": "legacy-15",
     "type": "cycling",
-    "img": "cycling.webp",
+    "img": "country-cards/england.webp",
+    "imgAlt": [
+      "كريم بجوار النهر في هارنهام بإنجلترا، من فيديو الرحلة ومعالج بالذكاء الاصطناعي",
+      "Karim beside the river in Harnham, AI-edited from his England trip video"
+    ],
     "region": [
       "انجلترا",
       "England"
     ],
     "title": [
-      "إنجلترا England",
+      "إنجلترا",
       "England"
     ],
     "desc": [
@@ -319,13 +359,17 @@ const journeys = [
   {
     "slug": "legacy-16",
     "type": "cycling",
-    "img": "cycling.webp",
+    "img": "country-cards/wales.webp",
+    "imgAlt": [
+      "كريم أمام تلال إبو فالي في ويلز، من فيديو الرحلة ومعالج بالذكاء الاصطناعي",
+      "Karim against the hills at Ebbw Vale, AI-edited from his Wales trip video"
+    ],
     "region": [
       "ويلز",
       "Wales"
     ],
     "title": [
-      "ويلز Wales",
+      "ويلز",
       "Wales"
     ],
     "desc": [
@@ -343,13 +387,17 @@ const journeys = [
   {
     "slug": "legacy-17",
     "type": "cycling",
-    "img": "cycling.webp",
+    "img": "country-cards/ireland.webp",
+    "imgAlt": [
+      "كريم بجوار حقل عباد الشمس شمال دبلن، من فيديو الرحلة ومعالج بالذكاء الاصطناعي",
+      "Karim beside a sunflower field in north County Dublin, AI-edited from his Ireland trip video"
+    ],
     "region": [
       "ايرلندا",
       "Ireland"
     ],
     "title": [
-      "أيرلندا Ireland",
+      "أيرلندا",
       "Ireland"
     ],
     "desc": [
@@ -367,13 +415,17 @@ const journeys = [
   {
     "slug": "legacy-18",
     "type": "cycling",
-    "img": "cycling.webp",
+    "img": "country-cards/scotland.webp",
+    "imgAlt": [
+      "كريم مع دراجته المحمّلة على رصيف قطار في اسكتلندا، من صورة الرحلة ومعالجة بالذكاء الاصطناعي",
+      "Karim with his loaded bike on a railway platform in Scotland, AI-edited from his trip photo"
+    ],
     "region": [
       "أسكوتلندا",
       "Scotland"
     ],
     "title": [
-      "اسكتلندا Scotland",
+      "اسكتلندا",
       "Scotland"
     ],
     "desc": [
@@ -789,7 +841,7 @@ function homepage(){return `<main>
 <section class="section about-section"><div class="container about-grid"><div><span class="eyebrow">${text('aboutEyebrow')}</span><h2>${text('aboutH')}</h2><p>${text('aboutP')}</p><a href="${path('about')}" class="btn btn-outline">${text('aboutLink')} ${arrow()}</a></div><div class="about-fig"><blockquote>${text('aboutQuote')}</blockquote><span class="signature">KARIM SAAB</span></div></div></section>
 <section class="projects-mini"><div class="container"><div class="projects-banner"><img decoding="async" src="assets/hospitality.jpg" alt="Illustrative hospitality architecture — not an actual property" loading="lazy" width="1200" height="675"><div class="projects-text"><span class="eyebrow">${text('projectEyebrow')}</span><h2>${text('projectH')}</h2><p>${text('projectP')}</p><a href="${path('projects')}" class="plain-link">${text('projectLink')} <span>${arrow()}</span></a></div></div></div></section></main>`}
 function storyCard(it){return `<a href="${path('story/'+it.slug)}" class="story-card"><div class="photo"><img decoding="async" loading="lazy" src="assets/${it.img}" alt="${text('photoNotice')}" width="1200" height="675"></div><div class="story-body"><span class="category">${text('categoryStory')}</span><h3>${v(it,'title')}</h3><p>${v(it,'desc')}</p><div class="story-tail"><span>${text('read')}</span><span class="arrow">${arrow()}</span></div></div></a>`}
-function listCard(it){let route=it.type==='story'?'story':it.type==='project'?'project':'journey';return `<a href="${path(route+'/'+it.slug)}" class="listing-card"><img decoding="async" loading="lazy" src="assets/${it.img}" alt="${text('photoNotice')}" width="1200" height="675"><div class="content"><small>${v(it,'region')}</small><h3>${v(it,'title')}</h3><p>${v(it,'desc')}</p><div class="linkline"><span>${text('discover')}</span><span>${arrow()}</span></div></div></a>`}
+function listCard(it){let route=it.type==='story'?'story':it.type==='project'?'project':'journey';return `<a href="${path(route+'/'+it.slug)}" class="listing-card"><img decoding="async" loading="lazy" src="assets/${it.img}" alt="${it.imgAlt?esc(v(it,'imgAlt')):text('photoNotice')}" width="1200" height="675"><div class="content"><small>${v(it,'region')}</small><h3>${v(it,'title')}</h3><p>${v(it,'desc')}</p><div class="linkline"><span>${text('discover')}</span><span>${arrow()}</span></div></div></a>`}
 function pageHeader(title,desc,bg){return `<section class="page-header ${bg?'has-photo':''}" ${bg?`style="--bg:url('assets/${bg}')"`:''}><div class="container"><div class="bread"><a href="${path()}">${text('nav')[0]}</a> / ${title}</div><h1>${title}</h1><p>${desc}</p></div></section>`}
 function hikingGalleryPage(){return `<main>${pageHeader(state.lang==='ar'?'الهايكنج والتخييم':'Hiking & Camping',state.lang==='ar'?'معرض الصور المعتمد للهايكنج والمشي الجبلي والتخييم.':'Approved hiking, mountain walking and camping gallery.','hiking.webp')}${window.karimHikingGallery(state.lang,true)}</main>`}
 function journeysPage(){let f=new URLSearchParams((state.route.split('?')[1]||'')).get('filter')||'all';if(!['all','cycling','hiking'].includes(f))f='all';state.filter=f;let items=(f==='all'?journeys:journeys.filter(x=>x.type===f)).filter(x=>x.slug!=='legacy-14');return `<main>${pageHeader(text('journeys'),text('journeysDesc'),'cycling.webp')}<section class="page-body"><div class="container"><div class="source-adventure-tabs">${['adventure-skydive','cycling','hiking','diving','snow'].map(id=>{let x=window.KARIM_LIBRARY[id];return `<a href="${path('content/'+id)}">${esc(state.lang==='ar'?x.ar:x.en)} ↗</a>`}).join('')}</div><div class="filter-bar"><div class="filter-group" role="group" aria-label="${text('journeys')}">${[['all',text('allJourneys')],['cycling',text('filterCycle')],['hiking',text('filterHike')]].map(([s,label])=>`<button type="button" class="chip ${f===s?'active':''}" data-filter="${s}" aria-pressed="${f===s}">${label}</button>`).join('')}</div><div class="filter-counter">${items.length} ${text('items')}</div></div><div class="listing-grid" id="journey-list">${items.map(listCard).join('')}</div></div></section>${window.karimHikingGallery(state.lang,false)}</main>`}
@@ -815,7 +867,7 @@ function detailPage(){
  const sourceLines=type==='journey' ? `<div class="journey-records"><h3>${ar?'المصادر الأصلية':'Original references'}</h3>${[it,...(extraFrance?[extraFrance]:[])].filter(x=>x.sourceUrl).map(x=>`<p><a href="${esc(x.sourceUrl)}" target="_blank" rel="noopener noreferrer">${ar?'سجل الرحلة الأصلي':'Original trip record'}${x.slug==='legacy-14'?' (2022)':x.slug==='legacy-5'?' (2018)':''} ↗</a></p>`).join('')}</div>` : '';
  const note=type==='journey'&&it.slug==='legacy-5'?(ar?'النص التالي قصة فرنسا المعتمدة. ووجهة أمستردام كانت هدفًا للرحلة، وليست إثباتًا للوصول إليها.':'The following is the approved France account. Amsterdam was the intended destination, not a confirmed arrival.'):(ar?'افتتاحية مبنية على سجل الوجهة، وليست رواية مفصلة معتمدة لأحداث الرحلة.':'An editorial introduction based on the destination record, not a verified full trip account.');
  const related=type==='journey'?`<p class="journey-linktree"><a href="https://linktr.ee/ALSAABB" target="_blank" rel="noopener noreferrer">${ar?'جميع حساباتي ومحتواي':'My channels and content'} ↗</a></p>`:'';
- return `<main>${pageHeader(esc(v(canonical,'title')),text('detailSub'),it.img)}<section class="page-body"><div class="container"><a href="${path(back)}" class="plain-link" style="margin-bottom:25px">${arrow()} ${text('back')}</a><div class="detail-layout"><article class="body-prose"><img decoding="async" class="detail-media" src="assets/${it.img}" alt="${text('photoNotice')}" loading="lazy" width="1200" height="675"><p class="small muted">${text('photoNotice')}</p><span class="eyebrow">${cat}</span><h2>${esc(v(canonical,'title'))}</h2><p class="journey-reading-note">${note}</p>${paras}${sourceLines}${related}<div class="cta-row"><a class="btn btn-ghost" href="${path(back)}">${text('detailNext')} ${arrow()}</a><button class="btn btn-ghost" type="button" id="share-button">${text('share')}</button></div></article><aside class="side-box"><h3>${ar?'عن هذه الوجهة':'About this destination'}</h3><div class="side-row"><span>${text('labelType')}</span><span>${cat}</span></div><div class="side-row"><span>${text('labelRegion')}</span><span>${esc(v(it,'region'))}</span></div><div class="side-row"><span>${ar?'التحرير':'Editorial status'}</span><span>${type==='journey'&&it.slug==='legacy-5'?(ar?'قصة معتمدة':'Approved account'):(ar?'مدخل موثّق':'Sourced entry')}</span></div><div class="related-links"><a href="${path('journeys')}">${text('journeys')} ${arrow()}</a><a href="${path('stories')}">${text('stories')} ${arrow()}</a></div></aside></div></div></section></main>`;
+ return `<main>${pageHeader(esc(v(canonical,'title')),text('detailSub'),it.img)}<section class="page-body"><div class="container"><a href="${path(back)}" class="plain-link" style="margin-bottom:25px">${arrow()} ${text('back')}</a><div class="detail-layout"><article class="body-prose"><img decoding="async" class="detail-media" src="assets/${it.img}" alt="${it.imgAlt?esc(v(it,'imgAlt')):text('photoNotice')}" loading="lazy" width="1200" height="675"><p class="small muted">${it.imgAlt?esc(v(it,'imgAlt')):text('photoNotice')}</p><span class="eyebrow">${cat}</span><h2>${esc(v(canonical,'title'))}</h2><p class="journey-reading-note">${note}</p>${paras}${sourceLines}${related}<div class="cta-row"><a class="btn btn-ghost" href="${path(back)}">${text('detailNext')} ${arrow()}</a><button class="btn btn-ghost" type="button" id="share-button">${text('share')}</button></div></article><aside class="side-box"><h3>${ar?'عن هذه الوجهة':'About this destination'}</h3><div class="side-row"><span>${text('labelType')}</span><span>${cat}</span></div><div class="side-row"><span>${text('labelRegion')}</span><span>${esc(v(it,'region'))}</span></div><div class="side-row"><span>${ar?'التحرير':'Editorial status'}</span><span>${type==='journey'&&it.slug==='legacy-5'?(ar?'قصة معتمدة':'Approved account'):(ar?'مدخل موثّق':'Sourced entry')}</span></div><div class="related-links"><a href="${path('journeys')}">${text('journeys')} ${arrow()}</a><a href="${path('stories')}">${text('stories')} ${arrow()}</a></div></aside></div></div></section></main>`;
 }
 
 function legacyEntryPage(){
