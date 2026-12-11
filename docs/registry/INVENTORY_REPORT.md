@@ -3,12 +3,12 @@
 Do not treat sitemap presence as a verified live page. Do not treat an embedded
 YouTube ID as proof of playback, public Drive permissions, or media rights.
 
-- Discovered unique routes: 227
-- Static share pages (AR + EN, including aliases): 452
-- Sitemap URLs: 447
+- Discovered unique routes: 228
+- Static share pages (AR + EN, including aliases): 454
+- Sitemap URLs: 449
 - Existing content-library entries: 80
 - About-master entries: 23
-- Local public media files: 192
+- Local public media files: 194
 - YouTube IDs from structured episode data: 6
 - Missing referenced local public images: 0
 

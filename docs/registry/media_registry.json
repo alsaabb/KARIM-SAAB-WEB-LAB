@@ -1,6 +1,6 @@
 {
   "basis": "repository media presence and structured JSON URLs only",
-  "local_asset_count": 192,
+  "local_asset_count": 194,
   "media": [
     {
       "media_id": "local:assets/about-approved.webp",
@@ -1632,6 +1632,28 @@
       "used_by_routes_from_share_or_library": [
         "stories-road",
         "story/wild-boar-greece"
+      ]
+    },
+    {
+      "media_id": "local:assets/stories/zabnah-1261/ar-cover-v01.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/zabnah-1261/ar-cover-v01.webp",
+      "repository_path": "dist/assets/stories/zabnah-1261/ar-cover-v01.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "story/zabnah-1261"
+      ]
+    },
+    {
+      "media_id": "local:assets/stories/zabnah-1261/en-cover-v01.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/zabnah-1261/en-cover-v01.webp",
+      "repository_path": "dist/assets/stories/zabnah-1261/en-cover-v01.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "story/zabnah-1261"
       ]
     },
     {

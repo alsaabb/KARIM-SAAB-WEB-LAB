@@ -56,6 +56,20 @@
       "poster_height": 1350,
       "source": "data/story-v3-shin-osaka-greased-hands-victory-v01.json",
       "source_fingerprint": "e7cfa654fecc564853c2672253aa502f4f7092f72a3e51a96037f0886858d116"
+    },
+    {
+      "route": "story/zabnah-1261",
+      "youtube_id": "CQT_ItnG-GE",
+      "title_ar": "زبنة 1261 | مغامرة في عالية نجد على جبل ثهلان",
+      "title_en": "ZABNAH 1261 | A mountain adventure in the Najd highlands",
+      "description_ar": "رحلة عبدالكريم الصعب إلى قمة زبنة (1,261 مترًا) في جبل ثهلان قرب الشعراء بالدوادمي: ثهلان في الشعر العربي، ومواقع الرسوم الصخرية، وافتتاح مسار زبنة للمشي في نوفمبر 2026.",
+      "description_en": "Karim Saab's climb to Zabnah Peak (1,261 m) in the Thahlan range near Al-Sha'ra, Al-Dawadmi: Thahlan in classical Arabic poetry, documented rock-art sites, and the November 2026 opening of the Zabnah hiking trail.",
+      "poster_asset_ar": "assets/stories/zabnah-1261/ar-cover-v01.webp",
+      "poster_asset_en": "assets/stories/zabnah-1261/en-cover-v01.webp",
+      "poster_width": 560,
+      "poster_height": 995,
+      "source": "data/story-v3-zabnah-1261-v01.json",
+      "source_fingerprint": "dac82f43d82042a9fcb709b485fbb2393545df6c7c3ee54fbd9e5d5e62093303"
     }
   ]
 }
