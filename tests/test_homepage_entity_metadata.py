@@ -49,9 +49,21 @@ class HomepageMetadataTest(unittest.TestCase):
         self.assertEqual(company["foundingDate"], "1975")
         self.assertEqual(company["url"], "https://alsaab.co")
         self.assertEqual(person["sameAs"], [
+            "https://www.instagram.com/karim_saab/",
+            "https://www.instagram.com/alsaab.co/",
+            "https://www.tiktok.com/@alsaabb",
+            "https://www.facebook.com/alsaab.sa",
             "https://www.youtube.com/@ALSAABB",
+            "https://www.youtube.com/c/Abdulkarimalsaabcomsa",
+            "https://x.com/alsaabb1",
+            "https://x.com/karim_saab",
+            "https://www.linkedin.com/in/alsaab",
+            "https://www.pinterest.com/aalsaabb/",
+            "https://alsaabb.tumblr.com/",
+            "https://alsaaab.blogspot.com/",
+            "https://t.me/alsaaab",
+            "https://www.snapchat.com/add/alsaab",
             "https://linktr.ee/ALSAABB",
-            "https://manhom.com/شخصيات/عبدالكريم-بن-ابراهيم-الصعب/",
         ])
         self.assertEqual(self.schemas[1]["@type"], "WebSite")
         self.assertEqual(self.schemas[1]["author"]["@id"], person["@id"])
