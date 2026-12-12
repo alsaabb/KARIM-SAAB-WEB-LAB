@@ -6305,6 +6305,13 @@
           "url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/story-arctic-survival-norway.html"
         },
         {
+          "file": "dist/share/ar/story-cairo-airport-45-egp.html",
+          "language": "ar",
+          "noindex": false,
+          "sitemap": true,
+          "url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/story-cairo-airport-45-egp.html"
+        },
+        {
           "file": "dist/share/ar/story-reindeer-close-call-norway.html",
           "language": "ar",
           "noindex": false,
@@ -6317,6 +6324,13 @@
           "noindex": false,
           "sitemap": true,
           "url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/story-arctic-survival-norway.html"
+        },
+        {
+          "file": "dist/share/en/story-cairo-airport-45-egp.html",
+          "language": "en",
+          "noindex": false,
+          "sitemap": true,
+          "url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/story-cairo-airport-45-egp.html"
         },
         {
           "file": "dist/share/en/story-reindeer-close-call-norway.html",
@@ -6350,9 +6364,11 @@
         "dist/data/stories-road-v1.json",
         "dist/share/ar/stories-road.html",
         "dist/share/ar/story-arctic-survival-norway.html",
+        "dist/share/ar/story-cairo-airport-45-egp.html",
         "dist/share/ar/story-reindeer-close-call-norway.html",
         "dist/share/en/stories-road.html",
         "dist/share/en/story-arctic-survival-norway.html",
+        "dist/share/en/story-cairo-airport-45-egp.html",
         "dist/share/en/story-reindeer-close-call-norway.html"
       ],
       "title": {
@@ -6613,8 +6629,8 @@
     }
   ],
   "schema_version": "1.0",
-  "share_html_count": 454,
-  "sitemap_url_count": 449,
+  "share_html_count": 456,
+  "sitemap_url_count": 451,
   "sources": [
     "dist/share/ar/*.html",
     "dist/share/en/*.html",

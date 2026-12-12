@@ -4,16 +4,18 @@ Do not treat sitemap presence as a verified live page. Do not treat an embedded
 YouTube ID as proof of playback, public Drive permissions, or media rights.
 
 - Discovered unique routes: 228
-- Static share pages (AR + EN, including aliases): 454
-- Sitemap URLs: 449
+- Static share pages (AR + EN, including aliases): 456
+- Sitemap URLs: 451
 - Existing content-library entries: 80
 - About-master entries: 23
 - Local public media files: 207
 - YouTube IDs from structured episode data: 6
-- Missing referenced local public images: 0
+- Missing referenced local public images: 2
 
 ## Missing referenced public images (no automatic replacement)
 
+- assets/stories/cairo-airport-45-egp/ar-cover-v01.webp
+- assets/stories/cairo-airport-45-egp/en-cover-v01.webp
 
 ## Limitations
 

@@ -2239,7 +2239,10 @@
       "youtube_id": "kERPnPj3XAA"
     }
   ],
-  "missing_referenced_public_assets": [],
+  "missing_referenced_public_assets": [
+    "assets/stories/cairo-airport-45-egp/ar-cover-v01.webp",
+    "assets/stories/cairo-airport-45-egp/en-cover-v01.webp"
+  ],
   "schema_version": "1.0",
   "youtube_video_count": 6
 }
