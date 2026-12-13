@@ -64,7 +64,7 @@ function polish(){
  // Keep the owner-approved static homepage title and description authoritative
  // for both /#/ar and /#/en; retain per-route metadata on interior pages.
  if(h && r){
-   document.title=h.textContent+' | '+L('عبدالكريم الصعب','KARIM SAAB');
+   document.title=h.textContent+' | '+L('عبد الكريم بن ابراهيم الصعب','KARIM SAAB');
    const description=document.querySelector('meta[name="description"]');
    if(description)description.content=(document.querySelector('main p')?.textContent||h.textContent).slice(0,170);
  }
