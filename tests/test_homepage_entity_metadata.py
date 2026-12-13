@@ -64,6 +64,7 @@ class HomepageMetadataTest(unittest.TestCase):
             "https://t.me/alsaaab",
             "https://www.snapchat.com/add/alsaab",
             "https://linktr.ee/ALSAABB",
+            "https://manhom.com/شخصيات/عبدالكريم-بن-ابراهيم-الصعب/",
         ])
         self.assertEqual(self.schemas[1]["@type"], "WebSite")
         self.assertEqual(self.schemas[1]["author"]["@id"], person["@id"])
