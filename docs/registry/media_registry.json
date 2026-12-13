@@ -1,6 +1,6 @@
 {
   "basis": "repository media presence and structured JSON URLs only",
-  "local_asset_count": 207,
+  "local_asset_count": 209,
   "media": [
     {
       "media_id": "local:assets/about-approved.webp",
@@ -1614,6 +1614,28 @@
       "used_by_routes_from_share_or_library": [
         "stories-road",
         "story/arctic-survival-norway"
+      ]
+    },
+    {
+      "media_id": "local:assets/stories/cairo-airport-45-egp/ar-cover-v01.svg",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/cairo-airport-45-egp/ar-cover-v01.svg",
+      "repository_path": "dist/assets/stories/cairo-airport-45-egp/ar-cover-v01.svg",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "stories-road"
+      ]
+    },
+    {
+      "media_id": "local:assets/stories/cairo-airport-45-egp/en-cover-v01.svg",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/cairo-airport-45-egp/en-cover-v01.svg",
+      "repository_path": "dist/assets/stories/cairo-airport-45-egp/en-cover-v01.svg",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "stories-road"
       ]
     },
     {

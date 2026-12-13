@@ -1,0 +1,9 @@
+Add before </urlset> in dist/sitemap.xml (publish_v3.py prepare does this automatically):
+  <url>
+    <loc>https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/story-cairo-airport-45-egp.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
+  <url>
+    <loc>https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/story-cairo-airport-45-egp.html</loc>
+    <lastmod>2026-12-12</lastmod>
+  </url>
