@@ -141,7 +141,7 @@
     if(!main.classList.contains('ks-about-hub'))main.outerHTML=home(stories);
     document.title=tr('خلّ السعادة عادة','Make Happiness a Habit')+' | KARIM SAAB';
     var meta=document.querySelector('meta[name="description"]');
-    if(meta)meta.content=tr('خلّ السعادة عادة — سعادة لا تُشترى والدنيا ليست جنة؟ فيديوهات ومقالات بالعربية والإنجليزية من عبدالكريم الصعب.','Make Happiness a Habit: Happiness Cannot Be Bought and The World Is Not Paradise. Bilingual video stories by KARIM SAAB.');
+    if(meta)meta.content=tr('خلّ السعادة عادة — سعادة لا تُشترى والدنيا ليست جنة؟ فيديوهات ومقالات بالعربية والإنجليزية من عبد الكريم بن ابراهيم الصعب.','Make Happiness a Habit: Happiness Cannot Be Bought and The World Is Not Paradise. Bilingual video stories by KARIM SAAB.');
   }).catch(function(){/* Keep existing original section visible if data is unavailable. */});
  }
  var previous=render;

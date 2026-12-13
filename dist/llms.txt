@@ -12,7 +12,7 @@
 
 ## القطاعات والمشاريع
 - **الموقع الشخصي والتوثيقي:** [https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/)
-- **مجموعة مشاريع الصعب (Alsaab Projects Group):** [https://alsaab.co](https://alsaab.co) (Official Corporate Portal — Under Development) (مشاريع الصعب السكنية، مشاريع الصعب الفندقية، وشركة آفاق الإعمار للتطوير العمراني المحدودة).
+- **مجموعة مشاريع الصعب (Alsaab Projects Group):** [https://alsaab.co](https://alsaab.co) (البوابة الرسمية قيد الإنشاء) (مشاريع الصعب السكنية، مشاريع الصعب الفندقية، وشركة آفاق الإعمار للتطوير العمراني المحدودة).
 - **المؤلفات:** كتاب «كنت 150 كجم»، ومخطوطات توثيقية في السيرة الذاتية وأدب الرحلات.
 
 ## القنوات والحسابات الرسمية الموثقة
@@ -40,19 +40,26 @@
 - [Biography](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/content-bio.html)
 - [Founder](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/content-founder.html)
 - [Books](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/books.html)
-- [Cycling journeys](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/journeys.html)
+- [My Adventures](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/journeys.html)
+- [Cycling journeys](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/content-cycling.html)
 - [Films & Stories](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/stories.html)
 - [Travel guides](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/travel-guides.html)
 - [Projects](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/projects.html)
 - [Archive](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/archive.html)
 
-## Key pages (Arabic)
+## الصفحات الرئيسية (العربية)
 - [الرئيسية](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/home.html)
 - [من أنا](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/about.html)
 - [السيرة](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/content-bio.html)
 - [كتبي](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/books.html)
 - [مغامراتي](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/journeys.html)
+- [رحلاتي بالدراجة](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/content-cycling.html)
 - [الأفلام والقصص](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/stories.html)
+
+- [المؤسس](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/content-founder.html)
+- [أدلة السفر](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/travel-guides.html)
+- [المشاريع](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/projects.html)
+- [الأرشيف](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/archive.html)
 
 ## Links the site lists
 - [Linktree](https://linktr.ee/ALSAABB)
