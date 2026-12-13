@@ -23,14 +23,14 @@ function karimProductsPage(){
     const route=original?.route||'content/'+x.id;
     const label=t(x.ar,x.en);
     return '<a class="ks-v11-card" href="'+path(route)+'" aria-label="'+esc(label)+'">'+
-      '<img loading="lazy" decoding="async" src="'+asset+x.image+'" alt="'+esc(t('صورة من المرجع البصري لفئة '+x.ar,'Approved visual reference for '+x.en))+'" width="900" height="900">'+
+      '<img loading="lazy" decoding="async" src="'+asset+x.image+'" alt="'+esc(t('صورة من المرجع البصري لفئة '+x.ar,'Visual reference for '+x.en))+'" width="900" height="900">'+
       '<span class="ks-v11-card-fade"></span><span class="ks-v11-card-label"><strong>'+esc(label)+'</strong><small>'+esc(t(x.en,x.ar))+'</small></span>'+
       '<span class="ks-v11-arrow" aria-hidden="true">➜</span></a>';
   }).join('');
   const featureItems=[
     ['gift',t('منتجات مستوحاة من الرحلات','Travel-inspired products'),'♧'],
     ['shield',t('هوية KARIM SAAB','KARIM SAAB identity'),'◇'],
-    ['details',t('المواصفات بعد اعتمادها','Details pending approval'),'▤'],
+    ['details',t('المواصفات غير معلنة بعد','Details not yet announced'),'▤'],
     ['status',t('الطلب الإلكتروني غير مفعل','Online orders unavailable'),'○']
   ];
   return '<main class="ks-v11-store" dir="'+(ar?'rtl':'ltr')+'">'+
@@ -48,7 +48,6 @@ function karimProductsPage(){
     '<section class="ks-v11-journey"><div class="ks-v11-journey-copy"><h2>'+t('منتجات من رحلاتي','Products From My Journeys')+'</h2>'+
        '<p>'+t('تصاميم مستوحاة من مغامرات حقيقية','Designs inspired by real adventures')+'</p>'+
        '<a class="ks-v11-btn primary" href="'+path('journeys')+'">'+t('استكشف الرحلات','Explore Journeys')+' <span aria-hidden="true">➜</span></a></div></section>'+
-    '<p class="ks-v11-disclaimer">'+t('هذه صور تصميمية مقتطعة من المرجع البصري المعتمد، وليست دليلًا على توفر المنتجات أو تفعيل الدفع أو الشحن. تُعرض الأسعار والطلبات بعد اعتمادها.','These visuals are crops from the approved design reference, not evidence of available stock, checkout or shipping. Product offers and prices require separate approval.')+'</p>'+
-    '<p class="ks-v11-original">'+t('المصدر البصري الرئيسي محفوظ في Google Drive.','Primary visual reference is archived on Google Drive.')+' <a target="_blank" rel="noopener noreferrer" href="https://drive.google.com/drive/folders/1n_X7OTkmqgfy_PwbIZl-lx1yJ0Gr39q6">'+t('فتح الأصول','Open source assets')+' ↗</a></p>'+
+    '<p class="ks-v11-disclaimer">'+t('هذه صور تصميمية، وليست دليلًا على توفر المنتجات أو تفعيل الدفع أو الشحن. الأسعار والطلبات غير مفعّلة حاليًا.','These are design visuals, not evidence of available stock, checkout or shipping. Product offers and prices are not currently active.')+'</p>'+
     '</div></main>';
 }

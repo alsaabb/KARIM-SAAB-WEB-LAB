@@ -19,7 +19,7 @@ const teaser=x=>h(isAr()?x.excerpt_ar:x.excerpt_en);
 const local=(route)=>path(route);
 function titleByRoute(r){const x=byRoute[r];return x?label(x):h(L('من أنا','About Me'));}
 function status(x){
- const statuses={verified_media:['فيديو موثق','Archived video'],verified_article:['مقال معتمد','Approved article'],draft:['محتوى تمهيدي','Introductory content'],index_only:['عنوان أرشيفي','Index-only entry']};
+ const statuses={verified_media:['فيديو موثق','Archived video'],verified_article:['مقال','Article'],draft:['محتوى تمهيدي','Introductory content'],index_only:['عنوان أرشيفي','Index-only entry']};
  const t=statuses[x.source_status]||statuses.draft;
  return '<span class="ks-ab-status">'+h(L(t[0],t[1]))+'</span>';
 }
@@ -36,13 +36,13 @@ function docsPanel(x){
  if(x.source_folder_url)rows.push(cta(x.source_folder_url,L('مجلد هذا القسم في Google Drive','This section’s Google Drive folder'),true));
  return '<div class="ks-ab-actions">'+rows.join('')+'</div><p class="ks-ab-caption">'+h(L('قد يتطلب فتح الملفات الأصلية صلاحية وصول. لا يغيّر الموقع أذونات Google Drive.','Opening source files may require permission. The website does not change Google Drive access settings.'))+'</p>';
 }
-function provenance(){return '<aside class="ks-ab-provenance">'+h(L('المرجع المركزي الوحيد لتنظيم ملفات «من أنا» هو مجلد Google Drive المختار، ولكل صفحة مجلدها. يعرض الموقع نسخة النشر المعتمدة من هذا المحتوى.','One canonical Google Drive tree organizes all About Me sources, with a folder per page. The website displays the approved published edition.'))+' '+ '<a href="'+h(versionLink)+'" target="_blank" rel="noopener noreferrer">'+h(L('الفهرس المعتمد V2','Approved index V2'))+'</a></aside>';}
+function provenance(){return '<aside class="ks-ab-provenance">'+h(L('المرجع المركزي الوحيد لتنظيم ملفات «من أنا» هو مجلد Google Drive المختار، ولكل صفحة مجلدها. يعرض الموقع هذا المحتوى.','One canonical Google Drive tree organizes all About Me sources, with a folder per page. The website presents this content.'))+' '+ '<a href="'+h(versionLink)+'" target="_blank" rel="noopener noreferrer">'+h(L('الفهرس','Index'))+'</a></aside>';}
 function tile(x){
  const desc=teaser(x);
  return '<a class="ks-ab-tile" href="'+h(local(x.route))+'"><span class="ks-ab-badgeicon" aria-hidden="true">'+h(x.icon)+'</span><span class="ks-ab-tilecopy"><strong>'+label(x)+'</strong><span class="ks-ab-desc">'+desc+'</span>'+status(x)+'</span><span class="ks-ab-arrow" aria-hidden="true">↗</span></a>';
 }
 function pageWrapper(title,desc,trail,content,icon){
- return '<main class="ks-about-main" dir="'+L('rtl','ltr')+'"><div class="ks-ab-container">'+bread(trail)+'<div class="ks-ab-kicker">KARIM SAAB / ABOUT ME · APPROVED SITE RELEASE</div><h1>'+h(title)+'</h1>'+(desc?'<p class="ks-ab-subtitle">'+h(desc)+'</p>':'')+content+provenance()+'</div></main>';
+ return '<main class="ks-about-main" dir="'+L('rtl','ltr')+'"><div class="ks-ab-container">'+bread(trail)+'<div class="ks-ab-kicker">KARIM SAAB / ABOUT ME</div><h1>'+h(title)+'</h1>'+(desc?'<p class="ks-ab-subtitle">'+h(desc)+'</p>':'')+content+provenance()+'</div></main>';
 }
 function aboutHome(){
  const primary=master.main_navigation.map(r=>byRoute[r]).filter(Boolean);
@@ -75,7 +75,7 @@ function videoPage(x){
 }
 function detailPage(x){
  const summary='<p>'+teaser(x)+'</p>'+status(x);
- const point='<div class="ks-ab-panel-body"><h2>'+h(L('النص المتوفر من المصدر','Available source text'))+'</h2><blockquote class="ks-ab-quote">'+teaser(x)+'</blockquote><p class="ks-ab-small">'+h(L('هذا هو النص المتاح في مستند المرجع حاليًا، وليس مقالًا طويلًا مكتملًا. يُستكمل النص فقط بعد اعتماد مواد أصلية إضافية.','This is the text currently present in the source document, not a complete long-form article. More text requires approved original material.'))+'</p>'+status(x)+'</div>';
+ const point='<div class="ks-ab-panel-body"><h2>'+h(L('النص المتوفر من المصدر','Available source text'))+'</h2><blockquote class="ks-ab-quote">'+teaser(x)+'</blockquote><p class="ks-ab-small">'+h(L('هذا هو النص المتاح في مستند المرجع حاليًا، وليس مقالًا طويلًا مكتملًا. يُستكمل النص عند توفر مواد أصلية إضافية.','This is the text currently present in the source document, not a complete long-form article. More text requires approved original material.'))+'</p>'+status(x)+'</div>';
  const content='<div class="ks-ab-grid">'+boxBody(x,summary,L('مقتطف من المحتوى','Content excerpt'))+'<aside class="ks-ab-panel ks-ab-contents">'+point+'</aside></div>'+docsPanel(x);
  return pageWrapper(isAr()?x.title_ar:x.title_en,L('المعلومة المعروضة مأخوذة من مستند الصفحة في Google Drive؛ ومحتوى الصفحة الكامل بقدر ما تسمح به الوثائق المتاحة.','Displayed material is derived from the page’s Google Drive document. Content is limited to what the source currently supports.'),getTrail(x),content);
 }

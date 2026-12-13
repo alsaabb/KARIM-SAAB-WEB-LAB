@@ -37,7 +37,7 @@
       tile.className='ks-ab-tile';
       tile.href=path(ROUTE);
       tile.setAttribute('data-sleeve-card','1');
-      tile.innerHTML='<span class="ks-ab-badgeicon" aria-hidden="true">▶</span><span class="ks-ab-tilecopy"><strong>'+safe(L(item.title_ar,item.title_en))+'</strong><span class="ks-ab-desc">'+safe(L('فيديو ومقال كامل: من 150 كجم إلى ركوب الدراجة في أوروبا.','Full video and article: from 150 kg to cycling across Europe.'))+'</span><span class="ks-ab-status">'+L('مقال معتمد','Approved article')+'</span></span><span class="ks-ab-arrow" aria-hidden="true">↗</span>';
+      tile.innerHTML='<span class="ks-ab-badgeicon" aria-hidden="true">▶</span><span class="ks-ab-tilecopy"><strong>'+safe(L(item.title_ar,item.title_en))+'</strong><span class="ks-ab-desc">'+safe(L('فيديو ومقال كامل: من 150 كجم إلى ركوب الدراجة في أوروبا.','Full video and article: from 150 kg to cycling across Europe.'))+'</span><span class="ks-ab-status">'+L('مقال','Article')+'</span></span><span class="ks-ab-arrow" aria-hidden="true">↗</span>';
       tiles.appendChild(tile);
     }
   }
