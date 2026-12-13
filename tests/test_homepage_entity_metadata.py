@@ -70,8 +70,11 @@ class HomepageMetadataTest(unittest.TestCase):
 
     def test_client_side_homepage_preserves_metadata(self):
         js = (DIST / "enhancements.js").read_text(encoding="utf-8")
-        self.assertIn('if(!r){document.title=', js)
-        self.assertIn(TITLE, js)
+        app = (DIST / "app.js").read_text(encoding="utf-8")
+        self.assertIn("const homepageTitle = document.title;", app)
+        self.assertIn("if(document.title!==homepageTitle)document.title=homepageTitle", app)
+        self.assertIn("meta.content!==homepageDescription", app)
+        self.assertIn("if(r && heading)", js)
         self.assertIn('id="ks-share-status" data-nosnippet', js)
         share = (DIST / "bilingual-share-v1.js").read_text(encoding="utf-8")
         self.assertIn('<p data-nosnippet>', share)
