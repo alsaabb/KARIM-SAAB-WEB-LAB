@@ -89,8 +89,8 @@ function mount(){
   const main=document.querySelector('#app > main');if(!main)return;
   const x=byRoute[r];main.outerHTML=x.kind==='video'?videoPage(x):x.kind==='category'?categoryPage(x):detailPage(x);
  }else return;
- const h1=document.querySelector('#app > main h1');if(h1)document.title=h1.textContent.trim()+' | KARIM SAAB';
- const meta=document.querySelector('meta[name="description"]');if(meta){const x=byRoute[r];meta.content=x?(isAr()?x.excerpt_ar:x.excerpt_en).slice(0,160):L('من أنا — أرشيف عبدالكريم بن إبراهيم الصعب','About Abdulkarim bin Ibrahim Al Saab archive');}
+ const h1=document.querySelector('#app > main h1');if(h1)document.title=h1.textContent.trim()+' | '+L('عبد الكريم بن ابراهيم الصعب','KARIM SAAB');
+ const meta=document.querySelector('meta[name="description"]');if(meta){const x=byRoute[r];meta.content=x?(isAr()?x.excerpt_ar:x.excerpt_en).slice(0,160):L('من أنا — أرشيف عبد الكريم بن ابراهيم الصعب','About Abdulkarim bin Ibrahim Alsaab archive');}
 }
 const previous=render;
 window.removeEventListener('hashchange',previous);
