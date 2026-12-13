@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-labelledby="title desc">
+<title id="title">من 600 إلى 45 جنيه!</title>
+<desc id="desc">من مطار القاهرة إلى المريوطية بالمواصلات العامة — عبد الكريم بن ابراهيم الصعب</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1f3a"/><stop offset="0.62" stop-color="#102a4c"/><stop offset="1" stop-color="#1b160d"/></linearGradient>
+<linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4d690"/><stop offset="0.55" stop-color="#d4af37"/><stop offset="1" stop-color="#9a7b24"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect x="34" y="34" width="1132" height="607" rx="28" fill="none" stroke="#d4af37" stroke-opacity="0.55" stroke-width="2"/>
+<circle cx="1050" cy="105" r="190" fill="#d4af37" opacity="0.08"/>
+<circle cx="120" cy="590" r="220" fill="#d4af37" opacity="0.06"/>
+<g font-family="Tahoma, Arial, sans-serif" text-anchor="middle" direction="rtl">
+<text x="600" y="92" font-size="25" letter-spacing="4" fill="#f8f1e5">KARIM SAAB · DOCUMENTARY</text>
+<text x="600" y="218" font-size="104" font-weight="800" fill="url(#gold)">من 600</text>
+<text x="600" y="338" font-size="104" font-weight="800" fill="url(#gold)">إلى 45 جنيه!</text>
+<text x="600" y="408" font-size="34" fill="#f8f1e5">من مطار القاهرة إلى المريوطية بالمواصلات العامة</text>
+</g>
+<g stroke="#d4af37" stroke-width="4" stroke-linecap="round"><path d="M210 482 H990" fill="none"/></g>
+<g fill="#0b1f3a" stroke="#f4d690" stroke-width="5"><circle cx="210" cy="482" r="13"/><circle cx="470" cy="482" r="13"/><circle cx="730" cy="482" r="13"/><circle cx="990" cy="482" r="13"/></g>
+<g font-family="Tahoma, Arial, sans-serif" text-anchor="middle" direction="rtl">
+<text x="600" y="540" font-size="29" fill="#f4d690">المطار ← رمسيس ← المنيب ← المريوطية</text>
+<text x="600" y="596" font-size="31" font-weight="700" fill="#f8f1e5">عبد الكريم بن ابراهيم الصعب</text>
+<text x="600" y="632" font-size="23" fill="#cfc4ae">اترك أثرًا قبل أن تغادر</text>
+</g>
+</svg>
