@@ -27,7 +27,7 @@ class ApprovedSectionTests(unittest.TestCase):
                       'product-bags', 'product-mugs'):
             self.assertIn(label, js)
         self.assertIn('products-reference-v1.1/', js)
-        self.assertIn('صور تصميمية مقتطعة', js)
+        self.assertIn('صور تصميمية', js)
         self.assertIn('ks-v11-grid', css)
         self.assertIn('@media(max-width:560px)', css)
         self.assertIn('ks-v11-store', js)

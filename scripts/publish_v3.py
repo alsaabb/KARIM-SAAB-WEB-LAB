@@ -255,7 +255,6 @@ def static_share(data: dict, lang: str) -> str:
     note = data.get("poster_note_" + lang) or ""
     direction = "rtl" if lang == "ar" else "ltr"
     paragraphs = "\n".join("<p>" + h(line) + "</p>" for line in data["article_" + lang].splitlines() if line.strip())
-    articles_title = "النص الكامل المعتمد" if lang == "ar" else "Full approved article"
     back = "العودة للموقع" if lang == "ar" else "Open interactive site"
     watch = "مشاهدة الفيديو على YouTube" if lang == "ar" else "Watch on YouTube"
     return (
@@ -283,7 +282,7 @@ def static_share(data: dict, lang: str) -> str:
         '<img src="../../' + h(data["poster_asset_" + lang]) + '" width="' + str(data["poster_width"]) +
         '" height="' + str(data["poster_height"]) + '" alt="' + h(title) + '">\n'
         + ('<p class="note">' + h(note) + '</p>' if note else '') +
-        '<section id="ks-seo-source-content"><h2>' + articles_title + '</h2>' + paragraphs + '</section>\n'
+        '<section id="ks-seo-source-content">' + paragraphs + '</section>\n'
         '<p><a href="' + h(data["youtube_url"]) + '" target="_blank" rel="noopener noreferrer">' + watch + '</a></p>\n'
         '</main><footer><a href="' + h(target) + '">KARIM SAAB</a></footer></body></html>\n'
     )

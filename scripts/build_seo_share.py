@@ -302,9 +302,7 @@ def make_share(path: Path, raw: str, data: dict, title_counts: Counter,
     out = enrich_home(path, lang, out)
     long_content, kind, video_id = original_sections(path, lang, data)
     if long_content:
-        fragment = ('<section id="ks-seo-source-content"><h2>' +
-                    ("النص الكامل المعتمد" if lang == "ar" else "Full approved article") +
-                    "</h2>" + long_content + "</section>")
+        fragment = '<section id="ks-seo-source-content">' + long_content + "</section>"
         out = append_inside_page(out, fragment)
     else:
         # Extend verified, linked content-library sections without inventing prose.
