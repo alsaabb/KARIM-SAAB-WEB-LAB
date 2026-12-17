@@ -2,8 +2,8 @@
 'use strict';
 COPY.ar.nav[1]='من أنا';COPY.en.nav[1]='About Me';
 COPY.ar.nav[4]='تسوّق';COPY.en.nav[4]='Shop';
-COPY.ar.demo='نسخة مراجعة قبل النشر • صور السفر التوضيحية ليست دليلًا على تصوير رحلة معينة • طلبات الشراء غير مفعلة حتى اعتماد الدفع والمخزون';
-COPY.en.demo='Pre-launch review • Illustrative travel images are not evidence of an actual trip • Checkout requires verified inventory and payment integration';
+COPY.ar.demo='صور السفر التوضيحية للعرض فقط • طلبات الشراء غير مفعّلة حالياً';
+COPY.en.demo='Illustrative travel images are for display only • Purchases are not currently enabled';
 const xx=SOCIAL_PROFILES.find(x=>x.id==='x');if(xx){xx.url='https://twitter.com/alsaabb1';xx.handle='@alsaabb1'}
 const KARIM_SHARE_TAGS={ar:['#عبدالكريم_الصعب','#عبدالكريم_ابراهيم_الصعب','#الصعب','#عبدالكريم'],en:['#karim_saab']};
 const EXTRA_TAGS={journey:{ar:['#مغامرات_عبدالكريم_الصعب','#مغامرات','#نجد'],en:['#CyclingAdventures','#ExploreTheWorld','#karim_saab_adventures']},business:{ar:['#مشاريع_الصعب','#فنادق_و_منتجعات_الصعب','#الشعراء'],en:['#Alsaab_projects']},product:{ar:['#عبدالكريم_الصعب'],en:['#karim_saab']}};
