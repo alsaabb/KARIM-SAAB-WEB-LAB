@@ -6,7 +6,7 @@
 (function(){
  'use strict';
  var DATA_URL='data/happiness-stories-v1.json?v=20261113-about-hub-v2';
- var allowed=['happiness-not-for-sale','world-is-not-paradise'];
+ var allowed=['adventures-intro','happiness-not-for-sale','world-is-not-paradise'];
  var data=null,loading=null,loadFailed=false,requestSerial=0;
  var navItems=[
   {route:'about',ar:'من أنا',en:'About Me'},
@@ -93,7 +93,7 @@
   var label=escH(tr(story.title_ar,story.title_en));
   var sub=escH(tr(story.subtitle_ar,story.subtitle_en));
   var excerpt=escH(tr(story.excerpt_ar,story.excerpt_en));
-  var page=route(story.route),preview='assets/happiness/'+story.slug+'-youtube-poster.jpg';
+  var page=route(story.route),preview=tr(story.cover_ar,story.cover_en)||('assets/happiness/'+story.slug+'-youtube-poster.jpg');
   var lang=ar()?'ar':'en';
   var videoShare='share/'+lang+'/happiness-'+story.slug+'-video.html';
   var articleShare='share/'+lang+'/happiness-'+story.slug+'-article.html';
@@ -108,7 +108,7 @@
      '<p>'+excerpt+'</p>'+
      '<a class="ks-hub-read" href="'+page+'?focus=article">'+tr('شاهد الفيديو واقرأ المقال','Watch the video & read the article')+' <span aria-hidden="true">↗</span></a>'+
      '<div class="ks-hub-share"><a href="'+videoShare+'">'+tr('مشاركة الفيديو','Share video')+'</a><a href="'+articleShare+'">'+tr('مشاركة المقال','Share article')+'</a>'+
-     '<a href="'+escH(story.archive_folder_url)+'" target="_blank" rel="noopener noreferrer">'+tr('مجلد القصة','Story folder')+'</a></div>'+
+     (story.archive_folder_url?'<a href="'+escH(story.archive_folder_url)+'" target="_blank" rel="noopener noreferrer">'+tr('مجلد القصة','Story folder')+'</a>':'')+'</div>'+
     '</div></article>';
  }
  function home(stories){
@@ -120,7 +120,7 @@
     '<header class="ks-hub-hero">'+
      '<span class="ks-hub-kicker">KARIM SAAB · MAKE HAPPINESS A HABIT</span>'+
      '<h1>'+tr('خلّ السعادة عادة','Make Happiness a Habit')+'</h1>'+
-     '<p>'+tr('قصتان من الحياة، تجمعان بين عطاء لا يحتاج إلى ترجمة، وتأمل يذكّرنا بأن العمر أغلى من الخصومات. شاهد الفيديو، واقرأ المقال كاملًا بالعربية أو الإنجليزية.','Two true-life stories: a moment of kindness that needs no translation, and a reflection on why life is too precious for grudges. Watch each video and read the full article in Arabic or English.')+'</p>'+
+     '<p>'+tr('قصص من الحياة والمغامرة: انترو حول العالم في دقيقة، وعطاء لا يحتاج إلى ترجمة، وتأمل يذكّرنا بأن العمر أغلى من الخصومات. شاهد الفيديو، واقرأ المقال كاملًا بالعربية أو الإنجليزية.','True-life and adventure stories: around the world in one minute, a moment of kindness that needs no translation, and a reflection on why life is too precious for grudges. Watch each video and read the full article in Arabic or English.')+'</p>'+
     '</header>'+
     '<section class="ks-hub-stories" aria-labelledby="ks-hub-stories-title">'+
       '<div class="ks-hub-section-top"><span>'+tr('قصص وتجارب من الحياة','REAL-LIFE STORIES & REFLECTIONS')+'</span><h2 id="ks-hub-stories-title">'+tr('اختر القصة التي تود اكتشافها','Choose a story to explore')+'</h2></div>'+
