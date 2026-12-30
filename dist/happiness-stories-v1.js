@@ -6,7 +6,7 @@
 (function(){
   'use strict';
   var PREFIX='about/happiness/video/';
-  var known=['happiness-not-for-sale','world-is-not-paradise'];
+  var known=['happiness-not-for-sale','world-is-not-paradise','adventures-intro'];
   var entries=null;
   var fetchError=false;
   function isAr(){return state.lang!=='en';}
@@ -26,7 +26,7 @@
   }
   function poster(story){
     var title=tr(story.title_ar,story.title_en);
-    var src='assets/happiness/'+story.slug+'-youtube-poster.jpg';
+    var src=tr(story.cover_ar,story.cover_en)||('assets/happiness/'+story.slug+'-youtube-poster.jpg');
     return '<button type="button" class="ks-happ-poster" data-happ-play aria-label="'+escH(tr('تشغيل فيديو: ','Play video: ')+title)+'">'+
       '<img class="ks-happ-cover" alt="'+escH(title)+'" src="'+escH(src)+'" decoding="async" data-happ-youtube-id="'+escH(story.youtube_id)+'" loading="lazy" width="720" height="1280">'+
       '<span class="ks-happ-poster-overlay"><span class="ks-happ-cta">'+tr('شاهد الفيديو','Watch video')+'</span></span></button>';
@@ -48,14 +48,14 @@
       '<p>'+escH(tr(story.excerpt_ar,story.excerpt_en))+'</p></div>'+
       blocks+
       (citations?'<div class="ks-happ-sources"><strong>'+tr('المصادر والمراجع:','Sources:')+'</strong> '+citations+'</div>':'')+
-      '<p class="ks-happ-author">'+tr('بقلم: عبدالكريم بن إبراهيم الصعب','By Abdulkarim bin Ibrahim Al Saab')+'</p>'+
+      '<p class="ks-happ-author">'+tr('بقلم: عبد الكريم بن ابراهيم الصعب','By KARIM SAAB')+'</p>'+
       '</article>';
   }
   function page(story){
     var title=tr(story.title_ar,story.title_en);
     var id=encodeURIComponent(story.youtube_id);
     var external='https://www.youtube.com/shorts/'+id;
-    var drive='https://drive.google.com/file/d/'+encodeURIComponent(story.drive_file_id)+'/view';
+    var drive=story.drive_file_id?'https://drive.google.com/file/d/'+encodeURIComponent(story.drive_file_id)+'/view':'';
     return '<main class="ks-happ" data-happiness-story="'+escH(story.slug)+'" dir="'+(isAr()?'rtl':'ltr')+'">'+
       '<div class="ks-happ-wrap">'+
        '<nav class="ks-happ-breadcrumb" aria-label="'+tr('مسار التصفح','Breadcrumb')+'">'+
@@ -70,8 +70,9 @@
         '<aside class="ks-happ-video-pane" id="ks-happiness-video-pane" aria-label="'+tr('فيديو القصة','Story video')+'">'+
          '<div class="ks-happ-player" id="ks-happ-player" data-orientation="vertical">'+poster(story)+'</div>'+
          '<p class="ks-happ-watch-link"><a href="'+external+'" target="_blank" rel="noopener noreferrer">'+tr('شاهده على YouTube','Watch on YouTube')+'</a>'+
-          ' <span aria-hidden="true"> · </span> <a href="'+drive+'" rel="noopener noreferrer" target="_blank">'+tr('الفيديو الأصلي في Google Drive','Original video in Google Drive')+'</a>'+
-          ' <span aria-hidden="true"> · </span> <a href="'+story.archive_folder_url+'" rel="noopener noreferrer" target="_blank">'+tr('مجلد القصة المعتمد','Approved story folder')+'</a></p>'+
+          (story.youtube_horizontal_id?' <span aria-hidden="true"> · </span> <a href="https://youtu.be/'+encodeURIComponent(story.youtube_horizontal_id)+'" rel="noopener noreferrer" target="_blank">'+tr('النسخة الأفقية على YouTube','Horizontal version on YouTube')+'</a>':'')+
+          (drive?' <span aria-hidden="true"> · </span> <a href="'+drive+'" rel="noopener noreferrer" target="_blank">'+tr('الفيديو الأصلي في Google Drive','Original video in Google Drive')+'</a>':'')+
+          (story.archive_folder_url?' <span aria-hidden="true"> · </span> <a href="'+story.archive_folder_url+'" rel="noopener noreferrer" target="_blank">'+tr('مجلد القصة المعتمد','Approved story folder')+'</a>':'')+'</p>'+
         '</aside>'+
         article(story)+
        '</div>'+
@@ -128,7 +129,7 @@
     if(description)description.content=tr(story.excerpt_ar,story.excerpt_en);
   }
   function validated(raw){
-    if(!raw||!Array.isArray(raw.entries)||raw.entries.length!==2)throw Error('Missing stories');
+    if(!raw||!Array.isArray(raw.entries)||raw.entries.length!==3)throw Error('Missing stories');
     raw.entries.forEach(function(s){
       if(!known.includes(s.slug)||!/^[A-Za-z0-9_-]{11}$/.test(s.youtube_id))throw Error('Invalid story');
       if(!Array.isArray(s.sections)||!s.sections.length||!s.sections.every(function(z){

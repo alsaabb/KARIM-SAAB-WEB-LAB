@@ -257,6 +257,70 @@
       "approved_drive_links_doc_id": "1xTqBzHGTE_K8diVCa_kpLUkv7-s2UrenNRirbELrQ4s",
       "approved_drive_poster_doc_id": "1IbsiD3XaQmVXP9zoCSBSqLu-Us6lJvsYGjiMOiSk_qc",
       "approved_drive_archive_zip_id": "1nXR5ESpvMwlR5g-nccU6fYmEydCm2T6l"
+    },
+    {
+      "slug": "adventures-intro",
+      "route": "about/happiness/video/adventures-intro",
+      "youtube_id": "d-wi5mfMcrA",
+      "youtube_horizontal_id": "nsPuHe5gSzc",
+      "cover_ar": "assets/happiness/adventures-intro-cover-ar.svg",
+      "cover_en": "assets/happiness/adventures-intro-cover-en.svg",
+      "title_ar": "مغامرات حول العالم في دقيقة",
+      "title_en": "Around the World in One Minute",
+      "subtitle_ar": "من ثلج القطب إلى شاطئ البحر… هذه مغامراتي في دقيقة واحدة.",
+      "subtitle_en": "From Arctic snow to the sea shore… my adventures in one minute.",
+      "excerpt_ar": "انترو مغامرات عبد الكريم بن ابراهيم الصعب: ثلج القطب الشمالي، دراجة على الطرق الخضراء، شاطئ البحر، بحيرة وعبّارة، مدن، تجهيزات الدراجة، ليل الثلج، وبرد -14°.",
+      "excerpt_en": "KARIM SAAB adventure intro: Arctic snow, cycling green roads, a sea shore, a lake ferry, cities, bicycle gear, a snowy night, and -14° cold.",
+      "hashtags_ar": [
+        "#عبدالكريم_ابراهيم_الصعب",
+        "#عبدالكريم_الصعب",
+        "#مغامرات_عبدالكريم_الصعب",
+        "#مغامرات",
+        "#دراجة",
+        "#القطب_الشمالي",
+        "#سفر"
+      ],
+      "hashtags_en": [
+        "#KARIMSAAB",
+        "#AroundTheWorldByBicycle",
+        "#Adventure",
+        "#Cycling",
+        "#Arctic"
+      ],
+      "sections": [
+        {
+          "heading_ar": "مغامرات حول العالم في دقيقة",
+          "heading_en": "Around the World in One Minute",
+          "paragraphs_ar": [
+            "من ثلج القطب إلى شاطئ البحر… هذه مغامراتي في دقيقة واحدة."
+          ],
+          "paragraphs_en": [
+            "From Arctic snow to the sea shore… my adventures in one minute."
+          ]
+        },
+        {
+          "heading_ar": "مغامرات حول العالم بالدراجة",
+          "heading_en": "Around the World by Bicycle",
+          "paragraphs_ar": [
+            "انترو مغامرات عبد الكريم بن ابراهيم الصعب: ثلج القطب الشمالي، دراجة على الطرق الخضراء، شاطئ البحر، بحيرة وعبّارة، مدن، تجهيزات الدراجة، ليل الثلج، وبرد -14°.",
+            "مغامرات حول العالم بالدراجة. اترك أثرًا قبل أن تغادر."
+          ],
+          "paragraphs_en": [
+            "KARIM SAAB adventure intro: Arctic snow, cycling green roads, a sea shore, a lake ferry, cities, bicycle gear, a snowy night, and -14° cold.",
+            "Around the World by Bicycle. Leave a Good Impact Before You Depart."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "name": "YouTube Short",
+          "url": "https://youtube.com/shorts/d-wi5mfMcrA"
+        },
+        {
+          "name": "YouTube",
+          "url": "https://youtu.be/nsPuHe5gSzc"
+        }
+      ]
     }
   ],
   "canonical_drive_about_root_id": "1sa2tExEXORyGtXUqRKJLko_SsOU61RVn",
