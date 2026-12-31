@@ -616,27 +616,6 @@
       ]
     },
     {
-      "media_id": "local:assets/hiking.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/hiking.webp",
-      "repository_path": "dist/assets/hiking.webp",
-      "rights_and_origin": "not_verified",
-      "source_status": "file_present",
-      "type": "image",
-      "used_by_routes_from_share_or_library": [
-        "guide/legacy-19",
-        "guide/legacy-20",
-        "guide/legacy-21",
-        "guide/legacy-22",
-        "guide/legacy-23",
-        "journey/legacy-19",
-        "journey/legacy-20",
-        "journey/legacy-21",
-        "journey/legacy-22",
-        "journey/legacy-23",
-        "shop/item/product-vests"
-      ]
-    },
-    {
       "media_id": "local:assets/hiking/hiking_cooking_waterfall.webp",
       "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/hiking/hiking_cooking_waterfall.webp",
       "repository_path": "dist/assets/hiking/hiking_cooking_waterfall.webp",
@@ -671,6 +650,27 @@
       "source_status": "file_present",
       "type": "image",
       "used_by_routes_from_share_or_library": []
+    },
+    {
+      "media_id": "local:assets/hiking.webp",
+      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/hiking.webp",
+      "repository_path": "dist/assets/hiking.webp",
+      "rights_and_origin": "not_verified",
+      "source_status": "file_present",
+      "type": "image",
+      "used_by_routes_from_share_or_library": [
+        "guide/legacy-19",
+        "guide/legacy-20",
+        "guide/legacy-21",
+        "guide/legacy-22",
+        "guide/legacy-23",
+        "journey/legacy-19",
+        "journey/legacy-20",
+        "journey/legacy-21",
+        "journey/legacy-22",
+        "journey/legacy-23",
+        "shop/item/product-vests"
+      ]
     },
     {
       "media_id": "local:assets/hospitality.jpg",
