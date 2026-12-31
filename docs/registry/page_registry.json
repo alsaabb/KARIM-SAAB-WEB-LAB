@@ -1,6 +1,6 @@
 {
   "basis": "current git checkout; not evidence of live browser success",
-  "page_count": 228,
+  "page_count": 232,
   "pages": [
     {
       "editorial_status": "not_verified",
@@ -664,6 +664,34 @@
     {
       "editorial_status": "not_verified",
       "hash_urls": {
+        "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/ar/about/volunteer-programs/beni-suef-iftar",
+        "en": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/en/about/volunteer-programs/beni-suef-iftar"
+      },
+      "link_mapping": "share_link_to_hash_route",
+      "live_page_tested": false,
+      "notes": [],
+      "page_id": "ks-page-eaaa454a67376029",
+      "route": "about/volunteer-programs/beni-suef-iftar",
+      "share_files": {
+        "ar": "dist/share/ar/beni-suef-iftar.html",
+        "en": "dist/share/en/beni-suef-iftar.html"
+      },
+      "share_urls": {
+        "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/beni-suef-iftar.html",
+        "en": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/beni-suef-iftar.html"
+      },
+      "source_files": [
+        "dist/share/ar/beni-suef-iftar.html",
+        "dist/share/en/beni-suef-iftar.html"
+      ],
+      "title": {
+        "ar": "إفطار صائم في بني سويف: نبدأ قبل رمضان بخمسة أيام | KARIM SAAB",
+        "en": "Ramadan Iftar in Beni Suef: We Start Five Days Before the Month"
+      }
+    },
+    {
+      "editorial_status": "not_verified",
+      "hash_urls": {
         "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/ar/about/volunteering",
         "en": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/en/about/volunteering"
       },
@@ -717,6 +745,34 @@
       "title": {
         "ar": "لماذا أعشق المغامرات؟ | عبدالكريم الصعب",
         "en": "Why I Love Adventure | KARIM SAAB"
+      }
+    },
+    {
+      "editorial_status": "not_verified",
+      "hash_urls": {
+        "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/ar/about/why-adventures/cycling-after-sixty",
+        "en": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/en/about/why-adventures/cycling-after-sixty"
+      },
+      "link_mapping": "share_link_to_hash_route",
+      "live_page_tested": false,
+      "notes": [],
+      "page_id": "ks-page-47a95496c033a28c",
+      "route": "about/why-adventures/cycling-after-sixty",
+      "share_files": {
+        "ar": "dist/share/ar/why-cycling-after-sixty.html",
+        "en": "dist/share/en/why-cycling-after-sixty.html"
+      },
+      "share_urls": {
+        "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/why-cycling-after-sixty.html",
+        "en": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/why-cycling-after-sixty.html"
+      },
+      "source_files": [
+        "dist/share/ar/why-cycling-after-sixty.html",
+        "dist/share/en/why-cycling-after-sixty.html"
+      ],
+      "title": {
+        "ar": "اترك أثرًا قبل أن تغادر: لماذا أركب الدراجة بعد الستين؟",
+        "en": "Leave a Good Impact Before You Depart: Why I Still Cycle After Sixty"
       }
     },
     {
@@ -6377,6 +6433,34 @@
       }
     },
     {
+      "editorial_status": "not_verified",
+      "hash_urls": {
+        "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/ar/stories/around-world-one-minute",
+        "en": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/en/stories/around-world-one-minute"
+      },
+      "link_mapping": "share_link_to_hash_route",
+      "live_page_tested": false,
+      "notes": [],
+      "page_id": "ks-page-d78543354babc90b",
+      "route": "stories/around-world-one-minute",
+      "share_files": {
+        "ar": "dist/share/ar/film-around-world-one-minute.html",
+        "en": "dist/share/en/film-around-world-one-minute.html"
+      },
+      "share_urls": {
+        "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/film-around-world-one-minute.html",
+        "en": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/film-around-world-one-minute.html"
+      },
+      "source_files": [
+        "dist/share/ar/film-around-world-one-minute.html",
+        "dist/share/en/film-around-world-one-minute.html"
+      ],
+      "title": {
+        "ar": "فيلم: مغامرات حول العالم في دقيقة | KARIM SAAB",
+        "en": "Film: Around the World in One Minute | KARIM SAAB"
+      }
+    },
+    {
       "editorial_status": "owner_approved_bilingual",
       "hash_urls": {
         "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/ar/story/arctic-survival-norway",
@@ -6626,11 +6710,39 @@
         "ar": "دليلك من تجربتي | عبدالكريم الصعب",
         "en": "Guides from My Experience | KARIM SAAB"
       }
+    },
+    {
+      "editorial_status": "not_verified",
+      "hash_urls": {
+        "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/ar/travel-guides/cairo-airport-brt-34",
+        "en": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/en/travel-guides/cairo-airport-brt-34"
+      },
+      "link_mapping": "share_link_to_hash_route",
+      "live_page_tested": false,
+      "notes": [],
+      "page_id": "ks-page-a1a62ae8c992b1d3",
+      "route": "travel-guides/cairo-airport-brt-34",
+      "share_files": {
+        "ar": "dist/share/ar/cairo-airport-brt-guide.html",
+        "en": "dist/share/en/cairo-airport-brt-guide.html"
+      },
+      "share_urls": {
+        "ar": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/cairo-airport-brt-guide.html",
+        "en": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/cairo-airport-brt-guide.html"
+      },
+      "source_files": [
+        "dist/share/ar/cairo-airport-brt-guide.html",
+        "dist/share/en/cairo-airport-brt-guide.html"
+      ],
+      "title": {
+        "ar": "دليل عملي: من المريوطية إلى مطار القاهرة بـ34 جنيهًا بالـBRT",
+        "en": "Practical Guide: Al-Mariouteya to Cairo Airport for 34 EGP by BRT"
+      }
     }
   ],
   "schema_version": "1.0",
-  "share_html_count": 456,
-  "sitemap_url_count": 451,
+  "share_html_count": 464,
+  "sitemap_url_count": 459,
   "sources": [
     "dist/share/ar/*.html",
     "dist/share/en/*.html",

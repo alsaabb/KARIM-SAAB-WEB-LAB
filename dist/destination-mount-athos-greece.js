@@ -110,8 +110,8 @@ function after(){
  }
  if(r===ROUTE){
   main.outerHTML=story();document.title=title()+' | KARIM SAAB';bind();
- }else if(!main.querySelector('[data-ks-athos-card]')){
-  var grid=main.querySelector('.ks-card-grid,.ks-dest-grid,.destinations-grid');
+ }else if(!main.querySelector('[data-ks-athos-card]')&&!main.hasAttribute('data-ks-destinations-18')){
+  var grid=main.querySelector('.ks-card-grid,.ks-dest-grid,.destinations-grid,.master-country-grid');
   if(grid)grid.insertAdjacentHTML('afterbegin',card());else main.outerHTML=list();
  }
 }
