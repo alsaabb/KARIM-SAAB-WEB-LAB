@@ -5,7 +5,7 @@ import unittest
 import xml.etree.ElementTree as ET
 
 ROOT=Path(__file__).resolve().parents[1]
-BASE="https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist"
+BASE="https://karimsaab.com/dist"
 
 class WildBoarStoryTest(unittest.TestCase):
     @classmethod

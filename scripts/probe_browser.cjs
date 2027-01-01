@@ -2,7 +2,7 @@ const {chromium}=require('playwright');
 const fs=require('node:fs');
 const {execSync}=require('node:child_process');
 const assert=require('node:assert/strict');
-const base='https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html';
+const base='https://karimsaab.com/dist/index.html';
 const candidates=['/usr/bin/google-chrome','/usr/bin/chromium','/usr/bin/chromium-browser'];
 const executablePath=candidates.find(x=>fs.existsSync(x));
 (async()=>{

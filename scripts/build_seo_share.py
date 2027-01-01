@@ -20,7 +20,7 @@ import xml.etree.ElementTree as ET
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 SHARE = DIST / "share"
-BASE = "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/"
+BASE = "https://karimsaab.com/dist/"
 SCHEMA = "http://www.sitemaps.org/schemas/sitemap/0.9"
 ET.register_namespace("", SCHEMA)
 TODAY = "2026-11-30"

@@ -4,7 +4,7 @@ import sys
 import urllib.error
 import urllib.request
 
-BASE="https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/"
+BASE="https://karimsaab.com/"
 CHECKS=[
     ("homepage redirect",BASE, "عبدالكريم"),
     ("published app",BASE+"dist/index.html", 'id="app"'),

@@ -20,7 +20,7 @@ from urllib.parse import parse_qs, urlsplit
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/"
+SITE = "https://karimsaab.com/dist/"
 INDEX = "dist/data/story-publisher-v3-index.json"
 REQUIRED = (
     "title_ar", "title_en", "seo_title_ar", "seo_title_en",

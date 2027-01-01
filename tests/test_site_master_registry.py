@@ -15,7 +15,7 @@ class MasterInventoryTest(unittest.TestCase):
         self.assertEqual(route_from_url("https://example.com/index.html#/ar/stories-road"),"stories-road")
         self.assertEqual(route_from_url("https://example.com/index.html#/en/"),"")
         self.assertIsNone(route_from_url("https://example.com/video"))
-        self.assertEqual(asset_ref("https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/a.png"),"assets/a.png")
+        self.assertEqual(asset_ref("https://karimsaab.com/dist/assets/a.png"),"assets/a.png")
 
     def test_inventory_covers_existing_website(self):
         self.assertGreaterEqual(self.pages["sitemap_url_count"],400)

@@ -9,7 +9,7 @@ import re
 from urllib.parse import unquote, urlsplit
 import xml.etree.ElementTree as ET
 
-BASE = "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist"
+BASE = "https://karimsaab.com/dist"
 IMAGE = {".jpg", ".jpeg", ".png", ".webp", ".avif", ".gif", ".svg"}
 VIDEO = {".mp4", ".webm", ".mov", ".m4v"}
 

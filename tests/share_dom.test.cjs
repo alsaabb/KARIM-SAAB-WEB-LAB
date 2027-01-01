@@ -9,7 +9,7 @@ const script=fs.readFileSync(path.resolve(__dirname,'../dist/bilingual-share-v1.
 
 async function fixture(route,html,lang='ar') {
   const dom=new JSDOM('<!doctype html><html lang="'+lang+'"><body><div id="app">'+html+'</div></body></html>',{
-    url:'https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/index.html#/'+lang+'/'+route,
+    url:'https://karimsaab.com/dist/index.html#/'+lang+'/'+route,
     runScripts:'outside-only'
   });
   dom.window.fetch=async function(){return {ok:true};};
@@ -71,7 +71,7 @@ test('X share intent and Copy Link target the item, not homepage',async()=>{
   const dom=await fixture('journey/legacy-5','<main><article class="body-prose"><h2>فرنسا</h2></article></main>');
   const win=dom.window;
   const x=win.document.querySelector('[data-network=x]');
-  const expected='https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/journey-legacy-5.html';
+  const expected='https://karimsaab.com/dist/share/ar/journey-legacy-5.html';
   assert.equal(new URL(x.href).searchParams.get('url'),expected);
   let copied;
   Object.defineProperty(win.navigator,'clipboard',{value:{writeText:async v=>{copied=v;}}});
@@ -163,7 +163,7 @@ test('Arctic and Health owner-approved video articles: approved 9-platform shari
     assert.deepEqual([...panel.querySelectorAll('[data-network]')].map(e=>e.dataset.network),direct);
     assert.deepEqual([...panel.querySelectorAll('[data-action=platform]')].map(e=>e.dataset.platform),assisted);
     assert.equal(panel.querySelectorAll('.ks-share-v1-link svg').length,9,'Each platform keeps its icon');
-    const destination='https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/'+lang+'/'+scenario.route.replaceAll('/','-')+'.html';
+    const destination='https://karimsaab.com/dist/share/'+lang+'/'+scenario.route.replaceAll('/','-')+'.html';
     const sharedLink=new URL(panel.querySelector('[data-network=x]').href).searchParams.get('url');
     assert.equal(sharedLink,destination,'X shares the exact language-specific article, not the homepage');
     const pin=new URL(panel.querySelector('[data-network=pinterest]').href);

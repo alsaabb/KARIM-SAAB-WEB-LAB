@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
-BASE = "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist"
+BASE = "https://karimsaab.com/dist"
 OLD = "karimsaab.tangylily8193.chatgpt.site"
 
 

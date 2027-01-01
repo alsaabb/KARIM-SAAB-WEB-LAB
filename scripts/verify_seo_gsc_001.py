@@ -13,7 +13,7 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
-BASE = "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/"
+BASE = "https://karimsaab.com/dist/"
 NS = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
 
 
