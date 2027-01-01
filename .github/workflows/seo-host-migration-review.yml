@@ -60,5 +60,5 @@ jobs:
             echo 'Nothing to commit: migration already materialized'
             exit 0
           fi
-          git commit -m 'seo(domain): canonical, sitemap, robots and registries on karimsaab.com [skip ci]'
+          git commit -m 'seo(domain): canonical, sitemap, robots and registries on karimsaab.com'
           git push origin "HEAD:refs/heads/$BRANCH"
