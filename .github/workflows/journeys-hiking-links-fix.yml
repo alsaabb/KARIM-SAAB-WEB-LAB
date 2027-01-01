@@ -1,0 +1,57 @@
+name: One-time journeys hiking gallery link fix (review branch only)
+
+on:
+  push:
+    branches:
+      - fix/journeys-hiking-links-20270101
+
+permissions:
+  contents: write
+
+concurrency:
+  group: journeys-hiking-links-fix
+  cancel-in-progress: false
+
+jobs:
+  fix:
+    if: github.repository == 'alsaabb/KARIM-SAAB-WEB-LAB' && github.ref == 'refs/heads/fix/journeys-hiking-links-20270101'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout review branch
+        uses: actions/checkout@v4
+        with:
+          ref: fix/journeys-hiking-links-20270101
+          persist-credentials: true
+
+      - name: Point the eight gallery links at the real asset folder
+        run: |
+          set -euo pipefail
+          sed -i 's|href="assets/hiking/|href="../../assets/hiking/|g' dist/share/ar/journeys.html dist/share/en/journeys.html
+          echo "fixed links: $(grep -o 'href="../../assets/hiking/' dist/share/ar/journeys.html dist/share/en/journeys.html | wc -l)"
+          echo "remaining broken links: $(grep -o 'href="assets/hiking/' dist/share/ar/journeys.html dist/share/en/journeys.html | wc -l)"
+
+      - name: Verify nothing else moved
+        run: |
+          set -euo pipefail
+          test "$(grep -o 'href="../../assets/hiking/' dist/share/ar/journeys.html | wc -l)" -eq 4
+          test "$(grep -o 'href="../../assets/hiking/' dist/share/en/journeys.html | wc -l)" -eq 4
+          python3 scripts/build_seo_share.py --check
+          python3 scripts/verify_site.py
+          python3 scripts/qa_gate.py
+          python3 -m unittest discover -s tests -p 'test_*.py'
+
+      - name: Commit the fix to the review branch only
+        shell: bash
+        run: |
+          set -euo pipefail
+          BRANCH='fix/journeys-hiking-links-20270101'
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -A -- dist/share/ar/journeys.html dist/share/en/journeys.html
+          if git diff --cached --quiet; then
+            echo 'Nothing to commit: links already fixed'
+            exit 0
+          fi
+          git commit -m 'fix(journeys): resolve the eight hiking gallery links to /dist/assets/hiking [skip ci]'
+          git push origin "HEAD:refs/heads/$BRANCH"
