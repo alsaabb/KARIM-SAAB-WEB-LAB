@@ -6,7 +6,7 @@ const puppeteer=require('puppeteer-core');const fs=require('fs');
  for(const r of routes){
   const pg=await b.newPage();
   try{
-   await pg.goto('http://localhost:8765/KARIM-SAAB-WEB-LAB/dist/index.html#'+r,{waitUntil:'load',timeout:8000});
+   await pg.goto('http://localhost:8765/dist/index.html#'+r,{waitUntil:'load',timeout:8000});
    await new Promise(x=>setTimeout(x,350));
    out[r]=await pg.evaluate(()=>{const a=document.querySelector('#app');const m=a.querySelector('main')||a;return m.innerHTML});
   }catch(e){out[r]=null}
