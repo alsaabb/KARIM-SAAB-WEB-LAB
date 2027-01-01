@@ -1828,4 +1828,16 @@
     <loc>https://karimsaab.com/dist/share/en/beni-suef-iftar.html</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
+  <url>
+    <loc>https://karimsaab.com/dist/facts/ar.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://karimsaab.com/dist/facts/en.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
 </urlset>

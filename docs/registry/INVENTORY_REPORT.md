@@ -5,7 +5,7 @@ YouTube ID as proof of playback, public Drive permissions, or media rights.
 
 - Discovered unique routes: 232
 - Static share pages (AR + EN, including aliases): 464
-- Sitemap URLs: 459
+- Sitemap URLs: 461
 - Existing content-library entries: 80
 - About-master entries: 23
 - Local public media files: 217
