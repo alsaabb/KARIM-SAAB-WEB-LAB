@@ -30,6 +30,28 @@ jobs:
       - name: Rewrite site host constants to karimsaab.com
         run: python3 scripts/seo_domain_migration.py
 
+      - name: List the two published facts pages in the sitemap
+        run: |
+          set -euo pipefail
+          python3 - <<'PYX'
+          import pathlib
+
+          path = pathlib.Path("dist/sitemap.xml")
+          text = path.read_text(encoding="utf-8")
+          entries = [
+              "  <url>\n    <loc>https://karimsaab.com/dist/facts/ar.html</loc>\n    <lastmod>2026-12-14</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>\n",
+              "  <url>\n    <loc>https://karimsaab.com/dist/facts/en.html</loc>\n    <lastmod>2026-12-14</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>\n",
+          ]
+          added = 0
+          for entry in entries:
+              loc = entry.split("<loc>")[1].split("</loc>")[0]
+              if loc not in text:
+                  text = text.replace("</urlset>", entry + "</urlset>")
+                  added += 1
+          path.write_text(text, encoding="utf-8")
+          print("facts entries added:", added)
+          PYX
+
       - name: Regenerate SEO pages, sitemap and registries
         run: |
           set -euo pipefail
