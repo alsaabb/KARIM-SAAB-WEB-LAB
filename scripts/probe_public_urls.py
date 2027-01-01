@@ -6,7 +6,7 @@ import urllib.request
 
 BASE="https://karimsaab.com/"
 CHECKS=[
-    ("homepage redirect",BASE, "عبدالكريم"),
+    ("homepage redirect",BASE, "url=dist/"),
     ("published app",BASE+"dist/index.html", 'id="app"'),
     ("core JavaScript",BASE+"dist/app.js", "function"),
     ("sharing JavaScript",BASE+"dist/bilingual-share-v1.js", "ks-share-v1"),
