@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Independent production HTTP smoke test from a GitHub-hosted runner, not localhost."""
+"""Independent production HTTP smoke test from a GitHub-hosted runner, not localhost.
+
+The homepage entry asserts the redirect-stub contract ("url=dist/"), which is
+host-independent, instead of a page literal that only matched the old build.
+"""
 import sys
 import urllib.error
 import urllib.request
