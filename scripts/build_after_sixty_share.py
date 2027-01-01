@@ -14,7 +14,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
 MANIFEST = DIST / "data" / "after-sixty.json"
-BASE = "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/"
+BASE = "https://karimsaab.com/dist/"
 SAFE_SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 

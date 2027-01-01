@@ -11,7 +11,7 @@
   - اترك أثرًا قبل أن تغادر | Leave a Good Impact Before You Depart
 
 ## القطاعات والمشاريع
-- **الموقع الشخصي والتوثيقي:** [https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/)
+- **الموقع الشخصي والتوثيقي:** [https://karimsaab.com/dist/](https://karimsaab.com/dist/)
 - **مجموعة مشاريع الصعب (Alsaab Projects Group):** [https://alsaab.co](https://alsaab.co) (Official Corporate Portal — Under Development) (مشاريع الصعب السكنية، مشاريع الصعب الفندقية، وشركة آفاق الإعمار للتطوير العمراني المحدودة).
 - **المؤلفات:** كتاب «كنت 150 كجم»، ومخطوطات توثيقية في السيرة الذاتية وأدب الرحلات.
 
@@ -25,7 +25,7 @@
 - **Title:** Saudi Real Estate Developer, CEO of Alsaab Projects Group (Est. 1975), Author, and Around the World by Bicycle & Polar Expedition Documentarian.
 - **Official taglines:** Around the World by Bicycle | Leave a Good Impact Before You Depart
 - **Nationality:** Saudi Arabia (المملكة العربية السعودية)
-- **Personal and documentary website:** [https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/)
+- **Personal and documentary website:** [https://karimsaab.com/dist/](https://karimsaab.com/dist/)
 - **Alsaab Projects Group (مجموعة مشاريع الصعب):** [https://alsaab.co](https://alsaab.co) (Official Corporate Portal — Under Development) — residential projects, hospitality and hotel projects, and Afac Urban Development Co. (شركة آفاق الإعمار للتطوير العمراني المحدودة).
 - **Books:** «كنت 150 كجم» (I Was 150 kg), plus documentary manuscripts in biography and travel literature.
 - **Verified official channels:** YouTube [@ALSAABB](https://www.youtube.com/@ALSAABB) | [Linktree](https://linktr.ee/ALSAABB) | [Manhom profile](https://manhom.com/شخصيات/عبدالكريم-بن-ابراهيم-الصعب/)
@@ -37,6 +37,6 @@
 - Cycling journeys in several countries, mountaineering, diving and skydiving
 
 ## Site
-- [Home (published site)](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/)
-- [llms.txt of the published site](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/llms.txt): page index and sourced facts
-- [Sitemap](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/sitemap.xml)
+- [Home (published site)](https://karimsaab.com/dist/)
+- [llms.txt of the published site](https://karimsaab.com/dist/llms.txt): page index and sourced facts
+- [Sitemap](https://karimsaab.com/dist/sitemap.xml)

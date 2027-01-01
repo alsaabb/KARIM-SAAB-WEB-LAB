@@ -7,7 +7,7 @@ function ar(){return state.lang!=='en'}
 function tr(a,b){return ar()?a:b}
 function enc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function href(s){return '#/'+(ar()?'ar':'en')+'/'+s}
-function shareUrl(){return 'https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/'+(ar()?'ar':'en')+'/destination-mount-athos-greece.html'}
+function shareUrl(){return 'https://karimsaab.com/dist/share/'+(ar()?'ar':'en')+'/destination-mount-athos-greece.html'}
 function title(){return source.langs[ar()?'ar':'en'].full_text.split('\n')[0].replace(/^(?:العنوان: |Title: )/,'')}
 function text(){return source.langs[ar()?'ar':'en'].full_text}
 function approvedPoster(){

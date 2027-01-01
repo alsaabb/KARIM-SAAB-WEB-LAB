@@ -4,7 +4,7 @@
   "media": [
     {
       "media_id": "local:assets/about-approved.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/about-approved.webp",
+      "public_url": "https://karimsaab.com/dist/assets/about-approved.webp",
       "repository_path": "dist/assets/about-approved.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -13,7 +13,7 @@
     },
     {
       "media_id": "local:assets/adventures-approved.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/adventures-approved.webp",
+      "public_url": "https://karimsaab.com/dist/assets/adventures-approved.webp",
       "repository_path": "dist/assets/adventures-approved.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -22,7 +22,7 @@
     },
     {
       "media_id": "local:assets/alps-clean.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/alps-clean.webp",
+      "public_url": "https://karimsaab.com/dist/assets/alps-clean.webp",
       "repository_path": "dist/assets/alps-clean.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -31,7 +31,7 @@
     },
     {
       "media_id": "local:assets/batch1/beni-suef-iftar-ar.svg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/batch1/beni-suef-iftar-ar.svg",
+      "public_url": "https://karimsaab.com/dist/assets/batch1/beni-suef-iftar-ar.svg",
       "repository_path": "dist/assets/batch1/beni-suef-iftar-ar.svg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -42,7 +42,7 @@
     },
     {
       "media_id": "local:assets/batch1/beni-suef-iftar-en.svg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/batch1/beni-suef-iftar-en.svg",
+      "public_url": "https://karimsaab.com/dist/assets/batch1/beni-suef-iftar-en.svg",
       "repository_path": "dist/assets/batch1/beni-suef-iftar-en.svg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -53,7 +53,7 @@
     },
     {
       "media_id": "local:assets/batch1/cairo-airport-brt-guide-ar.svg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/batch1/cairo-airport-brt-guide-ar.svg",
+      "public_url": "https://karimsaab.com/dist/assets/batch1/cairo-airport-brt-guide-ar.svg",
       "repository_path": "dist/assets/batch1/cairo-airport-brt-guide-ar.svg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -64,7 +64,7 @@
     },
     {
       "media_id": "local:assets/batch1/cairo-airport-brt-guide-en.svg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/batch1/cairo-airport-brt-guide-en.svg",
+      "public_url": "https://karimsaab.com/dist/assets/batch1/cairo-airport-brt-guide-en.svg",
       "repository_path": "dist/assets/batch1/cairo-airport-brt-guide-en.svg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -75,7 +75,7 @@
     },
     {
       "media_id": "local:assets/batch1/film-around-world-one-minute-ar.svg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/batch1/film-around-world-one-minute-ar.svg",
+      "public_url": "https://karimsaab.com/dist/assets/batch1/film-around-world-one-minute-ar.svg",
       "repository_path": "dist/assets/batch1/film-around-world-one-minute-ar.svg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -86,7 +86,7 @@
     },
     {
       "media_id": "local:assets/batch1/film-around-world-one-minute-en.svg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/batch1/film-around-world-one-minute-en.svg",
+      "public_url": "https://karimsaab.com/dist/assets/batch1/film-around-world-one-minute-en.svg",
       "repository_path": "dist/assets/batch1/film-around-world-one-minute-en.svg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -97,7 +97,7 @@
     },
     {
       "media_id": "local:assets/batch1/why-cycling-after-sixty-ar.svg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/batch1/why-cycling-after-sixty-ar.svg",
+      "public_url": "https://karimsaab.com/dist/assets/batch1/why-cycling-after-sixty-ar.svg",
       "repository_path": "dist/assets/batch1/why-cycling-after-sixty-ar.svg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -108,7 +108,7 @@
     },
     {
       "media_id": "local:assets/batch1/why-cycling-after-sixty-en.svg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/batch1/why-cycling-after-sixty-en.svg",
+      "public_url": "https://karimsaab.com/dist/assets/batch1/why-cycling-after-sixty-en.svg",
       "repository_path": "dist/assets/batch1/why-cycling-after-sixty-en.svg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -119,7 +119,7 @@
     },
     {
       "media_id": "local:assets/books/150kg-author.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/books/150kg-author.webp",
+      "public_url": "https://karimsaab.com/dist/assets/books/150kg-author.webp",
       "repository_path": "dist/assets/books/150kg-author.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -128,7 +128,7 @@
     },
     {
       "media_id": "local:assets/books/150kg.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/books/150kg.webp",
+      "public_url": "https://karimsaab.com/dist/assets/books/150kg.webp",
       "repository_path": "dist/assets/books/150kg.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -139,7 +139,7 @@
     },
     {
       "media_id": "local:assets/books/australia-original.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/books/australia-original.webp",
+      "public_url": "https://karimsaab.com/dist/assets/books/australia-original.webp",
       "repository_path": "dist/assets/books/australia-original.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -150,7 +150,7 @@
     },
     {
       "media_id": "local:assets/books/birth.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/books/birth.webp",
+      "public_url": "https://karimsaab.com/dist/assets/books/birth.webp",
       "repository_path": "dist/assets/books/birth.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -161,7 +161,7 @@
     },
     {
       "media_id": "local:assets/books/english-origins-author.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/books/english-origins-author.webp",
+      "public_url": "https://karimsaab.com/dist/assets/books/english-origins-author.webp",
       "repository_path": "dist/assets/books/english-origins-author.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -170,7 +170,7 @@
     },
     {
       "media_id": "local:assets/books/english-origins.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/books/english-origins.webp",
+      "public_url": "https://karimsaab.com/dist/assets/books/english-origins.webp",
       "repository_path": "dist/assets/books/english-origins.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -181,7 +181,7 @@
     },
     {
       "media_id": "local:assets/books/japan-journal-author.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/books/japan-journal-author.webp",
+      "public_url": "https://karimsaab.com/dist/assets/books/japan-journal-author.webp",
       "repository_path": "dist/assets/books/japan-journal-author.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -190,7 +190,7 @@
     },
     {
       "media_id": "local:assets/books/japan-north-south.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/books/japan-north-south.webp",
+      "public_url": "https://karimsaab.com/dist/assets/books/japan-north-south.webp",
       "repository_path": "dist/assets/books/japan-north-south.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -201,7 +201,7 @@
     },
     {
       "media_id": "local:assets/books/japan-tile-approved.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/books/japan-tile-approved.webp",
+      "public_url": "https://karimsaab.com/dist/assets/books/japan-tile-approved.webp",
       "repository_path": "dist/assets/books/japan-tile-approved.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -210,7 +210,7 @@
     },
     {
       "media_id": "local:assets/books/pole-preview.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/books/pole-preview.webp",
+      "public_url": "https://karimsaab.com/dist/assets/books/pole-preview.webp",
       "repository_path": "dist/assets/books/pole-preview.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -221,7 +221,7 @@
     },
     {
       "media_id": "local:assets/books/shiel-author.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/books/shiel-author.webp",
+      "public_url": "https://karimsaab.com/dist/assets/books/shiel-author.webp",
       "repository_path": "dist/assets/books/shiel-author.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -230,7 +230,7 @@
     },
     {
       "media_id": "local:assets/books/shiel.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/books/shiel.webp",
+      "public_url": "https://karimsaab.com/dist/assets/books/shiel.webp",
       "repository_path": "dist/assets/books/shiel.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -241,7 +241,7 @@
     },
     {
       "media_id": "local:assets/country-cards/belgium.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/country-cards/belgium.webp",
+      "public_url": "https://karimsaab.com/dist/assets/country-cards/belgium.webp",
       "repository_path": "dist/assets/country-cards/belgium.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -250,7 +250,7 @@
     },
     {
       "media_id": "local:assets/country-cards/denmark.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/country-cards/denmark.webp",
+      "public_url": "https://karimsaab.com/dist/assets/country-cards/denmark.webp",
       "repository_path": "dist/assets/country-cards/denmark.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -259,7 +259,7 @@
     },
     {
       "media_id": "local:assets/country-cards/england.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/country-cards/england.webp",
+      "public_url": "https://karimsaab.com/dist/assets/country-cards/england.webp",
       "repository_path": "dist/assets/country-cards/england.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -268,7 +268,7 @@
     },
     {
       "media_id": "local:assets/country-cards/finland.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/country-cards/finland.webp",
+      "public_url": "https://karimsaab.com/dist/assets/country-cards/finland.webp",
       "repository_path": "dist/assets/country-cards/finland.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -277,7 +277,7 @@
     },
     {
       "media_id": "local:assets/country-cards/france.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/country-cards/france.webp",
+      "public_url": "https://karimsaab.com/dist/assets/country-cards/france.webp",
       "repository_path": "dist/assets/country-cards/france.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -286,7 +286,7 @@
     },
     {
       "media_id": "local:assets/country-cards/greece.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/country-cards/greece.webp",
+      "public_url": "https://karimsaab.com/dist/assets/country-cards/greece.webp",
       "repository_path": "dist/assets/country-cards/greece.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -295,7 +295,7 @@
     },
     {
       "media_id": "local:assets/country-cards/ireland.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/country-cards/ireland.webp",
+      "public_url": "https://karimsaab.com/dist/assets/country-cards/ireland.webp",
       "repository_path": "dist/assets/country-cards/ireland.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -304,7 +304,7 @@
     },
     {
       "media_id": "local:assets/country-cards/japan.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/country-cards/japan.webp",
+      "public_url": "https://karimsaab.com/dist/assets/country-cards/japan.webp",
       "repository_path": "dist/assets/country-cards/japan.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -313,7 +313,7 @@
     },
     {
       "media_id": "local:assets/country-cards/netherlands.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/country-cards/netherlands.webp",
+      "public_url": "https://karimsaab.com/dist/assets/country-cards/netherlands.webp",
       "repository_path": "dist/assets/country-cards/netherlands.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -322,7 +322,7 @@
     },
     {
       "media_id": "local:assets/country-cards/norway.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/country-cards/norway.webp",
+      "public_url": "https://karimsaab.com/dist/assets/country-cards/norway.webp",
       "repository_path": "dist/assets/country-cards/norway.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -331,7 +331,7 @@
     },
     {
       "media_id": "local:assets/country-cards/scotland.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/country-cards/scotland.webp",
+      "public_url": "https://karimsaab.com/dist/assets/country-cards/scotland.webp",
       "repository_path": "dist/assets/country-cards/scotland.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -340,7 +340,7 @@
     },
     {
       "media_id": "local:assets/country-cards/sweden.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/country-cards/sweden.webp",
+      "public_url": "https://karimsaab.com/dist/assets/country-cards/sweden.webp",
       "repository_path": "dist/assets/country-cards/sweden.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -349,7 +349,7 @@
     },
     {
       "media_id": "local:assets/country-cards/wales.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/country-cards/wales.webp",
+      "public_url": "https://karimsaab.com/dist/assets/country-cards/wales.webp",
       "repository_path": "dist/assets/country-cards/wales.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -358,7 +358,7 @@
     },
     {
       "media_id": "local:assets/cycling.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/cycling.webp",
+      "public_url": "https://karimsaab.com/dist/assets/cycling.webp",
       "repository_path": "dist/assets/cycling.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -397,7 +397,7 @@
     },
     {
       "media_id": "local:assets/france2018/day-01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/day-01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/france2018/day-01.webp",
       "repository_path": "dist/assets/france2018/day-01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -406,7 +406,7 @@
     },
     {
       "media_id": "local:assets/france2018/day-02.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/day-02.webp",
+      "public_url": "https://karimsaab.com/dist/assets/france2018/day-02.webp",
       "repository_path": "dist/assets/france2018/day-02.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -415,7 +415,7 @@
     },
     {
       "media_id": "local:assets/france2018/day-03.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/day-03.webp",
+      "public_url": "https://karimsaab.com/dist/assets/france2018/day-03.webp",
       "repository_path": "dist/assets/france2018/day-03.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -424,7 +424,7 @@
     },
     {
       "media_id": "local:assets/france2018/day-04.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/day-04.webp",
+      "public_url": "https://karimsaab.com/dist/assets/france2018/day-04.webp",
       "repository_path": "dist/assets/france2018/day-04.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -433,7 +433,7 @@
     },
     {
       "media_id": "local:assets/france2018/day-05.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/day-05.webp",
+      "public_url": "https://karimsaab.com/dist/assets/france2018/day-05.webp",
       "repository_path": "dist/assets/france2018/day-05.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -442,7 +442,7 @@
     },
     {
       "media_id": "local:assets/france2018/day-06.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/day-06.webp",
+      "public_url": "https://karimsaab.com/dist/assets/france2018/day-06.webp",
       "repository_path": "dist/assets/france2018/day-06.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -451,7 +451,7 @@
     },
     {
       "media_id": "local:assets/france2018/day-07.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/day-07.webp",
+      "public_url": "https://karimsaab.com/dist/assets/france2018/day-07.webp",
       "repository_path": "dist/assets/france2018/day-07.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -460,7 +460,7 @@
     },
     {
       "media_id": "local:assets/france2018/hero.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/france2018/hero.webp",
+      "public_url": "https://karimsaab.com/dist/assets/france2018/hero.webp",
       "repository_path": "dist/assets/france2018/hero.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -469,7 +469,7 @@
     },
     {
       "media_id": "local:assets/happiness/happiness-not-for-sale-youtube-poster.jpg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/happiness/happiness-not-for-sale-youtube-poster.jpg",
+      "public_url": "https://karimsaab.com/dist/assets/happiness/happiness-not-for-sale-youtube-poster.jpg",
       "repository_path": "dist/assets/happiness/happiness-not-for-sale-youtube-poster.jpg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -482,7 +482,7 @@
     },
     {
       "media_id": "local:assets/happiness/world-is-not-paradise-youtube-poster.jpg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/happiness/world-is-not-paradise-youtube-poster.jpg",
+      "public_url": "https://karimsaab.com/dist/assets/happiness/world-is-not-paradise-youtube-poster.jpg",
       "repository_path": "dist/assets/happiness/world-is-not-paradise-youtube-poster.jpg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -495,7 +495,7 @@
     },
     {
       "media_id": "local:assets/health-depression-illustration.svg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/health-depression-illustration.svg",
+      "public_url": "https://karimsaab.com/dist/assets/health-depression-illustration.svg",
       "repository_path": "dist/assets/health-depression-illustration.svg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -504,7 +504,7 @@
     },
     {
       "media_id": "local:assets/hero-ar-approved.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/hero-ar-approved.webp",
+      "public_url": "https://karimsaab.com/dist/assets/hero-ar-approved.webp",
       "repository_path": "dist/assets/hero-ar-approved.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -515,7 +515,7 @@
     },
     {
       "media_id": "local:assets/hero-desert.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/hero-desert.webp",
+      "public_url": "https://karimsaab.com/dist/assets/hero-desert.webp",
       "repository_path": "dist/assets/hero-desert.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -594,7 +594,7 @@
     },
     {
       "media_id": "local:assets/hero-en-approved.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/hero-en-approved.webp",
+      "public_url": "https://karimsaab.com/dist/assets/hero-en-approved.webp",
       "repository_path": "dist/assets/hero-en-approved.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -605,7 +605,7 @@
     },
     {
       "media_id": "local:assets/hero-europe.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/hero-europe.webp",
+      "public_url": "https://karimsaab.com/dist/assets/hero-europe.webp",
       "repository_path": "dist/assets/hero-europe.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -617,7 +617,7 @@
     },
     {
       "media_id": "local:assets/hiking/hiking_cooking_waterfall.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/hiking/hiking_cooking_waterfall.webp",
+      "public_url": "https://karimsaab.com/dist/assets/hiking/hiking_cooking_waterfall.webp",
       "repository_path": "dist/assets/hiking/hiking_cooking_waterfall.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -626,7 +626,7 @@
     },
     {
       "media_id": "local:assets/hiking/hiking_main_hero_poster.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/hiking/hiking_main_hero_poster.webp",
+      "public_url": "https://karimsaab.com/dist/assets/hiking/hiking_main_hero_poster.webp",
       "repository_path": "dist/assets/hiking/hiking_main_hero_poster.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -635,7 +635,7 @@
     },
     {
       "media_id": "local:assets/hiking/hiking_morning_coffee.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/hiking/hiking_morning_coffee.webp",
+      "public_url": "https://karimsaab.com/dist/assets/hiking/hiking_morning_coffee.webp",
       "repository_path": "dist/assets/hiking/hiking_morning_coffee.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -644,7 +644,7 @@
     },
     {
       "media_id": "local:assets/hiking/hiking_tent_campfire.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/hiking/hiking_tent_campfire.webp",
+      "public_url": "https://karimsaab.com/dist/assets/hiking/hiking_tent_campfire.webp",
       "repository_path": "dist/assets/hiking/hiking_tent_campfire.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -653,7 +653,7 @@
     },
     {
       "media_id": "local:assets/hiking.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/hiking.webp",
+      "public_url": "https://karimsaab.com/dist/assets/hiking.webp",
       "repository_path": "dist/assets/hiking.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -674,7 +674,7 @@
     },
     {
       "media_id": "local:assets/hospitality.jpg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/hospitality.jpg",
+      "public_url": "https://karimsaab.com/dist/assets/hospitality.jpg",
       "repository_path": "dist/assets/hospitality.jpg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -683,7 +683,7 @@
     },
     {
       "media_id": "local:assets/japan2020/122-day-03.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/122-day-03.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/122-day-03.webp",
       "repository_path": "dist/assets/japan2020/122-day-03.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -692,7 +692,7 @@
     },
     {
       "media_id": "local:assets/japan2020/129-day-06.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/129-day-06.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/129-day-06.webp",
       "repository_path": "dist/assets/japan2020/129-day-06.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -701,7 +701,7 @@
     },
     {
       "media_id": "local:assets/japan2020/131-day-08.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/131-day-08.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/131-day-08.webp",
       "repository_path": "dist/assets/japan2020/131-day-08.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -710,7 +710,7 @@
     },
     {
       "media_id": "local:assets/japan2020/132-day-09.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/132-day-09.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/132-day-09.webp",
       "repository_path": "dist/assets/japan2020/132-day-09.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -719,7 +719,7 @@
     },
     {
       "media_id": "local:assets/japan2020/134-day-07.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/134-day-07.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/134-day-07.webp",
       "repository_path": "dist/assets/japan2020/134-day-07.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -728,7 +728,7 @@
     },
     {
       "media_id": "local:assets/japan2020/135-day-10.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/135-day-10.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/135-day-10.webp",
       "repository_path": "dist/assets/japan2020/135-day-10.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -737,7 +737,7 @@
     },
     {
       "media_id": "local:assets/japan2020/137-day-05.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/137-day-05.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/137-day-05.webp",
       "repository_path": "dist/assets/japan2020/137-day-05.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -746,7 +746,7 @@
     },
     {
       "media_id": "local:assets/japan2020/138-day-11.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/138-day-11.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/138-day-11.webp",
       "repository_path": "dist/assets/japan2020/138-day-11.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -755,7 +755,7 @@
     },
     {
       "media_id": "local:assets/japan2020/142-day-13.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/142-day-13.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/142-day-13.webp",
       "repository_path": "dist/assets/japan2020/142-day-13.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -764,7 +764,7 @@
     },
     {
       "media_id": "local:assets/japan2020/143-day-14.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/143-day-14.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/143-day-14.webp",
       "repository_path": "dist/assets/japan2020/143-day-14.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -773,7 +773,7 @@
     },
     {
       "media_id": "local:assets/japan2020/145-day-17.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/145-day-17.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/145-day-17.webp",
       "repository_path": "dist/assets/japan2020/145-day-17.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -782,7 +782,7 @@
     },
     {
       "media_id": "local:assets/japan2020/146-day-12.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/146-day-12.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/146-day-12.webp",
       "repository_path": "dist/assets/japan2020/146-day-12.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -791,7 +791,7 @@
     },
     {
       "media_id": "local:assets/japan2020/2-day-15.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/2-day-15.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/2-day-15.webp",
       "repository_path": "dist/assets/japan2020/2-day-15.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -800,7 +800,7 @@
     },
     {
       "media_id": "local:assets/japan2020/38-day-01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/38-day-01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/38-day-01.webp",
       "repository_path": "dist/assets/japan2020/38-day-01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -809,7 +809,7 @@
     },
     {
       "media_id": "local:assets/japan2020/59-day-02.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/59-day-02.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/59-day-02.webp",
       "repository_path": "dist/assets/japan2020/59-day-02.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -818,7 +818,7 @@
     },
     {
       "media_id": "local:assets/japan2020/67-day-04.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/67-day-04.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/67-day-04.webp",
       "repository_path": "dist/assets/japan2020/67-day-04.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -827,7 +827,7 @@
     },
     {
       "media_id": "local:assets/japan2020/79-day-16.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/79-day-16.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/79-day-16.webp",
       "repository_path": "dist/assets/japan2020/79-day-16.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -836,7 +836,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/1-day-11-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/1-day-11-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/1-day-11-en.webp",
       "repository_path": "dist/assets/japan2020/covers/1-day-11-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -845,7 +845,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/11-day-04-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/11-day-04-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/11-day-04-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/11-day-04-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -854,7 +854,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/11-day-14-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/11-day-14-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/11-day-14-en.webp",
       "repository_path": "dist/assets/japan2020/covers/11-day-14-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -863,7 +863,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/12-day-04-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/12-day-04-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/12-day-04-en.webp",
       "repository_path": "dist/assets/japan2020/covers/12-day-04-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -872,7 +872,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/14-day-05-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/14-day-05-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/14-day-05-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/14-day-05-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -881,7 +881,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/16-day-05-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/16-day-05-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/16-day-05-en.webp",
       "repository_path": "dist/assets/japan2020/covers/16-day-05-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -890,7 +890,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/16-day-15-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/16-day-15-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/16-day-15-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/16-day-15-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -899,7 +899,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/17-day-06-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/17-day-06-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/17-day-06-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/17-day-06-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -908,7 +908,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/18-day-15-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/18-day-15-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/18-day-15-en.webp",
       "repository_path": "dist/assets/japan2020/covers/18-day-15-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -917,7 +917,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/19-day-06-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/19-day-06-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/19-day-06-en.webp",
       "repository_path": "dist/assets/japan2020/covers/19-day-06-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -926,7 +926,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/19-day-16-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/19-day-16-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/19-day-16-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/19-day-16-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -935,7 +935,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/21-day-07-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/21-day-07-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/21-day-07-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/21-day-07-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -944,7 +944,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/22-day-07-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/22-day-07-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/22-day-07-en.webp",
       "repository_path": "dist/assets/japan2020/covers/22-day-07-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -953,7 +953,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/22-day-16-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/22-day-16-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/22-day-16-en.webp",
       "repository_path": "dist/assets/japan2020/covers/22-day-16-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -962,7 +962,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/23-day-17-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/23-day-17-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/23-day-17-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/23-day-17-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -971,7 +971,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/25-day-08-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/25-day-08-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/25-day-08-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/25-day-08-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -980,7 +980,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/25-day-17-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/25-day-17-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/25-day-17-en.webp",
       "repository_path": "dist/assets/japan2020/covers/25-day-17-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -989,7 +989,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/26-day-08-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/26-day-08-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/26-day-08-en.webp",
       "repository_path": "dist/assets/japan2020/covers/26-day-08-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -998,7 +998,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/28-day-09-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/28-day-09-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/28-day-09-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/28-day-09-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1007,7 +1007,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/29-day-09-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/29-day-09-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/29-day-09-en.webp",
       "repository_path": "dist/assets/japan2020/covers/29-day-09-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1016,7 +1016,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/3-day-12-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/3-day-12-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/3-day-12-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/3-day-12-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1025,7 +1025,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/31-day-10-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/31-day-10-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/31-day-10-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/31-day-10-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1034,7 +1034,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/32-day-10-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/32-day-10-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/32-day-10-en.webp",
       "repository_path": "dist/assets/japan2020/covers/32-day-10-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1043,7 +1043,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/33-day-11-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/33-day-11-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/33-day-11-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/33-day-11-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1052,7 +1052,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/4-day-02-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/4-day-02-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/4-day-02-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/4-day-02-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1061,7 +1061,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/4-day-12-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/4-day-12-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/4-day-12-en.webp",
       "repository_path": "dist/assets/japan2020/covers/4-day-12-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1070,7 +1070,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/6-day-02-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/6-day-02-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/6-day-02-en.webp",
       "repository_path": "dist/assets/japan2020/covers/6-day-02-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1079,7 +1079,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/6-day-13-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/6-day-13-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/6-day-13-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/6-day-13-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1088,7 +1088,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/7-day-03-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/7-day-03-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/7-day-03-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/7-day-03-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1097,7 +1097,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/8-day-13-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/8-day-13-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/8-day-13-en.webp",
       "repository_path": "dist/assets/japan2020/covers/8-day-13-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1106,7 +1106,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/9-day-03-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/9-day-03-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/9-day-03-en.webp",
       "repository_path": "dist/assets/japan2020/covers/9-day-03-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1115,7 +1115,7 @@
     },
     {
       "media_id": "local:assets/japan2020/covers/9-day-14-ar.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/japan2020/covers/9-day-14-ar.webp",
+      "public_url": "https://karimsaab.com/dist/assets/japan2020/covers/9-day-14-ar.webp",
       "repository_path": "dist/assets/japan2020/covers/9-day-14-ar.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1124,7 +1124,7 @@
     },
     {
       "media_id": "local:assets/journal-desert.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/journal-desert.webp",
+      "public_url": "https://karimsaab.com/dist/assets/journal-desert.webp",
       "repository_path": "dist/assets/journal-desert.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1135,7 +1135,7 @@
     },
     {
       "media_id": "local:assets/journal-greece.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/journal-greece.webp",
+      "public_url": "https://karimsaab.com/dist/assets/journal-greece.webp",
       "repository_path": "dist/assets/journal-greece.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1146,7 +1146,7 @@
     },
     {
       "media_id": "local:assets/journal-mountains.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/journal-mountains.webp",
+      "public_url": "https://karimsaab.com/dist/assets/journal-mountains.webp",
       "repository_path": "dist/assets/journal-mountains.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1230,7 +1230,7 @@
     },
     {
       "media_id": "local:assets/ks-approved-original.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/ks-approved-original.webp",
+      "public_url": "https://karimsaab.com/dist/assets/ks-approved-original.webp",
       "repository_path": "dist/assets/ks-approved-original.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1241,7 +1241,7 @@
     },
     {
       "media_id": "local:assets/mark.svg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/mark.svg",
+      "public_url": "https://karimsaab.com/dist/assets/mark.svg",
       "repository_path": "dist/assets/mark.svg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1250,7 +1250,7 @@
     },
     {
       "media_id": "local:assets/media-center/cars-01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/cars-01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/cars-01.webp",
       "repository_path": "dist/assets/media-center/cars-01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1261,7 +1261,7 @@
     },
     {
       "media_id": "local:assets/media-center/cars-02.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/cars-02.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/cars-02.webp",
       "repository_path": "dist/assets/media-center/cars-02.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1270,7 +1270,7 @@
     },
     {
       "media_id": "local:assets/media-center/cars-03.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/cars-03.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/cars-03.webp",
       "repository_path": "dist/assets/media-center/cars-03.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1279,7 +1279,7 @@
     },
     {
       "media_id": "local:assets/media-center/expo-bayti-15.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/expo-bayti-15.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/expo-bayti-15.webp",
       "repository_path": "dist/assets/media-center/expo-bayti-15.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1288,7 +1288,7 @@
     },
     {
       "media_id": "local:assets/media-center/expo-bayti-17.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/expo-bayti-17.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/expo-bayti-17.webp",
       "repository_path": "dist/assets/media-center/expo-bayti-17.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1297,7 +1297,7 @@
     },
     {
       "media_id": "local:assets/media-center/expo-press-aleqtisadiah-bayti.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/expo-press-aleqtisadiah-bayti.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/expo-press-aleqtisadiah-bayti.webp",
       "repository_path": "dist/assets/media-center/expo-press-aleqtisadiah-bayti.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1308,7 +1308,7 @@
     },
     {
       "media_id": "local:assets/media-center/expo-riyadh-6-01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/expo-riyadh-6-01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/expo-riyadh-6-01.webp",
       "repository_path": "dist/assets/media-center/expo-riyadh-6-01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1317,7 +1317,7 @@
     },
     {
       "media_id": "local:assets/media-center/expo-riyadh-6-02.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/expo-riyadh-6-02.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/expo-riyadh-6-02.webp",
       "repository_path": "dist/assets/media-center/expo-riyadh-6-02.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1326,7 +1326,7 @@
     },
     {
       "media_id": "local:assets/media-center/expo-riyadh-6-03.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/expo-riyadh-6-03.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/expo-riyadh-6-03.webp",
       "repository_path": "dist/assets/media-center/expo-riyadh-6-03.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1335,7 +1335,7 @@
     },
     {
       "media_id": "local:assets/media-center/press-alammar-saab-interview.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-alammar-saab-interview.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/press-alammar-saab-interview.webp",
       "repository_path": "dist/assets/media-center/press-alammar-saab-interview.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1344,7 +1344,7 @@
     },
     {
       "media_id": "local:assets/media-center/press-aljazirah-2004-03-25.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-aljazirah-2004-03-25.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/press-aljazirah-2004-03-25.webp",
       "repository_path": "dist/assets/media-center/press-aljazirah-2004-03-25.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1353,7 +1353,7 @@
     },
     {
       "media_id": "local:assets/media-center/press-aljazirah-2004-10-02.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-aljazirah-2004-10-02.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/press-aljazirah-2004-10-02.webp",
       "repository_path": "dist/assets/media-center/press-aljazirah-2004-10-02.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1362,7 +1362,7 @@
     },
     {
       "media_id": "local:assets/media-center/press-aljazirah-2004-10-03.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-aljazirah-2004-10-03.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/press-aljazirah-2004-10-03.webp",
       "repository_path": "dist/assets/media-center/press-aljazirah-2004-10-03.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1371,7 +1371,7 @@
     },
     {
       "media_id": "local:assets/media-center/press-aljazirah-spring-flowers.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-aljazirah-spring-flowers.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/press-aljazirah-spring-flowers.webp",
       "repository_path": "dist/assets/media-center/press-aljazirah-spring-flowers.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1380,7 +1380,7 @@
     },
     {
       "media_id": "local:assets/media-center/press-alqabas-2009-10-19.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-alqabas-2009-10-19.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/press-alqabas-2009-10-19.webp",
       "repository_path": "dist/assets/media-center/press-alqabas-2009-10-19.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1389,7 +1389,7 @@
     },
     {
       "media_id": "local:assets/media-center/press-alriyadh-2002-06-24.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-alriyadh-2002-06-24.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/press-alriyadh-2002-06-24.webp",
       "repository_path": "dist/assets/media-center/press-alriyadh-2002-06-24.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1400,7 +1400,7 @@
     },
     {
       "media_id": "local:assets/media-center/press-alyamamah-ibrahim-alsaab.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-alyamamah-ibrahim-alsaab.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/press-alyamamah-ibrahim-alsaab.webp",
       "repository_path": "dist/assets/media-center/press-alyamamah-ibrahim-alsaab.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1409,7 +1409,7 @@
     },
     {
       "media_id": "local:assets/media-center/press-aqar-wa-bina-interview.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-aqar-wa-bina-interview.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/press-aqar-wa-bina-interview.webp",
       "repository_path": "dist/assets/media-center/press-aqar-wa-bina-interview.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1418,7 +1418,7 @@
     },
     {
       "media_id": "local:assets/media-center/press-interview-page-sudan.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-interview-page-sudan.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/press-interview-page-sudan.webp",
       "repository_path": "dist/assets/media-center/press-interview-page-sudan.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1427,7 +1427,7 @@
     },
     {
       "media_id": "local:assets/media-center/press-magazine-2002-forum-report.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-magazine-2002-forum-report.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/press-magazine-2002-forum-report.webp",
       "repository_path": "dist/assets/media-center/press-magazine-2002-forum-report.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1436,7 +1436,7 @@
     },
     {
       "media_id": "local:assets/media-center/press-taghtiya-2002-forum-p14.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-taghtiya-2002-forum-p14.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/press-taghtiya-2002-forum-p14.webp",
       "repository_path": "dist/assets/media-center/press-taghtiya-2002-forum-p14.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1445,7 +1445,7 @@
     },
     {
       "media_id": "local:assets/media-center/press-taghtiya-2002-saab-p18.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/press-taghtiya-2002-saab-p18.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/press-taghtiya-2002-saab-p18.webp",
       "repository_path": "dist/assets/media-center/press-taghtiya-2002-saab-p18.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1454,7 +1454,7 @@
     },
     {
       "media_id": "local:assets/media-center/seminar-02.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-02.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/seminar-02.webp",
       "repository_path": "dist/assets/media-center/seminar-02.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1463,7 +1463,7 @@
     },
     {
       "media_id": "local:assets/media-center/seminar-03.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-03.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/seminar-03.webp",
       "repository_path": "dist/assets/media-center/seminar-03.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1472,7 +1472,7 @@
     },
     {
       "media_id": "local:assets/media-center/seminar-04.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-04.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/seminar-04.webp",
       "repository_path": "dist/assets/media-center/seminar-04.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1481,7 +1481,7 @@
     },
     {
       "media_id": "local:assets/media-center/seminar-05.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-05.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/seminar-05.webp",
       "repository_path": "dist/assets/media-center/seminar-05.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1490,7 +1490,7 @@
     },
     {
       "media_id": "local:assets/media-center/seminar-06.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-06.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/seminar-06.webp",
       "repository_path": "dist/assets/media-center/seminar-06.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1499,7 +1499,7 @@
     },
     {
       "media_id": "local:assets/media-center/seminar-07.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-07.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/seminar-07.webp",
       "repository_path": "dist/assets/media-center/seminar-07.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1508,7 +1508,7 @@
     },
     {
       "media_id": "local:assets/media-center/seminar-08.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-08.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/seminar-08.webp",
       "repository_path": "dist/assets/media-center/seminar-08.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1517,7 +1517,7 @@
     },
     {
       "media_id": "local:assets/media-center/seminar-09.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-09.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/seminar-09.webp",
       "repository_path": "dist/assets/media-center/seminar-09.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1526,7 +1526,7 @@
     },
     {
       "media_id": "local:assets/media-center/seminar-10.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-10.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/seminar-10.webp",
       "repository_path": "dist/assets/media-center/seminar-10.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1535,7 +1535,7 @@
     },
     {
       "media_id": "local:assets/media-center/seminar-poster.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/seminar-poster.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/seminar-poster.webp",
       "repository_path": "dist/assets/media-center/seminar-poster.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1546,7 +1546,7 @@
     },
     {
       "media_id": "local:assets/media-center/visit-01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/visit-01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/visit-01.webp",
       "repository_path": "dist/assets/media-center/visit-01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1557,7 +1557,7 @@
     },
     {
       "media_id": "local:assets/media-center/visit-02.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/visit-02.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/visit-02.webp",
       "repository_path": "dist/assets/media-center/visit-02.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1566,7 +1566,7 @@
     },
     {
       "media_id": "local:assets/media-center/visit-03.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/media-center/visit-03.webp",
+      "public_url": "https://karimsaab.com/dist/assets/media-center/visit-03.webp",
       "repository_path": "dist/assets/media-center/visit-03.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1575,7 +1575,7 @@
     },
     {
       "media_id": "local:assets/perfume-japan-concept.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/perfume-japan-concept.webp",
+      "public_url": "https://karimsaab.com/dist/assets/perfume-japan-concept.webp",
       "repository_path": "dist/assets/perfume-japan-concept.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1592,7 +1592,7 @@
     },
     {
       "media_id": "local:assets/products-reference-v1.1/artworks.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/products-reference-v1.1/artworks.webp",
+      "public_url": "https://karimsaab.com/dist/assets/products-reference-v1.1/artworks.webp",
       "repository_path": "dist/assets/products-reference-v1.1/artworks.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1601,7 +1601,7 @@
     },
     {
       "media_id": "local:assets/products-reference-v1.1/bags.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/products-reference-v1.1/bags.webp",
+      "public_url": "https://karimsaab.com/dist/assets/products-reference-v1.1/bags.webp",
       "repository_path": "dist/assets/products-reference-v1.1/bags.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1610,7 +1610,7 @@
     },
     {
       "media_id": "local:assets/products-reference-v1.1/caps.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/products-reference-v1.1/caps.webp",
+      "public_url": "https://karimsaab.com/dist/assets/products-reference-v1.1/caps.webp",
       "repository_path": "dist/assets/products-reference-v1.1/caps.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1619,7 +1619,7 @@
     },
     {
       "media_id": "local:assets/products-reference-v1.1/hero-bike-camp.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/products-reference-v1.1/hero-bike-camp.webp",
+      "public_url": "https://karimsaab.com/dist/assets/products-reference-v1.1/hero-bike-camp.webp",
       "repository_path": "dist/assets/products-reference-v1.1/hero-bike-camp.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1628,7 +1628,7 @@
     },
     {
       "media_id": "local:assets/products-reference-v1.1/hoodies.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/products-reference-v1.1/hoodies.webp",
+      "public_url": "https://karimsaab.com/dist/assets/products-reference-v1.1/hoodies.webp",
       "repository_path": "dist/assets/products-reference-v1.1/hoodies.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1637,7 +1637,7 @@
     },
     {
       "media_id": "local:assets/products-reference-v1.1/journey-banner.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/products-reference-v1.1/journey-banner.webp",
+      "public_url": "https://karimsaab.com/dist/assets/products-reference-v1.1/journey-banner.webp",
       "repository_path": "dist/assets/products-reference-v1.1/journey-banner.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1646,7 +1646,7 @@
     },
     {
       "media_id": "local:assets/products-reference-v1.1/mugs.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/products-reference-v1.1/mugs.webp",
+      "public_url": "https://karimsaab.com/dist/assets/products-reference-v1.1/mugs.webp",
       "repository_path": "dist/assets/products-reference-v1.1/mugs.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1655,7 +1655,7 @@
     },
     {
       "media_id": "local:assets/products-reference-v1.1/perfumes.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/products-reference-v1.1/perfumes.webp",
+      "public_url": "https://karimsaab.com/dist/assets/products-reference-v1.1/perfumes.webp",
       "repository_path": "dist/assets/products-reference-v1.1/perfumes.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1664,7 +1664,7 @@
     },
     {
       "media_id": "local:assets/products-reference-v1.1/tshirts.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/products-reference-v1.1/tshirts.webp",
+      "public_url": "https://karimsaab.com/dist/assets/products-reference-v1.1/tshirts.webp",
       "repository_path": "dist/assets/products-reference-v1.1/tshirts.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1673,7 +1673,7 @@
     },
     {
       "media_id": "local:assets/products-reference-v1.1/vests.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/products-reference-v1.1/vests.webp",
+      "public_url": "https://karimsaab.com/dist/assets/products-reference-v1.1/vests.webp",
       "repository_path": "dist/assets/products-reference-v1.1/vests.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1682,7 +1682,7 @@
     },
     {
       "media_id": "local:assets/stories/arctic-survival-norway/ar-cover-v01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/arctic-survival-norway/ar-cover-v01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/arctic-survival-norway/ar-cover-v01.webp",
       "repository_path": "dist/assets/stories/arctic-survival-norway/ar-cover-v01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1694,7 +1694,7 @@
     },
     {
       "media_id": "local:assets/stories/arctic-survival-norway/en-cover-v01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/arctic-survival-norway/en-cover-v01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/arctic-survival-norway/en-cover-v01.webp",
       "repository_path": "dist/assets/stories/arctic-survival-norway/en-cover-v01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1706,7 +1706,7 @@
     },
     {
       "media_id": "local:assets/stories/cairo-airport-45-egp/ar-cover-v01.svg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/cairo-airport-45-egp/ar-cover-v01.svg",
+      "public_url": "https://karimsaab.com/dist/assets/stories/cairo-airport-45-egp/ar-cover-v01.svg",
       "repository_path": "dist/assets/stories/cairo-airport-45-egp/ar-cover-v01.svg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1717,7 +1717,7 @@
     },
     {
       "media_id": "local:assets/stories/cairo-airport-45-egp/en-cover-v01.svg",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/cairo-airport-45-egp/en-cover-v01.svg",
+      "public_url": "https://karimsaab.com/dist/assets/stories/cairo-airport-45-egp/en-cover-v01.svg",
       "repository_path": "dist/assets/stories/cairo-airport-45-egp/en-cover-v01.svg",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1728,7 +1728,7 @@
     },
     {
       "media_id": "local:assets/stories/from-150-to-79-same-mountain/ar-cover-v01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/from-150-to-79-same-mountain/ar-cover-v01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/from-150-to-79-same-mountain/ar-cover-v01.webp",
       "repository_path": "dist/assets/stories/from-150-to-79-same-mountain/ar-cover-v01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1739,7 +1739,7 @@
     },
     {
       "media_id": "local:assets/stories/from-150-to-79-same-mountain/en-cover-v01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/from-150-to-79-same-mountain/en-cover-v01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/from-150-to-79-same-mountain/en-cover-v01.webp",
       "repository_path": "dist/assets/stories/from-150-to-79-same-mountain/en-cover-v01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1750,7 +1750,7 @@
     },
     {
       "media_id": "local:assets/stories/got-hash-wrong-guy/ar-cover-v01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/got-hash-wrong-guy/ar-cover-v01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/got-hash-wrong-guy/ar-cover-v01.webp",
       "repository_path": "dist/assets/stories/got-hash-wrong-guy/ar-cover-v01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1761,7 +1761,7 @@
     },
     {
       "media_id": "local:assets/stories/got-hash-wrong-guy/en-cover-v01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/got-hash-wrong-guy/en-cover-v01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/got-hash-wrong-guy/en-cover-v01.webp",
       "repository_path": "dist/assets/stories/got-hash-wrong-guy/en-cover-v01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1772,7 +1772,7 @@
     },
     {
       "media_id": "local:assets/stories/he-asked-me-for-hashish/ar-cover-v01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/he-asked-me-for-hashish/ar-cover-v01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/he-asked-me-for-hashish/ar-cover-v01.webp",
       "repository_path": "dist/assets/stories/he-asked-me-for-hashish/ar-cover-v01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1783,7 +1783,7 @@
     },
     {
       "media_id": "local:assets/stories/he-asked-me-for-hashish/en-cover-v01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/he-asked-me-for-hashish/en-cover-v01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/he-asked-me-for-hashish/en-cover-v01.webp",
       "repository_path": "dist/assets/stories/he-asked-me-for-hashish/en-cover-v01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1794,7 +1794,7 @@
     },
     {
       "media_id": "local:assets/stories/reindeer-close-call-norway/ar-cover-v01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/reindeer-close-call-norway/ar-cover-v01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/reindeer-close-call-norway/ar-cover-v01.webp",
       "repository_path": "dist/assets/stories/reindeer-close-call-norway/ar-cover-v01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1806,7 +1806,7 @@
     },
     {
       "media_id": "local:assets/stories/reindeer-close-call-norway/en-cover-v01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/reindeer-close-call-norway/en-cover-v01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/reindeer-close-call-norway/en-cover-v01.webp",
       "repository_path": "dist/assets/stories/reindeer-close-call-norway/en-cover-v01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1818,7 +1818,7 @@
     },
     {
       "media_id": "local:assets/stories/shin-osaka-victory/ar-cover-v01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/shin-osaka-victory/ar-cover-v01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/shin-osaka-victory/ar-cover-v01.webp",
       "repository_path": "dist/assets/stories/shin-osaka-victory/ar-cover-v01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1829,7 +1829,7 @@
     },
     {
       "media_id": "local:assets/stories/shin-osaka-victory/en-cover-v01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/shin-osaka-victory/en-cover-v01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/shin-osaka-victory/en-cover-v01.webp",
       "repository_path": "dist/assets/stories/shin-osaka-victory/en-cover-v01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1840,7 +1840,7 @@
     },
     {
       "media_id": "local:assets/stories/wild-boar-greece/poster-en.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/wild-boar-greece/poster-en.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/wild-boar-greece/poster-en.webp",
       "repository_path": "dist/assets/stories/wild-boar-greece/poster-en.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1851,7 +1851,7 @@
     },
     {
       "media_id": "local:assets/stories/wild-boar-greece/poster.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/wild-boar-greece/poster.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/wild-boar-greece/poster.webp",
       "repository_path": "dist/assets/stories/wild-boar-greece/poster.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1863,7 +1863,7 @@
     },
     {
       "media_id": "local:assets/stories/zabnah-1261/ar-cover-v01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/zabnah-1261/ar-cover-v01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/zabnah-1261/ar-cover-v01.webp",
       "repository_path": "dist/assets/stories/zabnah-1261/ar-cover-v01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1874,7 +1874,7 @@
     },
     {
       "media_id": "local:assets/stories/zabnah-1261/en-cover-v01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/stories/zabnah-1261/en-cover-v01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/stories/zabnah-1261/en-cover-v01.webp",
       "repository_path": "dist/assets/stories/zabnah-1261/en-cover-v01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1885,7 +1885,7 @@
     },
     {
       "media_id": "local:assets/trips/belgium2018-day-01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/belgium2018-day-01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/belgium2018-day-01.webp",
       "repository_path": "dist/assets/trips/belgium2018-day-01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1894,7 +1894,7 @@
     },
     {
       "media_id": "local:assets/trips/belgium2018-day-02.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/belgium2018-day-02.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/belgium2018-day-02.webp",
       "repository_path": "dist/assets/trips/belgium2018-day-02.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1903,7 +1903,7 @@
     },
     {
       "media_id": "local:assets/trips/belgium2018-extra-01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/belgium2018-extra-01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/belgium2018-extra-01.webp",
       "repository_path": "dist/assets/trips/belgium2018-extra-01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1912,7 +1912,7 @@
     },
     {
       "media_id": "local:assets/trips/belgium2018-hero.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/belgium2018-hero.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/belgium2018-hero.webp",
       "repository_path": "dist/assets/trips/belgium2018-hero.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1921,7 +1921,7 @@
     },
     {
       "media_id": "local:assets/trips/denmark2019-day-02.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/denmark2019-day-02.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/denmark2019-day-02.webp",
       "repository_path": "dist/assets/trips/denmark2019-day-02.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1930,7 +1930,7 @@
     },
     {
       "media_id": "local:assets/trips/denmark2019-day-03.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/denmark2019-day-03.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/denmark2019-day-03.webp",
       "repository_path": "dist/assets/trips/denmark2019-day-03.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1939,7 +1939,7 @@
     },
     {
       "media_id": "local:assets/trips/denmark2019-extra-01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/denmark2019-extra-01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/denmark2019-extra-01.webp",
       "repository_path": "dist/assets/trips/denmark2019-extra-01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1948,7 +1948,7 @@
     },
     {
       "media_id": "local:assets/trips/denmark2019-hero.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/denmark2019-hero.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/denmark2019-hero.webp",
       "repository_path": "dist/assets/trips/denmark2019-hero.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1957,7 +1957,7 @@
     },
     {
       "media_id": "local:assets/trips/finland2019-day-01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/finland2019-day-01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/finland2019-day-01.webp",
       "repository_path": "dist/assets/trips/finland2019-day-01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1966,7 +1966,7 @@
     },
     {
       "media_id": "local:assets/trips/finland2019-day-02.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/finland2019-day-02.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/finland2019-day-02.webp",
       "repository_path": "dist/assets/trips/finland2019-day-02.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1975,7 +1975,7 @@
     },
     {
       "media_id": "local:assets/trips/finland2019-day-03.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/finland2019-day-03.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/finland2019-day-03.webp",
       "repository_path": "dist/assets/trips/finland2019-day-03.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1984,7 +1984,7 @@
     },
     {
       "media_id": "local:assets/trips/finland2019-day-04.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/finland2019-day-04.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/finland2019-day-04.webp",
       "repository_path": "dist/assets/trips/finland2019-day-04.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -1993,7 +1993,7 @@
     },
     {
       "media_id": "local:assets/trips/finland2019-hero.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/finland2019-hero.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/finland2019-hero.webp",
       "repository_path": "dist/assets/trips/finland2019-hero.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2002,7 +2002,7 @@
     },
     {
       "media_id": "local:assets/trips/france2022-day-01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/france2022-day-01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/france2022-day-01.webp",
       "repository_path": "dist/assets/trips/france2022-day-01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2011,7 +2011,7 @@
     },
     {
       "media_id": "local:assets/trips/france2022-hero.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/france2022-hero.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/france2022-hero.webp",
       "repository_path": "dist/assets/trips/france2022-hero.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2020,7 +2020,7 @@
     },
     {
       "media_id": "local:assets/trips/greece2019-day-01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/greece2019-day-01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/greece2019-day-01.webp",
       "repository_path": "dist/assets/trips/greece2019-day-01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2029,7 +2029,7 @@
     },
     {
       "media_id": "local:assets/trips/greece2019-day-02.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/greece2019-day-02.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/greece2019-day-02.webp",
       "repository_path": "dist/assets/trips/greece2019-day-02.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2038,7 +2038,7 @@
     },
     {
       "media_id": "local:assets/trips/greece2019-extra-01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/greece2019-extra-01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/greece2019-extra-01.webp",
       "repository_path": "dist/assets/trips/greece2019-extra-01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2047,7 +2047,7 @@
     },
     {
       "media_id": "local:assets/trips/greece2019-extra-02.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/greece2019-extra-02.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/greece2019-extra-02.webp",
       "repository_path": "dist/assets/trips/greece2019-extra-02.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2056,7 +2056,7 @@
     },
     {
       "media_id": "local:assets/trips/greece2019-extra-03.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/greece2019-extra-03.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/greece2019-extra-03.webp",
       "repository_path": "dist/assets/trips/greece2019-extra-03.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2065,7 +2065,7 @@
     },
     {
       "media_id": "local:assets/trips/greece2019-hero.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/greece2019-hero.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/greece2019-hero.webp",
       "repository_path": "dist/assets/trips/greece2019-hero.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2074,7 +2074,7 @@
     },
     {
       "media_id": "local:assets/trips/netherlands2018-day-01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/netherlands2018-day-01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/netherlands2018-day-01.webp",
       "repository_path": "dist/assets/trips/netherlands2018-day-01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2083,7 +2083,7 @@
     },
     {
       "media_id": "local:assets/trips/netherlands2018-day-03.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/netherlands2018-day-03.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/netherlands2018-day-03.webp",
       "repository_path": "dist/assets/trips/netherlands2018-day-03.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2092,7 +2092,7 @@
     },
     {
       "media_id": "local:assets/trips/netherlands2018-hero.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/netherlands2018-hero.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/netherlands2018-hero.webp",
       "repository_path": "dist/assets/trips/netherlands2018-hero.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2101,7 +2101,7 @@
     },
     {
       "media_id": "local:assets/trips/norway2019-day-02.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/norway2019-day-02.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/norway2019-day-02.webp",
       "repository_path": "dist/assets/trips/norway2019-day-02.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2110,7 +2110,7 @@
     },
     {
       "media_id": "local:assets/trips/norway2019-day-03.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/norway2019-day-03.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/norway2019-day-03.webp",
       "repository_path": "dist/assets/trips/norway2019-day-03.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2119,7 +2119,7 @@
     },
     {
       "media_id": "local:assets/trips/norway2019-day-04.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/norway2019-day-04.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/norway2019-day-04.webp",
       "repository_path": "dist/assets/trips/norway2019-day-04.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2128,7 +2128,7 @@
     },
     {
       "media_id": "local:assets/trips/norway2019-hero.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/norway2019-hero.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/norway2019-hero.webp",
       "repository_path": "dist/assets/trips/norway2019-hero.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2137,7 +2137,7 @@
     },
     {
       "media_id": "local:assets/trips/sweden2019-day-01.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/sweden2019-day-01.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/sweden2019-day-01.webp",
       "repository_path": "dist/assets/trips/sweden2019-day-01.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2146,7 +2146,7 @@
     },
     {
       "media_id": "local:assets/trips/sweden2019-day-02.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/sweden2019-day-02.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/sweden2019-day-02.webp",
       "repository_path": "dist/assets/trips/sweden2019-day-02.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2155,7 +2155,7 @@
     },
     {
       "media_id": "local:assets/trips/sweden2019-day-03.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/sweden2019-day-03.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/sweden2019-day-03.webp",
       "repository_path": "dist/assets/trips/sweden2019-day-03.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2164,7 +2164,7 @@
     },
     {
       "media_id": "local:assets/trips/sweden2019-day-04.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/sweden2019-day-04.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/sweden2019-day-04.webp",
       "repository_path": "dist/assets/trips/sweden2019-day-04.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2173,7 +2173,7 @@
     },
     {
       "media_id": "local:assets/trips/sweden2019-day-05.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/sweden2019-day-05.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/sweden2019-day-05.webp",
       "repository_path": "dist/assets/trips/sweden2019-day-05.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2182,7 +2182,7 @@
     },
     {
       "media_id": "local:assets/trips/sweden2019-day-06.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/sweden2019-day-06.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/sweden2019-day-06.webp",
       "repository_path": "dist/assets/trips/sweden2019-day-06.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2191,7 +2191,7 @@
     },
     {
       "media_id": "local:assets/trips/sweden2019-day-07.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/sweden2019-day-07.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/sweden2019-day-07.webp",
       "repository_path": "dist/assets/trips/sweden2019-day-07.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2200,7 +2200,7 @@
     },
     {
       "media_id": "local:assets/trips/sweden2019-hero.webp",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/trips/sweden2019-hero.webp",
+      "public_url": "https://karimsaab.com/dist/assets/trips/sweden2019-hero.webp",
       "repository_path": "dist/assets/trips/sweden2019-hero.webp",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2209,7 +2209,7 @@
     },
     {
       "media_id": "local:assets/vendor/leaflet/images/layers-2x.png",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/vendor/leaflet/images/layers-2x.png",
+      "public_url": "https://karimsaab.com/dist/assets/vendor/leaflet/images/layers-2x.png",
       "repository_path": "dist/assets/vendor/leaflet/images/layers-2x.png",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2218,7 +2218,7 @@
     },
     {
       "media_id": "local:assets/vendor/leaflet/images/layers.png",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/vendor/leaflet/images/layers.png",
+      "public_url": "https://karimsaab.com/dist/assets/vendor/leaflet/images/layers.png",
       "repository_path": "dist/assets/vendor/leaflet/images/layers.png",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2227,7 +2227,7 @@
     },
     {
       "media_id": "local:assets/vendor/leaflet/images/marker-icon-2x.png",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/vendor/leaflet/images/marker-icon-2x.png",
+      "public_url": "https://karimsaab.com/dist/assets/vendor/leaflet/images/marker-icon-2x.png",
       "repository_path": "dist/assets/vendor/leaflet/images/marker-icon-2x.png",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2236,7 +2236,7 @@
     },
     {
       "media_id": "local:assets/vendor/leaflet/images/marker-icon.png",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/vendor/leaflet/images/marker-icon.png",
+      "public_url": "https://karimsaab.com/dist/assets/vendor/leaflet/images/marker-icon.png",
       "repository_path": "dist/assets/vendor/leaflet/images/marker-icon.png",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",
@@ -2245,7 +2245,7 @@
     },
     {
       "media_id": "local:assets/vendor/leaflet/images/marker-shadow.png",
-      "public_url": "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/assets/vendor/leaflet/images/marker-shadow.png",
+      "public_url": "https://karimsaab.com/dist/assets/vendor/leaflet/images/marker-shadow.png",
       "repository_path": "dist/assets/vendor/leaflet/images/marker-shadow.png",
       "rights_and_origin": "not_verified",
       "source_status": "file_present",

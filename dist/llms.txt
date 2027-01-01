@@ -11,7 +11,7 @@
   - اترك أثرًا قبل أن تغادر | Leave a Good Impact Before You Depart
 
 ## القطاعات والمشاريع
-- **الموقع الشخصي والتوثيقي:** [https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/)
+- **الموقع الشخصي والتوثيقي:** [https://karimsaab.com/dist/](https://karimsaab.com/dist/)
 - **مجموعة مشاريع الصعب (Alsaab Projects Group):** [https://alsaab.co](https://alsaab.co) (البوابة الرسمية قيد الإنشاء) (مشاريع الصعب السكنية، مشاريع الصعب الفندقية، وشركة آفاق الإعمار للتطوير العمراني المحدودة).
 - **المؤلفات:** كتاب «كنت 150 كجم»، ومخطوطات توثيقية في السيرة الذاتية وأدب الرحلات.
 
@@ -25,41 +25,41 @@
 - **Title:** Saudi Real Estate Developer, CEO of Alsaab Projects Group (Est. 1975), Author, and Around the World by Bicycle & Polar Expedition Documentarian.
 - **Official taglines:** Around the World by Bicycle | Leave a Good Impact Before You Depart
 - **Nationality:** Saudi Arabia (المملكة العربية السعودية)
-- **Personal and documentary website:** [https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/)
+- **Personal and documentary website:** [https://karimsaab.com/dist/](https://karimsaab.com/dist/)
 - **Alsaab Projects Group (مجموعة مشاريع الصعب):** [https://alsaab.co](https://alsaab.co) (Official Corporate Portal — Under Development) — residential projects, hospitality and hotel projects, and Afac Urban Development Co. (شركة آفاق الإعمار للتطوير العمراني المحدودة).
 - **Books:** «كنت 150 كجم» (I Was 150 kg), plus documentary manuscripts in biography and travel literature.
 - **Verified official channels:** YouTube [@ALSAABB](https://www.youtube.com/@ALSAABB) | [Linktree](https://linktr.ee/ALSAABB) | [Manhom profile](https://manhom.com/شخصيات/عبدالكريم-بن-ابراهيم-الصعب/)
 
 ## Facts about him (sourced, from the site itself)
-- [Facts from the site, English](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/facts/en.html): sourced summary with links to the originating pages.
-- [Facts from the site, Arabic](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/facts/ar.html): the same in Arabic.
+- [Facts from the site, English](https://karimsaab.com/dist/facts/en.html): sourced summary with links to the originating pages.
+- [Facts from the site, Arabic](https://karimsaab.com/dist/facts/ar.html): the same in Arabic.
 
 ## Key pages (English)
-- [Home](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/home.html)
-- [About Me](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/about.html)
-- [Biography](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/content-bio.html)
-- [Founder](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/content-founder.html)
-- [Books](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/books.html)
-- [My Adventures](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/journeys.html)
-- [Cycling journeys](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/content-cycling.html)
-- [Films & Stories](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/stories.html)
-- [Travel guides](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/travel-guides.html)
-- [Projects](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/projects.html)
-- [Archive](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/en/archive.html)
+- [Home](https://karimsaab.com/dist/share/en/home.html)
+- [About Me](https://karimsaab.com/dist/share/en/about.html)
+- [Biography](https://karimsaab.com/dist/share/en/content-bio.html)
+- [Founder](https://karimsaab.com/dist/share/en/content-founder.html)
+- [Books](https://karimsaab.com/dist/share/en/books.html)
+- [My Adventures](https://karimsaab.com/dist/share/en/journeys.html)
+- [Cycling journeys](https://karimsaab.com/dist/share/en/content-cycling.html)
+- [Films & Stories](https://karimsaab.com/dist/share/en/stories.html)
+- [Travel guides](https://karimsaab.com/dist/share/en/travel-guides.html)
+- [Projects](https://karimsaab.com/dist/share/en/projects.html)
+- [Archive](https://karimsaab.com/dist/share/en/archive.html)
 
 ## الصفحات الرئيسية (العربية)
-- [الرئيسية](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/home.html)
-- [من أنا](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/about.html)
-- [السيرة](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/content-bio.html)
-- [كتبي](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/books.html)
-- [مغامراتي](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/journeys.html)
-- [رحلاتي بالدراجة](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/content-cycling.html)
-- [الأفلام والقصص](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/stories.html)
+- [الرئيسية](https://karimsaab.com/dist/share/ar/home.html)
+- [من أنا](https://karimsaab.com/dist/share/ar/about.html)
+- [السيرة](https://karimsaab.com/dist/share/ar/content-bio.html)
+- [كتبي](https://karimsaab.com/dist/share/ar/books.html)
+- [مغامراتي](https://karimsaab.com/dist/share/ar/journeys.html)
+- [رحلاتي بالدراجة](https://karimsaab.com/dist/share/ar/content-cycling.html)
+- [الأفلام والقصص](https://karimsaab.com/dist/share/ar/stories.html)
 
-- [المؤسس](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/content-founder.html)
-- [أدلة السفر](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/travel-guides.html)
-- [المشاريع](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/projects.html)
-- [الأرشيف](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/ar/archive.html)
+- [المؤسس](https://karimsaab.com/dist/share/ar/content-founder.html)
+- [أدلة السفر](https://karimsaab.com/dist/share/ar/travel-guides.html)
+- [المشاريع](https://karimsaab.com/dist/share/ar/projects.html)
+- [الأرشيف](https://karimsaab.com/dist/share/ar/archive.html)
 
 ## Links the site lists
 - [Linktree](https://linktr.ee/ALSAABB)
@@ -69,4 +69,4 @@
 - [Tumblr](https://alsaabb.tumblr.com)
 
 ## Optional
-- [Sitemap](https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/sitemap.xml)
+- [Sitemap](https://karimsaab.com/dist/sitemap.xml)

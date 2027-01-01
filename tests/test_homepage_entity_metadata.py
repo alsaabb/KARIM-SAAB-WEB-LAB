@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
-BASE = "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/"
+BASE = "https://karimsaab.com/dist/"
 TITLE = "عبد الكريم بن ابراهيم الصعب | KARIM SAAB - تطوير عقاري ومغامرات حول العالم"
 DESCRIPTION = "الموقع الرسمي لـ عبد الكريم بن ابراهيم الصعب (KARIM SAAB): الرئيس التنفيذي لمجموعة مشاريع الصعب العقارية والفندقية، وموثق رحلات المغامرات حول العالم بالدراجة والقطب الشمالي."
 
@@ -103,7 +103,7 @@ class HomepageMetadataTest(unittest.TestCase):
 
         root = (ROOT / "index.html").read_text(encoding="utf-8")
         target = re.search(r'content="0; url=([^"]+)"', root).group(1)
-        for base in ("https://karimsaab.com/", "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/"):
+        for base in ("https://karimsaab.com/", "https://karimsaab.com/"):
             self.assertEqual(urllib.parse.urljoin(base, target), base + "dist/")
 
 

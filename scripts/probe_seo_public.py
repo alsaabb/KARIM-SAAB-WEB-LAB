@@ -5,7 +5,7 @@ import urllib.request
 import urllib.error
 import sys
 
-ORIGIN = "https://alsaabb.github.io"
+ORIGIN = "https://karimsaab.com"
 BASE = ORIGIN + "/KARIM-SAAB-WEB-LAB/dist/"
 URLS = (
     BASE,

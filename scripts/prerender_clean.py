@@ -1,6 +1,6 @@
 import json,re,sys,collections,os
 from html import unescape
-BASE="https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/"
+BASE="https://karimsaab.com/dist/"
 frag={}
 for i in range(3): frag.update(json.load(open(f'/tmp/audit/frag_{i}.json')))
 share=set(os.listdir('/tmp/s/dist/share/en'))

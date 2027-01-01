@@ -8,7 +8,7 @@ This output is a draft; no Google indexing is guaranteed.
 - Pages with expanded approved article text: 26
 - Intentionally noindex pages: 6
 - Still short indexable pages requiring approved editorial text: 364
-- Sitemap URLs after filtering: 459
+- Sitemap URLs after filtering: 461
 
 ## Editorial source gaps — do not invent prose
 

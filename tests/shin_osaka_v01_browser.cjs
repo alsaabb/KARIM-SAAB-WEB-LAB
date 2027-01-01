@@ -68,7 +68,7 @@ function lines(lang) {return story['article_'+lang].split('\n').map(x=>x.trim())
         assert.equal(await preview.locator('html').getAttribute('lang'),lang);
         assert.ok((await preview.locator('meta[property="og:image"]').getAttribute('content')).endsWith(expected));
         assert.equal(await preview.locator('link[rel="canonical"]').getAttribute('href'),
-          'https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/share/'+lang+'/'+pageStem);
+          'https://karimsaab.com/dist/share/'+lang+'/'+pageStem);
         assert.equal(await preview.locator('link[hreflang="'+other+'"]').count(),1);
         await preview.close();
         assert.deepEqual(errors,[]);

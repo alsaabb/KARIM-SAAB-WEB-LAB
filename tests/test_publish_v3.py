@@ -23,7 +23,7 @@ class PublishingV3Tests(unittest.TestCase):
         (self.root / "dist/sitemap.xml").write_text(
             '<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-            '  <url><loc>https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/</loc></url>\n'
+            '  <url><loc>https://karimsaab.com/dist/</loc></url>\n'
             '</urlset>\n', encoding="utf-8")
         # Stand-in bytes for validating file guards; not a public image.
         self.cover = {}

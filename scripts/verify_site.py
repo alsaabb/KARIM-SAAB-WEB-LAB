@@ -7,7 +7,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 DIST = ROOT / "dist"
-BASE = "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist"
+BASE = "https://karimsaab.com/dist"
 OLD = "karimsaab.tangylily8193.chatgpt.site"
 
 
@@ -59,6 +59,18 @@ def run():
     # The canonical homepage is a first-class sitemap entry alongside share pages.
     homepage = BASE + "/"
     expected.add(homepage)
+    # Published indexable pages outside share/ (the two facts pages) belong in the
+    # sitemap as well; noindex pages such as 404.html stay out of it.
+    for standalone in sorted(DIST.rglob("*.html")):
+        if "share" in standalone.relative_to(DIST).parts:
+            continue
+        if standalone == DIST / "index.html":
+            continue
+        if standalone.name.startswith("google"):
+            continue
+        if '<meta name="robots" content="noindex,follow">' in standalone.read_text(encoding="utf-8"):
+            continue
+        expected.add(BASE + "/" + standalone.relative_to(DIST).as_posix())
     if not urls or urls[0] != homepage:
         issues.append("Canonical homepage must be the first sitemap URL")
     homepage_head = HeadLinks()
