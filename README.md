@@ -1,6 +1,6 @@
 # KARIM SAAB — Website V10
 
-Live website: https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/
+Live website: https://karimsaab.com/ (the root forwards to https://karimsaab.com/dist/)
 
 This repository contains the public bilingual KARIM SAAB site and its GitHub Pages deployment. The `main` branch is the release source. The root `index.html` redirects visitors to `dist/index.html`. The `dist/` directory contains the published app, share/SEO pages, styling and public assets.
 
@@ -16,7 +16,7 @@ This repository contains the public bilingual KARIM SAAB site and its GitHub Pag
 
 ## Search indexing and KARIM AI
 
-- Published sitemap: https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/sitemap.xml
+- Published sitemap: https://karimsaab.com/dist/sitemap.xml (sitemap index at https://karimsaab.com/sitemap.xml)
 - The sitemap contains public Arabic/English share pages; search indexing still depends on crawlers and any Search Console submission.
 - KARIM AI is a separately hosted application: https://karim-ai-virtual-assistant.ai.studio
 - The website's floating assistant link is styled in `dist/ks-ai-link-v10.css`. Its AR/EN accessibility labels are managed in `dist/ks-ai-link-v10.js`.
@@ -56,9 +56,9 @@ selection; do not publish private Drive originals or overwrite old archives.
 For the **current GitHub Pages site**, see the [development tools and automation register](docs/TECH_STACK_AND_AUTOMATION_REGISTER_V01_2026-11-16.md) and [technical SEO verification memo](docs/seo/TECHNICAL_SEO_REVIEW_2026-11-16.md). These documents explicitly distinguish proven integrations, owner-described contributions, and historical platforms.
 
 - **Google Gemini:** owner-reported technical/SEO consultation and implementation-instruction drafting; not independently established as a GitHub editor or a site runtime dependency.
-- **Windsor.ai:** connected Google Search Console property `https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/` verified from the authorized Windsor.ai integration; search-performance metrics have not been audited in this documentation update.
+- **Windsor.ai:** the Google Search Console property on record is `https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/`, verified from the authorized Windsor.ai integration. The site now serves from `https://karimsaab.com/dist/`, so that property and its sitemap submission need re-verification against the new address; search-performance metrics have not been audited.
 - **Google Vids:** owner-reported support for creating/organizing video materials; individual source-video provenance remains unverified.
 
-This register supplements — and does not replace — the documented GitHub Actions, Google Drive staging, GitHub Pages, YouTube, map, testing, and deployment services. It does not grant any service additional account access. The canonical homepage and first sitemap URL remain `https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/dist/`; the alternate `dist/index.html` URL is not introduced as a duplicate preferred sitemap entry.
+This register supplements — and does not replace — the documented GitHub Actions, Google Drive staging, GitHub Pages, YouTube, map, testing, and deployment services. It does not grant any service additional account access. The canonical homepage and first sitemap URL are `https://karimsaab.com/dist/`; the alternate `dist/index.html` URL is not introduced as a duplicate preferred sitemap entry.
 
 **Do not merge or deploy this branch without the owner's explicit approval for this specific PR.**
