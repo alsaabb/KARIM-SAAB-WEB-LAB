@@ -33,8 +33,10 @@ def run():
     issues = []
     site_root = (ROOT / "index.html").read_text(encoding="utf-8")
     app = (DIST / "index.html").read_text(encoding="utf-8")
-    if "/KARIM-SAAB-WEB-LAB/dist/" not in site_root:
-        issues.append("Root entry does not redirect to /dist/")
+    # The root stub is served at the custom-domain root and at the github.io
+    # project path, so its redirect target must stay relative to the document.
+    if 'content="0; url=dist/"' not in site_root or "new URL('dist/', window.location.href)" not in site_root:
+        issues.append("Root entry does not redirect relatively to dist/")
     if "https://karim-ai-virtual-assistant.ai.studio" not in app:
         issues.append("Published app has no KARIM AI external link")
 
