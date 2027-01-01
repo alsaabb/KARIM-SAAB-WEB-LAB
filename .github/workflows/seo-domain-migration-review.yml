@@ -1,7 +1,9 @@
 name: SEO host migration to karimsaab.com (review generation)
 
 on:
-  workflow_dispatch:
+  push:
+    branches:
+      - seo/custom-domain-migration-20270101
 
 permissions:
   contents: write
