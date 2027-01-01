@@ -92,7 +92,19 @@ class HomepageMetadataTest(unittest.TestCase):
     def test_root_remains_unindexed_redirect(self):
         root = (ROOT / "index.html").read_text(encoding="utf-8")
         self.assertIn('<meta name="robots" content="noindex,follow">', root)
-        self.assertIn('url=/KARIM-SAAB-WEB-LAB/dist/', root)
+        # The stub is served both at the custom domain root and at the github.io
+        # project path, so its redirect target must be relative to the document.
+        self.assertIn('content="0; url=dist/"', root)
+        self.assertIn("new URL('dist/', window.location.href)", root)
+        self.assertIn('href="dist/"', root)
+
+    def test_root_stub_redirect_resolves_on_every_host(self):
+        import urllib.parse
+
+        root = (ROOT / "index.html").read_text(encoding="utf-8")
+        target = re.search(r'content="0; url=([^"]+)"', root).group(1)
+        for base in ("https://karimsaab.com/", "https://alsaabb.github.io/KARIM-SAAB-WEB-LAB/"):
+            self.assertEqual(urllib.parse.urljoin(base, target), base + "dist/")
 
 
 if __name__ == "__main__":
