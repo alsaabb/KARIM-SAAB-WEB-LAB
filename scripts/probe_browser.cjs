@@ -33,10 +33,16 @@ const executablePath=candidates.find(x=>fs.existsSync(x));
         await video.waitFor({state:'attached',timeout:20000});
         await article.waitFor({state:'attached',timeout:20000});
         const extract=async panel=>new URL(await panel.locator('[data-network=x]').getAttribute('href')).searchParams.get('url');
+        // Wait for both panes: the video link is populated after the article one,
+        // so reading it too early returns the route fallback instead of the
+        // static share page and makes this assertion race the page.
         await page.waitForFunction(()=>{
           const a=document.querySelector('#ks60-article-pane [data-network=x]');
-          return a && new URL(a.href).searchParams.get('url').endsWith('-article.html');
-        },{timeout:15000});
+          const v=document.querySelector('#ks60-video-pane [data-network=x]');
+          return a && v
+            && new URL(a.href).searchParams.get('url').endsWith('-article.html')
+            && new URL(v.href).searchParams.get('url').endsWith('-video.html');
+        },{timeout:20000});
         const videoUrl=await extract(video),articleUrl=await extract(article);
         assert.ok(videoUrl.endsWith('-video.html'),videoUrl);
         assert.ok(articleUrl.endsWith('-article.html'),articleUrl);
