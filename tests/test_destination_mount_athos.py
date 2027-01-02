@@ -20,7 +20,7 @@ class TestDestinationMountAthos(unittest.TestCase):
         self.assertTrue(ar.startswith("العنوان: جبل آثوس"))
         self.assertTrue(en.startswith("Title: Mount Athos"))
         self.assertIn("تعقيب عبدالكريم بن إبراهيم الصعب:",ar)
-        self.assertIn("Commentary by Abdulkarim bin Ibrahim Al-Saab:",en)
+        self.assertIn("Commentary by Abdulkarim bin Ibrahim Alsaab:",en)
         self.assertIn("#مشاريع_الصعب #اترك_أثرا_قبل_الرحيل",ar)
         self.assertIn("#AlSaabProjects #LeaveAGoodImpactBeforeYouDepart",en)
         self.assertTrue(ar.endswith("#TravelDocumentary"))
