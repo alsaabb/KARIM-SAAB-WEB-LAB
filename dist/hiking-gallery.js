@@ -69,7 +69,7 @@
         ? 'بين الدروب الوعرة وسكون المخيم، لكل رحلة تفاصيل تستحق أن تُحفظ: الطريق، والوقفة عند القمة، ودفء النار، وفنجان القهوة.'
         : 'On rugged trails and at peaceful campsites, every adventure holds moments worth remembering: the route, the summit, the warmth of a fire, and a morning coffee.')
       + '</p><p class="hiking-gallery__byline">'
-      + (ar ? 'عبدالكريم بن إبراهيم الصعب' : 'Abdulkarim bin Ibrahim Al Saab')
+      + (ar ? 'عبدالكريم بن إبراهيم الصعب' : 'Abdulkarim bin Ibrahim Alsaab')
       + '</p>'
       + (dedicated
         ? '<a class="hiking-gallery__button" href="' + home + '">'

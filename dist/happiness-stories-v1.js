@@ -48,7 +48,7 @@
       '<p>'+escH(tr(story.excerpt_ar,story.excerpt_en))+'</p></div>'+
       blocks+
       (citations?'<div class="ks-happ-sources"><strong>'+tr('المصادر والمراجع:','Sources:')+'</strong> '+citations+'</div>':'')+
-      '<p class="ks-happ-author">'+tr('بقلم: عبدالكريم بن إبراهيم الصعب','By Abdulkarim bin Ibrahim Al Saab')+'</p>'+
+      '<p class="ks-happ-author">'+tr('بقلم: عبدالكريم بن إبراهيم الصعب','By Abdulkarim bin Ibrahim Alsaab')+'</p>'+
       '</article>';
   }
   function page(story){

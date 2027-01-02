@@ -184,7 +184,7 @@ function previewPage(){
  return '<main class="ks-health-main" dir="'+L('rtl','ltr')+'"><div class="ks-health-wrap">'+breadcrumbs(false)+
  '<div class="ks-health-kicker">KARIM SAAB / HEALTH ARTICLE</div><h1>'+L('علاج الاكتئاب والقلق','Depression & Anxiety: Understanding Care')+'</h1><p class="ks-health-lead">'+
  L('كيف نميّز بين الأسباب النفسية والجسدية، وأهم التحاليل التي تستحق النقاش مع الطبيب.','How to evaluate possible psychological and physical contributors, and which tests to discuss with a clinician.')+
- '</p><p class="ks-health-author">'+L('بقلم: عبدالكريم بن إبراهيم الصعب • 10 نوفمبر 2026','By Abdulkarim bin Ibrahim Al Saab • 10 November 2026')+'</p>'+
+ '</p><p class="ks-health-author">'+L('بقلم: عبدالكريم بن إبراهيم الصعب • 10 نوفمبر 2026','By Abdulkarim bin Ibrahim Alsaab • 10 November 2026')+'</p>'+
  '<div class="ks-health-grid"><section class="ks-health-panel ks-health-visual"><img src="'+imgUrl+'" alt="'+L('رسم رمزي يوضح التداخل بين الحالة النفسية وفحوص الفيتامينات والغدة والحديد','Symbolic illustration of mental health and physical health tests')+'" decoding="async" loading="lazy" width="1200" height="800"><div class="ks-health-imagecopy"><h2>'+L('هل الاكتئاب دائمًا مرضًا نفسيًا؟','Is depression always a psychiatric condition?')+'</h2>'+paragraph(intro)+'</div></section>'+
  '<aside class="ks-health-panel ks-health-facts"><h2>'+L('محتوى المقال','Inside the article')+'</h2><ul>'+bullets.map(function(t){return '<li>'+safe(t)+'</li>';}).join('')+'</ul><p>'+L('يتضمن النص الأصلي جدولًا طبيًا للمختبرات وستة مراجع علمية وملاحظات تحريرية.','The source includes a medical test table, six scientific references and editorial notes.')+'</p></aside></div>'+
  '<div class="ks-health-cta"><a class="ks-health-btn" href="'+path(fullRoute)+'">'+L('اقرأ المقال كاملًا داخل الموقع','Read the complete article on this site')+' ↗</a>'+sourceState()+'</div></div></main>';
@@ -211,7 +211,7 @@ function fullPage(){
  return '<main class="ks-health-main" dir="'+L('rtl','ltr')+'"><div class="ks-health-wrap">'+breadcrumbs(true)+
  '<article class="ks-health-full"><a class="ks-health-back" href="'+path(articleRoute)+'">'+L('العودة إلى ملخص المقال','Back to article preview')+' ↩</a><div class="ks-health-kicker">KARIM SAAB / FULL ARTICLE</div>'+
  '<h1 style="color:#162f46">'+L('هل الاكتئاب دائمًا مرضًا نفسيًا؟ حين يستحق الجسد أن نفحصه أيضًا','Is depression always psychological? When physical health also deserves attention')+'</h1>'+
- '<p><strong>'+safe(subtitle)+'</strong></p><p>'+L('بقلم: عبدالكريم بن إبراهيم الصعب','By Abdulkarim bin Ibrahim Al Saab')+'</p>'+paragraphs(introduction)+content+noteList+sourceList+
+ '<p><strong>'+safe(subtitle)+'</strong></p><p>'+L('بقلم: عبدالكريم بن إبراهيم الصعب','By Abdulkarim bin Ibrahim Alsaab')+'</p>'+paragraphs(introduction)+content+noteList+sourceList+
  '<p class="ks-health-note">'+L('تنويه طبي: هذا المقال للتثقيف الصحي ولا يشخّص حالة فردية ولا يوصي بإجراء جميع التحاليل أو تناول مكملات دون تقييم طبي. أُعدت النسخة الأصلية في 10 نوفمبر 2026.','Medical notice: This article is educational, not personal diagnosis or advice to order every test or take supplements without medical assessment. The source was prepared on 10 November 2026.')+'</p>'+sourceState()+'</article></div></main>';
 }
 function mount(){

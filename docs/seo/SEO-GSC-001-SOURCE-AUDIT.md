@@ -7,7 +7,7 @@ This output is a draft; no Google indexing is guaranteed.
 - Static share HTML pages covered by generator: 464
 - Pages with expanded approved article text: 26
 - Intentionally noindex pages: 6
-- Still short indexable pages requiring approved editorial text: 364
+- Still short indexable pages requiring approved editorial text: 365
 - Sitemap URLs after filtering: 461
 
 ## Editorial source gaps — do not invent prose
@@ -250,6 +250,7 @@ This output is a draft; no Google indexing is guaranteed.
 - dist/share/en/content-cycling.html
 - dist/share/en/content-diving.html
 - dist/share/en/content-egypt-estates.html
+- dist/share/en/content-entities.html
 - dist/share/en/content-founder.html
 - dist/share/en/content-hiking.html
 - dist/share/en/content-hospitality.html

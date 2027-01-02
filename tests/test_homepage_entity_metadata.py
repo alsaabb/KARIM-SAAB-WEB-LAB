@@ -103,7 +103,7 @@ class HomepageMetadataTest(unittest.TestCase):
 
         root = (ROOT / "index.html").read_text(encoding="utf-8")
         target = re.search(r'content="0; url=([^"]+)"', root).group(1)
-        for base in ("https://karimsaab.com/", "https://karimsaab.com/"):
+        for base in ("https://karimsaab.com/", "https://example.com/KARIM-SAAB-WEB-LAB/"):
             self.assertEqual(urllib.parse.urljoin(base, target), base + "dist/")
 
 
